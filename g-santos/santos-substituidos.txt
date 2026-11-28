@@ -1,3 +1,5 @@
 data/hora | tipo | santo | campo | valor_grafo | valor_ficou
 2026-11-22 22:03:03 | coordenada divergente do grafo | Cartago (TN) | lat/lng | 36.8531,10.3231 | 36.8528,10.3233
 2026-11-24 23:40:34 | escolha entre duas festas | 207 - Anacleto (Cleto) | diaFesta | 13 de julho (Dia 13) | 26 de abril [empate/mais completo]
+2026-11-28 21:27:22 | coordenada divergente do grafo | Aquileia (IT) | lat/lng | 45.7697,13.3708 | 45.7686,13.3703
+2026-11-28 21:27:22 | coordenada divergente do grafo | Todi (IT) | lat/lng | 42.7822,12.4069 | 42.7825,12.4069
