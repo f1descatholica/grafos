@@ -4240,7 +4240,8 @@
       "cidadeId": "503",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Nobre aragonês e sacerdote jesuíta, dedicou sua vida e fortuna ao socorro de doentes e à preservação clandestina da Companhia de Jesus durante o período de sua supressão pontifícia, articulando sua restauração universal."
     },
     {
       "id": "x_002",
@@ -4254,7 +4255,8 @@
       "cidadeId": "503",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Bispo hispano-romano que governou a sé de Césaraugusta durante a perseguição de Diocleciano. Por ter fala difícil, confiava o ministério da pregação ao seu diácono São Vicente, suportando com ele ferros, cárcere e desterro."
     },
     {
       "id": "x_003",
@@ -4268,11 +4270,12 @@
       "cidadeId": "503",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Erudito e conselheiro dos monarcas visigodos, foi o grande incentivador e editor das monumentais 'Etimologias' de Santo Isidoro de Sevilha. Destacou-se pela profunda teologia epistolar e pela defesa da disciplina eclesial peninsular."
     },
     {
       "id": "x_004",
-      "nome": "Roque González",
+      "nome": "Roque González de Santa Cruz",
       "atributoLiturgico": "Presbítero e Mártir",
       "diaFesta": "17 de novembro",
       "cidade": "Assunção",
@@ -4282,7 +4285,8 @@
       "cidadeId": "cid_assuncao_PY",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Missionário jesuíta e grande arquiteto das Reduções Guaranis, introduziu a agricultura, a imprensa e a música entre os nativos. Defendeu os povos originários contra a escravidão até ser martirizado a golpes de clava no Rio Grande do Sul."
     },
     {
       "id": "x_005",
@@ -4296,7 +4300,8 @@
       "cidadeId": "cid_zamora_ES",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Sacerdote jesuíta enviado às missões do Paraguai e da bacia do Prata, atuou como companheiro incansável de Roque González na catequese dos indígenas. Foi assassinado a golpes de machado de pedra em Caaró por ordem de caciques rebeldes."
     },
     {
       "id": "x_006",
@@ -4310,7 +4315,8 @@
       "cidadeId": "cid_belmonte_ES",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Missionário da Companhia de Jesus que fundou com São Roque González a redução de Assunção do Ijuí. Capturado por nativos amotinados incitados por pajés hostis à cruz, foi amarrado, brutalmente apedrejado e morto a golpes de porrete."
     },
     {
       "id": "x_007",
@@ -4894,7 +4900,8 @@
       "cidadeId": "1082",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Apóstolo dos suevos, converteu a monarquia do arianismo para o catolicismo e presidiu os históricos Concílios de Braga. Erudito versado na patrística oriental, compôs célebres tratados morais contra as crendices pagãs."
     },
     {
       "id": "x_046",
@@ -4908,7 +4915,8 @@
       "cidadeId": "cid_cahors_FR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Monge beneditino reformador proveniente da abadia de Moissac, reorganizou a diocese bracarense após séculos de ocupação muçulmana. Notabilizou-se pela rígida disciplina clerical, piedade litúrgica e caridade com os desvalidos."
     },
     {
       "id": "x_047",
@@ -4922,7 +4930,8 @@
       "cidadeId": "cid_rates_PT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Pioneiro evangelizador e primeiro bispo do Entre-Douro-e-Minho, associado pela tradição histórica à missão do apóstolo Tiago Maior. Foi aprisionado e decapitado por pregadores idólatras pela audácia de anunciar a Ressurreição."
     },
     {
       "id": "x_048",
@@ -4936,7 +4945,8 @@
       "cidadeId": "cid_cidade_do_mexico_MX",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Primeiro mártir mexicano, viajava às Filipinas para sua ordenação sacerdotal quando seu galeão naufragou na costa japonesa. Recusou salvar-se por imunidade diplomática e morreu atado a uma cruz trespassado por duas lanças."
     },
     {
       "id": "x_049",
@@ -4950,7 +4960,8 @@
       "cidadeId": "cid_silipica_AR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Leiga consagrada conhecida como 'Mama Antula', percorreu milhares de quilômetros a pé divulgando os Exercícios Inacianos após a expulsão dos jesuítas. Fundou a histórica Santa Casa de Exercícios de Buenos Aires."
     },
     {
       "id": "x_050",
@@ -4964,7 +4975,8 @@
       "cidadeId": "cid_cuenca_EC",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Irmão das Escolas Cristãs e insigne linguista, integrou a Academia Equatoriana de Letras e compôs dezenas de manuais didáticos. Consagrou sua vida inteira ao ensino humilde de crianças pobres com paciência e piedade heróica."
     },
     {
       "id": "x_051",
@@ -4978,7 +4990,8 @@
       "cidadeId": "cid_santa_rosa_de_rio_primero_AR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "O 'Cura Brochero' desbravou serras inóspitas no lombo de mula para evangelizar sertanejos, abrir estradas, escolas e canais. Cuidou pessoalmente dos leprosos mais abandonados até contrair ele próprio a lepra terminal."
     },
     {
       "id": "x_052",
@@ -4992,7 +5005,8 @@
       "cidadeId": "cid_quito_EC",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "A 'Açucena de Quito' viveu como reclusa no solar familiar sob rigorosas penitências e adoração contínua da Paixão de Cristo. Ofereceu sua própria vida em holocausto místico para aplacar os terremotos que devastavam a cidade."
     },
     {
       "id": "x_053",
@@ -5006,7 +5020,8 @@
       "cidadeId": "cid_jalmolonga_MX",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Fundou as Servas do Sagrado Coração de Jesus e dos Pobres para amparar órfãos, prostitutas e doentes rejeitados. Ergueu hospitais, escolas e asilos mesmo sob perseguições políticas, praticando caridade sem fronteiras."
     },
     {
       "id": "x_054",
@@ -5020,7 +5035,8 @@
       "cidadeId": "cid_zapopan_MX",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Conhecida como 'Madre Lupita', cofundou uma congregação hospitalar e arriscou a vida na Guerra Cristera para esconder padres foragidos. Cuidou pessoalmente dos feridos da guerra de ambos os lados com extrema doçura."
     },
     {
       "id": "x_055",
@@ -5034,7 +5050,8 @@
       "cidadeId": "cid_santiago_CL",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Primeira santa chilena, ingressou no Carmelo e atingiu altas moradas da união mística com Deus antes dos vinte anos. Imolou suas dolorosas enfermidades pela fecundidade da Igreja e pela redenção das almas afastadas."
     },
     {
       "id": "x_056",
@@ -5048,7 +5065,8 @@
       "cidadeId": "cid_zapotlanejo_MX",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Primeira santa canonizada do México, fundou congregação religiosa dedicada ao cuidado de doentes indigentes. Manteve seus hospitais em funcionamento heroico durante a perseguição antirreligiosa através da adoração diária."
     },
     {
       "id": "x_057",
@@ -5062,7 +5080,8 @@
       "cidadeId": "cid_salvador_BR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "O 'Anjo Bom da Bahia' acolheu os primeiros mendigos enfermos no galinheiro do convento, criando as monumentais Obras Sociais. Mendigava nas ruas para alimentar e curar milhares de excluídos e abandonados do Nordeste."
     },
     {
       "id": "x_058",
@@ -5076,7 +5095,8 @@
       "cidadeId": "cid_vina_del_mar_CL",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Sacerdote jesuíta precursor da justiça social católica, fundou o célebre 'Hogar de Cristo' para resgatar crianças e desabrigados. Percorria a cidade em sua caminhonete verde acolhendo os mais marginalizados da sociedade."
     },
     {
       "id": "x_059",
@@ -5090,7 +5110,8 @@
       "cidadeId": "cid_sao_vicente_BR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Pároco no sertão do Rio Grande, celebrava a Eucaristia dominical quando a capela de Cunhaú foi invadida por tropas calvinistas. Consumiu as Sagradas Espécies, abençoou os fiéis encurralados e foi massacrado no presbitério."
     },
     {
       "id": "x_060",
@@ -5104,7 +5125,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Leigo colonial supliciado com crueldade inaudita no massacre de Uruaçu por forças holandesas e mercenárias. Teve o peito aberto e o coração arrancado vivo pelos verdugos, bradando antes de expirar: 'Louvado seja o Santíssimo Sacramento'."
     },
     {
       "id": "x_061",
@@ -5118,7 +5140,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Lavrador presente no Engenho Cunhaú que se colocou como escudo humano para defender os clérigos e as relíquias sacras. Recusou salvar-se mediante juramento de apostasia, sendo ferido e esquartejado pelos invasores."
     },
     {
       "id": "x_062",
@@ -5132,7 +5155,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Pioneiro respeitado no Rio Grande colonial, defendeu com denodo os altares católicos contra as investidas calvinistas invasoras. Sofreu suplícios atrozes e a morte violenta em Uruaçu após testemunhar o massacre de seus familiares."
     },
     {
       "id": "x_063",
@@ -5146,7 +5170,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Jovem lavrador que acompanhou seu pai no socorro e proteção aos fiéis perseguidos pelas tropas de ocupação holandesas. Manteve-se inflexível perante as pressões de apostasia e foi abatido a golpes de espada no mesmo holocausto."
     },
     {
       "id": "x_064",
@@ -5160,7 +5185,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Sesmeiro de conduta honrada na capitania potiguar, recusou rechaçar os dogmas católicos perante o tribunal militar herético. Teve os membros mutilados e foi trespassado no campo de Uruaçu enquanto professava o Credo."
     },
     {
       "id": "x_065",
@@ -5174,7 +5200,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Colono fiel que repudiou as exigências de profanação das imagens sacras impostas pelas tropas invasoras mercenárias. Suportou espancamentos brutais e consumou o martírio sem esmorecer em sua lealdade à Sé Apostólica."
     },
     {
       "id": "x_066",
@@ -5188,7 +5215,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Leigo exemplar no sertão do Nordeste colonial, animou os prisioneiros católicos à perseverança durante os dias de cativeiro. Entregou a vida sob golpes de clava e lança com o rosário em mãos nas margens do rio Uruaçu."
     },
     {
       "id": "x_067",
@@ -5202,7 +5230,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Trabalhador rural que protegeu os sacerdotes em esconderijos clandestinos durante a proibição do culto católico no Brasil colonial. Foi capturado pelas forças repressoras e sumariamente executado por sua fidelidade a Cristo."
     },
     {
       "id": "x_068",
@@ -5216,7 +5245,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Fiel que cerrou fileiras com a comunidade paroquial para defender a integridade dos sacramentos católicos frente à pilhagem. Rejeitou promessas de perdão em troca de heresia e foi imolado pelos invasores no morticínio geral."
     },
     {
       "id": "x_069",
@@ -5230,7 +5260,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Lavrador simples e devoto que colocou sua vida em risco para recolher as relíquias e alfaias sagradas das igrejas atacadas. Foi golpeado mortalmente por sabres e arcabuzes enquanto rezava ajoelhado no chão de Uruaçu."
     },
     {
       "id": "x_070",
@@ -5244,7 +5275,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Resistiu abertamente às ordens calvinistas de supressão da Missa católica na capitania do Rio Grande no séc. XVII. Foi sacrificado com desmedida crueldade bélica ao lado de seus irmãos leigos, confessando o Evangelho."
     },
     {
       "id": "x_071",
@@ -5258,7 +5290,8 @@
       "cidadeId": "cid_buenos_aires_AR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Irmão das Escolas Cristãs e primeiro santo argentino, educava filhos de operários quando eclodiu a Revolução das Astúrias. Foi preso por milicianos comunistas e fuzilado no cemitério de Turón após perdoar seus algozes."
     },
     {
       "id": "x_072",
@@ -5272,7 +5305,8 @@
       "cidadeId": "cid_jerico_CO",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Primeira santa colombiana, fundou as Missionárias de Maria Imaculada e Santa Catarina de Sena para catequizar tribos indígenas isoladas. Rompeu preconceitos sociais e desbravou florestas equatoriais para defender a dignidade indígena."
     },
     {
       "id": "x_073",
@@ -5286,7 +5320,8 @@
       "cidadeId": "cid_cotija_MX",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Bispo que atuou heroicamente disfarçado de mascate durante a Guerra Cristera para administrar sacramentos e acalmar feridos de guerra. Manteve seu seminário em funcionamento clandestino e doou tudo aos pobres e atingidos por pestes."
     },
     {
       "id": "x_074",
@@ -5300,21 +5335,8 @@
       "cidadeId": "cid_guaratingueta_BR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
-    },
-    {
-      "id": "x_075",
-      "nome": "Roque González de Santa Cruz",
-      "atributoLiturgico": "Presbítero e Mártir",
-      "diaFesta": "19 de novembro",
-      "cidade": "Assunção",
-      "pais": "Paraguai",
-      "iso": "PY",
-      "dataMorte": "15 de novembro de 1628",
-      "cidadeId": "cid_assuncao_PY",
-      "idGrafo": null,
-      "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Primeiro santo nascido no Brasil, célebre pela caridade evangélica, dons de bilocação e pela edificação do Mosteiro da Luz em São Paulo. Criou as conhecidas 'Pílulas de Frei Galvão', instrumento de inúmeras graças e curas prodigiosas."
     },
     {
       "id": "x_076",
@@ -5328,7 +5350,8 @@
       "cidadeId": "cid_sahuayo_MX",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Jovem cristero de apenas catorze anos preso por forças federais anticlericais que recusou blasfemar contra Deus em troca da liberdade. Teve a sola dos pés esfolada a faca e caminhou até a vala bradando: 'Viva Cristo Rei!'."
     },
     {
       "id": "x_077",
@@ -5342,7 +5365,8 @@
       "cidadeId": "cid_nobol_EC",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Leiga camponesa equatoriana que consagrou sua castidade a Cristo, unindo trabalhos servis à mais austera oração contemplativa. Praticou severas penitências e mortificações heróicas em profunda intimidade com o Crucificado."
     },
     {
       "id": "x_078",
@@ -5356,7 +5380,8 @@
       "cidadeId": "cid_telepte_TN",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Grande teólogo agostiniano do norte da África, sofreu sucessivos desterros na Sardenha por sua intransigente refutação ao arianismo dos reis vândalos. Compôs tratados decisivos sobre a Trindade e a graça com profunda caridade pastoral."
     },
     {
       "id": "x_079",
@@ -5370,7 +5395,8 @@
       "cidadeId": "cid_amatunte_CY",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Patriarca alexandrino célebre pelo socorro irrestrito aos fugitivos da invasão persa e aos necessitados, a quem chamava de 'meus senhores'. Esvaziou o tesouro da sé episcopal para erguer enfermarias gratuitas e alimentar milhares de indigentes."
     },
     {
       "id": "x_080",
@@ -5384,7 +5410,8 @@
       "cidadeId": "516",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Pontífice que formulou a célebre doutrina dos 'Dois Poderes' sobre a primazia espiritual da Sé de Pedro e a independência do poder secular. Defendeu a integridade do Concílio de Calcedônia e enriqueceu os textos eucológicos da liturgia romana."
     },
     {
       "id": "x_081",
@@ -5398,7 +5425,8 @@
       "cidadeId": "cid_tebessa_DZ",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Primeiro objetor de consciência documentado na história cristã, recusou o serviço militar obrigatório no exército romano por amor à paz evangélica. Manteve-se inflexível perante o procônsul Dion e foi decapitado aos vinte e um anos."
     },
     {
       "id": "x_082",
@@ -5412,7 +5440,8 @@
       "cidadeId": "cid_cherchell_DZ",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Padre da Igreja ocidental reverenciado pela erudição patrística de seus sermões e pelo combate ao paganismo remanescente e ao arianismo. Notabilizou-se pela introdução de mosteiros femininos na Itália e pela prática do batismo por imersão."
     },
     {
       "id": "x_083",
@@ -5426,7 +5455,8 @@
       "cidadeId": "516",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Cidadão norte-africano aprisionado pelas autoridades imperiais durante a perseguição de Décio por proclamar a soberania de Cristo. Foi flagelado, torturado nos calabouços e degolado no anfiteatro com seus companheiros."
     },
     {
       "id": "x_084",
@@ -5440,7 +5470,8 @@
       "cidadeId": "516",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Membro da fervorosa comunidade cristã cartaginesa que rejeitou prestar oferendas rituais ao gênio do imperador romano. Resistiu com fortaleza aos suplícios impostos pelo tribunal pagão até a decapitação final."
     },
     {
       "id": "x_085",
@@ -5454,7 +5485,8 @@
       "cidadeId": "516",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Confessou com destemor a fé no Evangelho diante dos magistrados romanos na África Proconsular. Preferiu o despojo dos bens, a masmorra e a espada dos verdugos a renegar os preceitos e dogmas de sua filiação divina."
     },
     {
       "id": "x_086",
@@ -5468,7 +5500,8 @@
       "cidadeId": "516",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Amigo fraterno e colaborador constante de Santo Agostinho de Hipona, convocou e presidiu os históricos Concílios de Cartago. Foi decisivo na fixação do cânon oficial das Sagradas Escrituras e na contenção dos cismas heréticos africanos."
     },
     {
       "id": "x_087",
@@ -5482,7 +5515,8 @@
       "cidadeId": "516",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Citado com admiração por Tertuliano, buscou a fuga prudente para salvar a vida, mas acabou capturado e delatado aos juízes romanos. Superou o medo inicial com heroica intrepidez, sofrendo torturas e o fogo por amor a Jesus Cristo."
     },
     {
       "id": "x_088",
@@ -5496,7 +5530,8 @@
       "cidadeId": "cid_tiro_LB",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "O 'Abuna Salama' sobreviveu a um naufrágio quando jovem e evangelizou a família imperial do Reino de Axum. Sagrado bispo por Santo Atanásio de Alexandria, batizou o rei Ezana e tornou o cristianismo religião oficial da Etiópia."
     },
     {
       "id": "x_089",
@@ -5510,7 +5545,8 @@
       "cidadeId": "cid_olgossa_SD",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Sequestrada na infância e vendida a brutais mercadores, sofreu terríveis mutilações antes de alcançar a liberdade na Itália. Tornou-se irmã canossiana, perdoou serenamente seus algozes e irradiou candura evangélica e profunda humildade."
     },
     {
       "id": "x_090",
@@ -5524,7 +5560,8 @@
       "cidadeId": "cid_bulimu_UG",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Líder dos pajens da corte real de Buganda, protegeu com firmeza os jovens cristãos das condutas depravadas exigidas pelo rei Mwanga. Foi amarrado a esteiras de cana e queimado vivo na colina de Namugongo, perdoando seus verdugos."
     },
     {
       "id": "x_091",
@@ -5538,7 +5575,8 @@
       "cidadeId": "cid_bunya_UG",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Juiz tribal e chefe respeitado, renunciou a privilégios sociais e à poligamia ao abraçar sinceramente a fé católica. Teve braços e pernas decepados na perseguição monárquica, agonizando por três dias em oração silenciosa a Deus."
     },
     {
       "id": "x_092",
@@ -5552,7 +5590,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Temido salteador do deserto que se converteu radicalmente e ingressou no monaquismo ascético de Uádi Natrum. Notabilizou-se pela mansidão extraordinária diante das injúrias e morreu mártir para defender seus irmãos monges de invasores."
     },
     {
       "id": "x_093",
@@ -5566,7 +5605,8 @@
       "cidadeId": "cid_mila_DZ",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Padre da Igreja africana, redigiu o primeiro grande tratado contra o cisma donatista, obra elogiada publicamente por Santo Agostinho. Formulou princípios teológicos basilares sobre a validade objetiva dos sacramentos da Igreja."
     },
     {
       "id": "x_094",
@@ -5580,7 +5620,8 @@
       "cidadeId": "cid_guelma_DZ",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Discípulo íntimo e primeiro biógrafo de Santo Agostinho, presenciou sua agonia em Hipona sitiada pelos exércitos vândalos. Salvou a inestimável biblioteca e os manuscritos do mestre e sofreu desterro por sua fidelidade à fé nicena."
     },
     {
       "id": "x_095",
@@ -5594,7 +5635,8 @@
       "cidadeId": "516",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Nobre cartaginesa escravizada na invasão dos vândalos, foi comprada por um comerciante que a levou para a ilha de Córsega. Recusou participar de um festival idólatra pagão, sendo cruelmente flagelada e crucificada pelos magistrados."
     },
     {
       "id": "x_096",
@@ -5608,7 +5650,8 @@
       "cidadeId": "cid_navan_IE",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Grande monge missionário que percorreu a Europa continental fundando célebres mosteiros como Luxeuil e Bobbio. Redigiu austera regra monástica, enfrentou a imoralidade das cortes reais e difundiu a prática da confissão auricular privada."
     },
     {
       "id": "x_097",
@@ -5622,7 +5665,8 @@
       "cidadeId": "cid_chiusi_IT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Nobre toscana que confortava clandestinamente os cristãos encarcerados sob a perseguição do imperador Aureliano. Descoberta pelos soldados romanos, suportou atrozes flagelações com chicotes emplumados de chumbo até expirar."
     },
     {
       "id": "x_098",
@@ -5636,7 +5680,8 @@
       "cidadeId": "cid_cizico_TR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Pastor incansável no Helesponto que combateu os desvios doutrinários do arianismo e a idolatria remanescente. Preso pelos oficiais imperiais, suportou zombarias e suplícios corporais antes de ser degolado por amor a Cristo."
     },
     {
       "id": "x_099",
@@ -5650,7 +5695,8 @@
       "cidadeId": "cid_merida_ES",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Jovem hispano-romana que proclamou espontaneamente sua consagração a Deus perante o magistrado imperial de Augusta Emérita. Permaneceu inabalável diante das cruéis ameaças e entregou a própria vida ao cutelo do carrasco."
     },
     {
       "id": "x_100",
@@ -5664,7 +5710,8 @@
       "cidadeId": "1068",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Irmão espiritual dos Padres Capadócios e figura luminosa no Concílio de Constantinopla I na defesa da divindade do Espírito Santo. Notabilizou-se pela eloqüência homilética e pelo combate implacável contra o cisma ariano e as seitas messalianas."
     },
     {
       "id": "x_101",
@@ -5678,7 +5725,8 @@
       "cidadeId": "320",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Solitário recluso em modesta cela junto às margens do Sena, viveu em contínua oração contemplativa e severas penitências corporais. Ficou celebrizado por haver curado miraculosamente Clóvis I, rei dos francos, por meio de sua bênção."
     },
     {
       "id": "x_102",
@@ -5692,7 +5740,8 @@
       "cidadeId": "cid_agrigento_IT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Exerceu profícuo pastoreio na Sicília e compôs renomado e profundo comentário exegético em grego sobre o livro bíblico do Eclesiastes. Alvo de vis calúnias por facções heréticas, viajou a Roma e teve sua inocência proclamada pelo Papa."
     },
     {
       "id": "x_103",
@@ -5706,7 +5755,8 @@
       "cidadeId": "cid_sint_truiden_BE",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Evangelizou as populações do Brabante e da Austrásia, despojando-se de vasto patrimônio familiar para erigir templos e abadias. Orientou centenas de noviços na vida regular beneditina e protegeu os camponeses famintos com paternal solicitude."
     },
     {
       "id": "x_104",
@@ -5720,7 +5770,8 @@
       "cidadeId": "cid_seul_KR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Matriarca venerável e catequista incansável durante a implacável perseguição Gihae, recusou pisar na cruz perante os juízes coreanos. Idosa e enferma, suportou torturas atrozes e faleceu no cárcere confortando espiritualmente seus filhos mártires."
     },
     {
       "id": "x_105",
@@ -5734,7 +5785,8 @@
       "cidadeId": "cid_san_cristobal_de_la_laguna_ES",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "O 'Apóstolo do Brasil' cofundou a cidade de São Paulo, compôs a pioneira gramática da língua tupi e compôs o Poema à Virgem nas areias de Iperoig. Pacificou tribos indígenas hostis e dedicou décadas inteiras à catequese e à caridade aos enfermos."
     },
     {
       "id": "x_106",
@@ -5748,7 +5800,8 @@
       "cidadeId": "cid_niceia_TR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Médico cristão que utilizava a ciência curativa como instrumento de apostolado, tratando gratuitamente os enfermos e anunciando a Cristo. Preso por ordem de Diocleciano pela recusa em sacrificar aos ídolos, foi degolado em praça pública."
     },
     {
       "id": "x_107",
@@ -5762,7 +5815,8 @@
       "cidadeId": "cid_agen_FR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Jovem fiel da Gália Aquitânia que se opôs abertamente a um festival idolátrico gentio em adoração ao sol. Proclamou Cristo perante a multidão pagã como a única Luz verdadeira do mundo e foi imediatamente decapitado no local do festejo."
     },
     {
       "id": "x_108",
@@ -5776,7 +5830,8 @@
       "cidadeId": "1087",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Monge no mosteiro romano do Monte Célio e companheiro íntimo de São Gregório Magno, que enalteceu seus milagres nos 'Diálogos'. Atuou como legado papal e bispo na Sicília, reformando com prudência o clero e administrando com lisura o patrimônio sagrado."
     },
     {
       "id": "x_109",
@@ -5790,7 +5845,8 @@
       "cidadeId": "cid_gartan_IE",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Apóstolo dos pictos e escoceses, fundou a célebre abadia insular de Iona, farol missionário e intelectual da Britânia medieval. Copiou com esmero centenas de manuscritos das Escrituras e evangelizou soberanos tribais pagãos com milagres insignes."
     },
     {
       "id": "x_110",
@@ -5804,7 +5860,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Prelado de ascendência inglesa enviado para pastorear a diocese de Andria na Apúlia, notabilizou-se pela profunda austeridade e pureza moral. Acolheu com solene reverência relíquias de santos mártires e operou prodígios de reconciliação comunitária."
     },
     {
       "id": "x_111",
@@ -5818,7 +5875,8 @@
       "cidadeId": "cid_bac_ninh_VN",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Exerceu ardoroso apostolado clandestino no Tonquim e foi resgatado repetidas vezes por seus paroquianos antes do aprisionamento final. Intimado a renegar o sacerdócio, ajoelhou-se e beijou a cruz antes de ser decapitado nos portões de Cau-Giay."
     },
     {
       "id": "x_112",
@@ -5832,7 +5890,8 @@
       "cidadeId": "cid_beynat_FR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Missionário da Sociedade das Missões Estrangeiras de Paris, foi sagrado bispo enquanto sofria encarcerado em estreita jaula de bambu. Rejeitou regalias e conforto para partilhar o cativeiro de seus padres anamitas, sendo degolado com serenidade."
     },
     {
       "id": "x_113",
@@ -5846,7 +5905,8 @@
       "cidadeId": "cid_thuan_nghia_VN",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Presbítero diocesano zeloso que atendeu espiritualmente as comunidades camponesas sitiadas pela perseguição do imperador Minh Mang. Suportou longas sessões de interrogatórios cruéis sem ceder, sendo estrangulado por cordas no patíbulo."
     },
     {
       "id": "x_114",
@@ -5860,7 +5920,8 @@
       "cidadeId": "cid_an_do_VN",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Sacerdote que levou consolo e sacramentos aos fiéis fugitivos em matas e cavernas durante a repressão anticristã no Anam. Preso pelas patrulhas imperiais, recusou-se a calcar o crucifixo e foi supliciado com a pena do estrangulamento."
     },
     {
       "id": "x_115",
@@ -5874,7 +5935,8 @@
       "cidadeId": "26",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Jovem de estirpe senatorial romana que renunciou às regalias do patriciado para consagrar sua pureza a Jesus Cristo na Úmbria. Foi atada ao cavalete de tortura, queimada com lâmpadas inflamadas e decapitada pelo governador pagão."
     },
     {
       "id": "x_116",
@@ -5888,7 +5950,8 @@
       "cidadeId": "300",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Firme sustentáculo da ortodoxia nicena no norte da Itália, defendeu com vigor Santo Atanásio de Alexandria no histórico Concílio de Sárdica. Manteve sua sé episcopal imune à contaminação e às imposições despóticas da corte imperial ariana."
     },
     {
       "id": "x_117",
@@ -5902,7 +5965,8 @@
       "cidadeId": "cid_blaye_FR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Sacerdote da Gália Aquitânia que evangelizou fervorosamente as populações costeiras e os marinheiros que cruzavam o estuário do Gironde. Sua santidade atraiu a veneração de São Martinho de Tours, que viajou para celebrar pessoalmente seus funerais."
     },
     {
       "id": "x_118",
@@ -5916,7 +5980,8 @@
       "cidadeId": "cid_cork_IE",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Bardo e compositor lírico das cortes régias irlandesas antes de sua conversão cristã sob a influência luminosa de São Brandão. Erigiu a sé e mosteiro de Cloyne e compôs célebres poemas sacros metrificados pioneiros na língua gaélica."
     },
     {
       "id": "x_119",
@@ -5930,7 +5995,8 @@
       "cidadeId": "cid_clermont_ferrand_FR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Servo que conquistou a emancipação legal e ingressou no cenóbio de Mirande, sendo eleito abade por suas virtudes e sabedoria ascética. Enfrentou com coragem profética a fúria do rei franco Teodorico I, resgatando milhares de cativos da escravidão."
     },
     {
       "id": "x_120",
@@ -5944,7 +6010,8 @@
       "cidadeId": "cid_cordova_ES",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Nascida de pai sarraceno e mãe cristã, rejeitou a imposição do Islã feita por sua família e confessou a Cristo perante o tribunal do emir. Apoiada espiritualmente nos cárceres por Santo Eulógio de Córdova, foi decapitada ao lado de Santa Maria."
     },
     {
       "id": "x_121",
@@ -5958,7 +6025,8 @@
       "cidadeId": "cid_cordova_ES",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Irmã do diácono mártir Walabonso, abraçou a vida religiosa no mosteiro moçárabe de Cuteclara após as violências contra os cristãos. Apresentou-se com Santa Flora aos juízes muçulmanos para professar a fé cristã, sendo decapitada pelos verdugos."
     },
     {
       "id": "x_122",
@@ -5972,7 +6040,8 @@
       "cidadeId": "cid_lovaina_BE",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Príncipe brabantino e bispo de Liège, defendeu com denodo as liberdades da Igreja contra a intromissão tirânica do imperador germânico Henrique VI. Foi emboscado e covardemente assassinado a punhaladas por cavaleiros imperiais nos arredores de Reims."
     },
     {
       "id": "x_123",
@@ -5986,7 +6055,8 @@
       "cidadeId": "cid_porto_mauricio_IT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Apóstolo franciscano incansável das missões populares, percorreu toda a Península Itálica combatendo os desvios jansenistas com a pregação da misericórdia. Ergueu centenas de Vias-Sacras pelas paróquias, incluindo a famosa Via-Sacra do Coliseu de Roma."
     },
     {
       "id": "x_124",
@@ -6000,7 +6070,8 @@
       "cidadeId": "26",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Promulgou as mais antigas decretais pontifícias preservadas na história, consolidando normas sobre o celibato do clero e a disciplina sacramental. Combateu as heresias priscilianista e jovinianista e consagrou a imponente Basílica de São Paulo Extramuros."
     },
     {
       "id": "x_125",
@@ -6014,7 +6085,8 @@
       "cidadeId": "cid_adrianopolis_da_paflagonia_TR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Viveu por mais de cinquenta anos no topo de uma coluna de pedra em perpétua oração contemplativa e rigorosa penitência sob o sol e o frio. Atraiu multidões de peregrinos à conversão e fundou comunidades monásticas duplas ao redor do seu pilar."
     },
     {
       "id": "x_126",
@@ -6028,7 +6100,8 @@
       "cidadeId": "cid_weingarten_DE",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Nobre prelado da dinastia dos Guelfos que peregrinou três vezes à Terra Santa e despendeu seus imensos bens na construção de templos e asilos. Celebrizou-se pela serenidade angélica ao engolir uma aranha venenosa caída no cálice consagrado da Missa."
     },
     {
       "id": "x_127",
@@ -6042,7 +6115,8 @@
       "cidadeId": "cid_fatsa_TR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Asceta que percorreu Creta e o Peloponeso pregando incansavelmente o apelo evangélico: 'Metanoite!' (Convertei-vos!). Reconverteu as populações desalentadas após a dominação sarracena e fundou importante mosteiro em Esparta."
     },
     {
       "id": "x_128",
@@ -6056,7 +6130,8 @@
       "cidadeId": "146",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Pastor zeloso que defendeu com intrepidez os direitos da Igreja e a imunidade dos pobres contra a espoliação de nobres prepotentes. Foi emboscado por sicários armados em densa floresta e apunhalado mortalmente por defender a justiça."
     },
     {
       "id": "x_129",
@@ -6070,7 +6145,8 @@
       "cidadeId": "cid_bisignano_IT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Irmão franciscano leigo e analfabeto dotado de extraordinários carismas místicos e sabedoria infusa, consultado pelos próprios Sumos Pontífices. Distinguiu-se pelos contínuos êxtases orantes e pela mais cândida obediência aos seus superiores."
     },
     {
       "id": "x_130",
@@ -6084,7 +6160,8 @@
       "cidadeId": "cid_phu_nhai_VN",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Sacerdote da Ordem dos Pregadores que manteve a assistência aos sacramentos nas aldeias rurais sitiadas pelos éditos imperiais. Carregou pesada canga de madeira ao pescoço no cárcere e foi degolado por sua recusa categórica em pisar na cruz."
     },
     {
       "id": "x_131",
@@ -6098,7 +6175,8 @@
       "cidadeId": "cid_phu_sam_VN",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Presbítero dominicano que desafiou o banimento da fé católica para confortar os cristãos aprisionados na província de Nam Dinh. Suportou com doçura heróica as zombarias e privações carcerárias, sendo executado ao lado de Tomás."
     },
     {
       "id": "x_132",
@@ -6112,7 +6190,8 @@
       "cidadeId": "1068",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Soldado valoroso reverenciado no Oriente cristão como grande megalomártir, favorecido pela proteção de anjos nas campanhas militares. Despojou-se de sua espada e títulos perante o imperador Décio, sendo cruelmente torturado e degolado."
     },
     {
       "id": "x_133",
@@ -6126,7 +6205,8 @@
       "cidadeId": "26",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Presbítero elogiado por São Cipriano pela exemplar firmeza doutrinária durante o longo período de vacância da Sé Apostólica. Preso sob a tirania do imperador Décio, animou seus companheiros na masmorra antes de expirar consumido pelos tormentos."
     },
     {
       "id": "x_134",
@@ -6140,7 +6220,8 @@
       "cidadeId": "510",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Bispo e insigne biblista que realizou influente revisão crítica dos textos das Sagradas Escrituras em grego para a Igreja alexandrina. Preso sob o imperador Maximino Daia, testemunhou a fé católica até sofrer a morte violenta ao lado de São Pedro I."
     },
     {
       "id": "x_135",
@@ -6154,7 +6235,8 @@
       "cidadeId": "510",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Pastor da Tebaida que sustentou a Igreja no vale do Nilo em meio às sangrentas ondas repressivas desencadeadas pelos magistrados imperiais. Recusou participar de sacrifícios idolátricos e coroou sua consagração episcopal com a coroa do martírio."
     },
     {
       "id": "x_136",
@@ -6168,7 +6250,8 @@
       "cidadeId": "510",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Prelado que governou sua grei com coragem apostólica durante a última grande investida imperial contra o cristianismo no Egito. Suportou grilhões e o suplício da fome nas masmorras antes de ser imolado pelos algozes de Maximino Daia."
     },
     {
       "id": "x_137",
@@ -6182,7 +6265,8 @@
       "cidadeId": "cid_tebessa_DZ",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Bispo numida venerado por sua inabalável fidelidade às tradições apostólicas em tempos de violências e tensões imperiais no norte da África. Capturado por prepostos seculares hostis em Nova Petra, foi precipitado do cume de um abismo rochoso."
     },
     {
       "id": "x_138",
@@ -6196,7 +6280,8 @@
       "cidadeId": "cid_agen_FR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Missionário incansável na Gália que destruiu altares idolátricos remanescentes e anunciou Cristo às populações rurais da Aquitânia. Foi atacado por camponeses pagãos revoltados com o Evangelho, suportando atrozes suplícios antes de ser decapitado."
     },
     {
       "id": "x_139",
@@ -6210,7 +6295,8 @@
       "cidadeId": "cid_icheon_KR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Catequista dedicado e pilar da comunidade cristã clandestina de Seul, preso durante a cruel perseguição da dinastia Joseon. Teve os ossos quebrados e o corpo esmagado em repetidos interrogatórios, morrendo de inanição após anos de cárcere."
     },
     {
       "id": "x_140",
@@ -6224,7 +6310,8 @@
       "cidadeId": "cid_icheon_KR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Irmã de São Pedro Yi Ho-yong, despojada de todos os pertences familiares e encarcerada por se recusar a blasfemar contra Deus. Suportou açoites bárbaros e ferimentos purulentos com imensa paz d'alma, sendo decapitada fora das portas da cidade."
     },
     {
       "id": "x_141",
@@ -6238,7 +6325,8 @@
       "cidadeId": "cid_sahagun_ES",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Nobre hispano-romano que recusou solenemente prostrar-se perante os ídolos do Império na Galécia sob a perseguição de Diocleciano. Foi suspenso no ecúleo de tortura, lacerado com unhas de ferro e degolado junto com seu irmão Primitivo."
     },
     {
       "id": "x_142",
@@ -6252,7 +6340,8 @@
       "cidadeId": "cid_sahagun_ES",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Companheiro fraterno de fé e sacrifício de São Facundo, rejeitou ofertas materiais e ameaças de morte do governador Ático. Entregou serenamente o pescoço à lâmina do carrasco nas margens do rio Cea, tornando o local meta de peregrinações."
     },
     {
       "id": "x_143",
@@ -6266,7 +6355,8 @@
       "cidadeId": "cid_grumento_nova_IT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Soldado romano convertido que abandonou a profissão bélica para pregar a salvação em Cristo pelas aldeias da Lucânia. Foi atado ao potro, lançado às feras que se prostraram aos seus pés e finalmente decapitado perto do rio Agri."
     },
     {
       "id": "x_144",
@@ -6280,7 +6370,8 @@
       "cidadeId": "1067",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Convocou e presidiu o histórico Concílio de Aquileia em 381, que expurgou os últimos bispos arianos remanescentes do norte da Itália. Amigo leal de Santo Ambrósio e São Jerônimo, promoveu o florescimento da disciplina monástica e litúrgica."
     },
     {
       "id": "x_145",
@@ -6294,7 +6385,8 @@
       "cidadeId": "cid_beth_lapat_IR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Nobre cortesão sassânida que apostatou temporariamente por medo do rei persa, mas arrependeu-se amargamente após reprimenda de sua família. Apresentou-se de novo ao monarca proclamando a fé em Cristo, tendo os membros e dedos decepados um a um até a decapitação."
     },
     {
       "id": "x_146",
@@ -6308,7 +6400,8 @@
       "cidadeId": "cid_riez_FR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Segundo abade do célebre mosteiro de Lérins em sucessão a Santo Honorato, governou seus monges com paternal mansidão e ascese. Consagrado bispo de Riez contra sua vontade pessoal, destacou-se pela eloqüência teológica nos sínodos da Gália."
     },
     {
       "id": "x_147",
@@ -6322,7 +6415,8 @@
       "cidadeId": "cid_selles_sur_cher_FR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Eremita que viveu solitário em oração perpétua e austeridade rigorosa junto às margens do rio Cher, subsistindo de frutos silvestres. Foi venerado pelo rei franco Childeberto I, a quem predisse profeticamente vitórias militares sobre os visigodos."
     },
     {
       "id": "x_148",
@@ -6336,7 +6430,8 @@
       "cidadeId": "cid_carpentras_FR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Monge formado na abadia de Lérins que pastoreou a diocese de Carpentras na Provença com notável ardor apostólico e piedade. Reconstruiu santuários destruídos, socorreu os empobrecidos e defendeu sua grei contra as devastações bárbaras."
     },
     {
       "id": "x_149",
@@ -6350,7 +6445,8 @@
       "cidadeId": "cid_noyon_FR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Discípulo de São Columbano no mosteiro de Luxeuil, participou ativamente da difusão monástica e missionária pelo norte da Gália e Flandres. Cooperou decisivamente no apostolado de Santo Amando e regeu com sabedoria as sés de Noyon e Tournai."
     },
     {
       "id": "x_150",
@@ -6364,7 +6460,8 @@
       "cidadeId": "cid_veitshochheim_DE",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Nobre franca que renunciou a novas propostas de matrimônio régio após enviuvar, abraçando a consagração religiosa em Mainz. Desfez-se de imensas riquezas hereditárias para erigir o mosteiro de Altmünster, governando suas irmãs com humildade."
     },
     {
       "id": "x_151",
@@ -6378,7 +6475,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Bispo missionário celta que peregrinou pelas regiões agrestes da Escócia anunciando o Evangelho entre as tribos de pictos. Ergueu diversas igrejas rurais nas terras de Angus e participou do Sínodo Romano de 721 sob o Papa Gregório II."
     },
     {
       "id": "x_152",
@@ -6392,7 +6490,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Monge e cientista irlandês cognominado 'o Geômetra', notável pioneiro em teses cosmológicas sobre a esfericidade do planeta e os antípodas. Erigiu a primeira catedral de Salzburgo e enviou levas de monges para evangelizar a Caríntia eslava."
     },
     {
       "id": "x_153",
@@ -6406,7 +6505,8 @@
       "cidadeId": "cid_beauvoir_sur_mer_FR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Resgatado de cativeiro marítimo por São Félix de Rhuys, professou a regra beneditina no mosteiro insular da Bretanha Menor. Cego e debilitado na velhice, celebrizou-se pela recitação contínua do Saltério de memória e pela acolhida aos marinheiros."
     },
     {
       "id": "x_154",
@@ -6420,7 +6520,8 @@
       "cidadeId": "cid_sivas_TR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Carrasco oficial imperial que se converteu subitamente ao presenciar o destemor angélico de mulheres cristãs submetidas ao tormento. Desfez-se dos instrumentos de tortura, confessou a Cristo diante do juiz Maximiano e foi sumariamente decapitado."
     },
     {
       "id": "x_155",
@@ -6434,7 +6535,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Bispo católico martirizado sob a feroz perseguição movida pelo rei vândalo ariano Genserico contra a Igreja no norte da África. Suportou a aplicação de lâminas de ferro incandescentes sobre as carnes e foi queimado vivo por defender a fé nicena."
     },
     {
       "id": "x_156",
@@ -6448,7 +6550,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Prelado que se recusou a ceder sua igreja paroquial e a subscrever a heresia ariana exigida pelos governantes bárbaros invasores. Foi supliciado nos portões de sua cidade e consumido pelas chamas por sua inabalável fidelidade dogmática a Cristo."
     },
     {
       "id": "x_157",
@@ -6462,7 +6565,8 @@
       "cidadeId": "cid_djerba_TN",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Bispo na ilha de Djerba que sustentou o povo católico frente aos confiscos e agressões promovidos pela monarquia vândala heterodoxa. Despojado de todas as rendas e direitos episcopais, suportou flagelações e exílio nas areias do deserto líbio."
     },
     {
       "id": "x_158",
@@ -6476,7 +6580,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Pastor na província da Bizacena que resistiu com integridade moral aos decretos reais de expulsão dos prelados ortodoxos. Sofreu a deportação forçada para regiões insalubres do Saara por manter comunhão irrevogável com Roma."
     },
     {
       "id": "x_159",
@@ -6490,7 +6595,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Recusou firmemente assinar os manifestos teológicos arianos impostos pela soldadesca de Genserico sob pena de morte. Foi arrastado publicamente com pesadas correntes de ferro e desterrado para o desterro em extrema penúria material."
     },
     {
       "id": "x_160",
@@ -6504,7 +6610,8 @@
       "cidadeId": "cid_sbiba_TN",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Defensor incansável do dogma trinitário na África Proconsular, animou seus fiéis a repelirem promessas pecuniárias da corte vândala. Padeceu açoites e cárcere prolongado por ordem régia, suportando os tormentos com heróica paciência cristã."
     },
     {
       "id": "x_161",
@@ -6518,7 +6625,8 @@
       "cidadeId": "cid_tripoli_LY",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Bispo na costa tripolitana que defendeu a integridade dos sacramentos católicos frente às agressões da dinastia vândala invasora. Teve sua cátedra espoliada pelos arianos e foi desterrado com outros prelados para o exílio em regiões inóspitas."
     },
     {
       "id": "x_162",
@@ -6532,7 +6640,8 @@
       "cidadeId": "cid_sabratha_LY",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Pastor da Líbia romana que recusou terminantemente render vassalagem religiosa aos usurpadores arianos liderados por Genserico. Suportou a miséria do cárcere, confisco patrimonial e deportação perpétua por sua comunhão fiel com a Sé de Roma."
     },
     {
       "id": "x_163",
@@ -6546,7 +6655,8 @@
       "cidadeId": "cid_sousse_TN",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Prelado que governou a Igreja de Hadrumeto sob o terror das invasões bárbaras, sustentando o povo na fé católica ortodoxa. Foi aprisionado por ordem régia vândala e deportado para trabalhos forçados no deserto, onde consumou seu testemunho."
     },
     {
       "id": "x_164",
@@ -6560,7 +6670,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Bispo proconsular que participou da resistência católica perante o tirânico rei vândalo Hunerico no sínodo imposto de Cartago. Açoitado impiedosamente por se recusar a subscrever o arianismo, foi desterrado para definhar no Saara."
     },
     {
       "id": "x_165",
@@ -6574,7 +6685,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Pastor numida que combateu abertamente os desvios heréticos promovidos pela corte vândala contra os dogmas calcedonianos. Condenado pelo monarca ariano ao trabalho servil humilhante e banido com centenas de clérigos e leigos para o exílio."
     },
     {
       "id": "x_166",
@@ -6588,7 +6700,8 @@
       "cidadeId": "cid_istambul_TR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Grande líder monástico e mártir iconódulo durante a perseguição do imperador iconoclasta Constantino V Coprônimo. Defendeu intrepidamente a legitimidade da veneração das sagradas imagens cristãs, sendo linchado e despedaçado pela soldadesca."
     },
     {
       "id": "x_167",
@@ -6602,7 +6715,8 @@
       "cidadeId": "cid_rossano_IT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Nobre calabresa que renunciou ao século para abraçar a espiritualidade do monaquismo italo-grego sob a direção de São Nilo o Jovem. Fundou e conduziu mosteiros femininos na Calábria, destacando-se pela sabedoria diretiva e contínua oração."
     },
     {
       "id": "x_168",
@@ -6616,7 +6730,8 @@
       "cidadeId": "cid_monteprandone_IT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Grande pregador franciscano da Observância e companheiro de São João Capistrano, evangelizou multidões por toda a Europa central. Notabilizou-se pela fundação dos Montes de Piedade contra a usura e pela reconciliação de cidades dilaceradas por guerras civis."
     },
     {
       "id": "x_169",
@@ -6630,7 +6745,8 @@
       "cidadeId": "cid_hue_VN",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Jovem militar do exército imperial anamita que recusou terminantemente a ordem de seus superiores de pisar na cruz de Cristo. Despojado de sua farda e encarcerado, suportou torturas com paciência heróica antes de ser decapitado em An-Hoa."
     },
     {
       "id": "x_170",
@@ -6644,7 +6760,8 @@
       "cidadeId": "cid_lucera_IT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Frade menor conventual conhecido como o 'Padre Mestre', gastou sua vida no confessionário, no púlpito e no socorro a presidiários e indigentes. Místico contemplativo de terna devoção à Imaculada Conceição, operou insignes prodígios de conversão."
     },
     {
       "id": "x_171",
@@ -6658,7 +6775,8 @@
       "cidadeId": "cid_ancara_TR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Mercador de cereais da Galácia aprisionado sob a perseguição do imperador Aureliano por confessar abertamente a fé em Jesus Cristo. Teve mãos, pés e cabeça cravados com pregos de ferro e foi arrastado até a morte gloriosa."
     },
     {
       "id": "x_172",
@@ -6672,7 +6790,8 @@
       "cidadeId": "1123",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Virgem consagrada da Úmbria que desafiou as ameaças das autoridades romanas ao professar com fervor sua dedicação exclusiva a Cristo. Presa sob as ordens do magistrado imperial, entregou serenamente sua vida na masmorra após cruéis sofrimentos."
     },
     {
       "id": "x_173",
@@ -6686,7 +6805,8 @@
       "cidadeId": "cid_suruc_TR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Insigne teólogo e poeta da Igreja Síria Ocidental cognominado 'a Flauta do Espírito Santo', compôs centenas de homilias metrificadas. Destacou-se pela caridade imensa com os desabrigados das guerras com a Pérsia e por excelsos hinos à Virgem Maria."
     }
   ],
   "cidades": [
@@ -8157,7 +8277,7 @@
       "iso": "PY",
       "lat": -25.2637,
       "lng": -57.5759,
-      "qtd": 2,
+      "qtd": 1,
       "qtdGrafo": 0
     },
     {
@@ -9457,7 +9577,7 @@
       "nome": "Paraguai",
       "lat": -23.4425,
       "lng": -58.4438,
-      "qtd": 2,
+      "qtd": 1,
       "qtdGrafo": 0
     },
     {
