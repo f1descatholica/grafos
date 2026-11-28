@@ -4324,7 +4324,8 @@
       "cidadeId": "cid_eleuteropolis_IL",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Leitor e exorcista durante a perseguição de Diocleciano. Confessou intrepidamente a fé cristã diante do governador imperial, suportou severos tormentos corporais e foi degolado junto com Zaqueu."
     },
     {
       "id": "x_008",
@@ -4338,7 +4339,8 @@
       "cidadeId": "cid_gadara_JO",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Dedicou seu ministério eclesiástico ao serviço do altar e à assistência caritativa aos perseguidos. Preso pelas autoridades romanas, foi submetido ao suplício do cepo antes de consumar o martírio por decapitação."
     },
     {
       "id": "x_009",
@@ -4352,7 +4354,8 @@
       "cidadeId": "cid_cordova_ES",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Jovem cristão hispano-romano que resistiu com bravura às exigências imperiais de apostasia. Sobreviveu aos suplícios do fogo e à tentativa de afogamento no rio Guadalquivir, sendo finalmente decapitado no anfiteatro."
     },
     {
       "id": "x_010",
@@ -4366,7 +4369,8 @@
       "cidadeId": "cid_cordova_ES",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Encorajou seu irmão Acisclo nos cárceres e proclamou publicamente sua consagração a Cristo perante o tribunal pagão. Teve o martírio consumado por flechadas após testemunhar a execução fraterna."
     },
     {
       "id": "x_011",
@@ -4380,7 +4384,8 @@
       "cidadeId": "510",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Discípulo de Orígenes e grande mestre da escola catequética, conduziu sua grei com prudência durante terríveis perseguições e epidemias. Redigiu tratados teológicos decisivos contra o sabelianismo e o milenarismo."
     },
     {
       "id": "x_012",
@@ -4394,7 +4399,8 @@
       "cidadeId": "cid_vienne_FR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Organizou a defesa civil e espiritual de sua diocese cercada pelas tropas de Átila, o Huno. Suas súplicas e liderança garantiram a tempo o socorro do exército do general Aécio, preservando o povo do massacre."
     },
     {
       "id": "x_013",
@@ -4408,7 +4414,8 @@
       "cidadeId": "cid_avalon_FR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Monge cartuxo chamado à Inglaterra pelo rei Henrique II, notabilizou-se pela reconstrução gótica de sua catedral. Destacou-se pela corajosa defesa dos pobres e pela proteção física das comunidades judaicas perseguidas."
     },
     {
       "id": "x_014",
@@ -4422,7 +4429,8 @@
       "cidadeId": "cid_york_GB",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Nobre anglo-saxã e mestra monástica de extraordinária prudência, presidiu o histórico Sínodo de Whitby. Formou e aconselhou diversos reis, teólogos e pastores eminentes da Igreja na Britânia medieval."
     },
     {
       "id": "x_015",
@@ -4436,7 +4444,8 @@
       "cidadeId": "cid_clermont_ferrand_FR",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Principal cronista da Gália merovíngia, legou a monumental 'História dos Francos' e vidas de santos. Defendeu com tenacidade as imunidades da Igreja e a doutrina católica frente às arbitrariedades dos governantes."
     },
     {
       "id": "x_016",
@@ -4450,11 +4459,12 @@
       "cidadeId": "317",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Formado sob a orientação de Santo Ambrósio de Milão, colaborou ativamente com São Zinóbio no pastoreio toscano. Notabilizou-se pelo fervor na proclamação da Palavra e pelo auxílio constante aos necessitados."
     },
     {
       "id": "x_017",
-      "nome": "Bernardo de Narni",
+      "nome": "Bernardo",
       "atributoLiturgico": "Presbítero e Mártir",
       "diaFesta": "16 de janeiro",
       "cidade": "Narni",
@@ -4464,7 +4474,8 @@
       "cidadeId": "cid_narni_IT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Enviado por São Francisco de Assis como chefe da primeira missão franciscana aos territórios islâmicos. Pregou a fé nas praças e mesquitas de Sevilha e Marrocos, sendo decapitado pelo próprio sultão com seus confrades."
     },
     {
       "id": "x_018",
@@ -4478,11 +4489,12 @@
       "cidadeId": "cid_stroncone_IT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Sacerdote dos Frades Menores, profundo conhecedor das Sagradas Escrituras, acompanhou a expedição ao Magrebe. Proclamou publicamente a divindade de Jesus Cristo na corte sarracena antes de ser degolado."
     },
     {
       "id": "x_019",
-      "nome": "Pedro de San Gemini",
+      "nome": "Pedro",
       "atributoLiturgico": "Presbítero e Mártir",
       "diaFesta": "16 de janeiro",
       "cidade": "San Gemini",
@@ -4492,7 +4504,8 @@
       "cidadeId": "cid_san_gemini_IT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Atuou como pregador da comitiva franciscana que passou por Coimbra rumo ao norte da África. Rejeitou promessas de honras e riquezas para abandonar o Evangelho, selando seu ministério com o sangue."
     },
     {
       "id": "x_020",
@@ -4506,7 +4519,8 @@
       "cidadeId": "cid_agello_IT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Irmão franciscano leigo dedicado às tarefas servis, cuidou dos encarcerados e enfermos durante a viagem apostólica. Suportou cruéis flagelações e foi executado ao lado dos presbíteros de sua ordem."
     },
     {
       "id": "x_021",
@@ -4520,7 +4534,8 @@
       "cidadeId": "cid_narni_IT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Exerceu com profunda humildade a vida mendicante franciscana entre os cristãos escravizados na África. Teve a cabeça golpeada pela espada do monarca mouro por manter inquebrantável fidelidade a Cristo."
     },
     {
       "id": "x_022",
@@ -4534,7 +4549,8 @@
       "cidadeId": "810",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Missionário jesuíta que adotou o modo de vida dos monges ascetas hindus para evangelizar o sul da Índia. Converteu multidões e príncipes locais, acabando preso e degolado a mando do governante de Marava."
     },
     {
       "id": "x_023",
@@ -4548,7 +4564,8 @@
       "cidadeId": "cid_ganfei_PT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Cofundador do Mosteiro de Santa Cruz de Coimbra e primeiro santo de Portugal. Conselheiro destemido de D. Afonso Henriques, celebrizou-se pela integridade moral, oração contínua e libertação de cativos cristãos."
     },
     {
       "id": "x_024",
@@ -4562,7 +4579,8 @@
       "cidadeId": "cid_aljustrel_PT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Vidente das aparições marianas na Cova da Iria, cultivou uma vocação contemplativa de adoração silenciosa ao sacrário. Ofereceu seus dolorosos sofrimentos físicos com paciência heróica para consolar a Deus."
     },
     {
       "id": "x_025",
@@ -4576,7 +4594,8 @@
       "cidadeId": "cid_aljustrel_PT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Vidente das aparições marianas em Fátima, abraçou com generosidade infantil a oração contínua e a mortificação heróica. Ofereceu seus dolorosos sofrimentos na solidão hospitalar pela conversão dos pecadores e pelo Papa."
     },
     {
       "id": "x_026",
@@ -4590,7 +4609,8 @@
       "cidadeId": "cid_santo_tirso_PT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Fundador e abade do célebre Mosteiro de Celanova, pacificou conflitos entre a nobreza e conteve incursões de normandos e sarracenos. Governou com sabedoria as dioceses galego-portuguesas, renovando o fervor monástico."
     },
     {
       "id": "x_027",
@@ -4604,7 +4624,8 @@
       "cidadeId": "cid_braga_PT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Jovem catecúmeno que recusou expressamente participar de sacrifícios pagãos perante o tribunal romano. Recebeu o batismo no próprio sangue ao ser degolado por sua perseverante e inabalável confissão de Cristo."
     },
     {
       "id": "x_028",
@@ -4618,7 +4639,8 @@
       "cidadeId": "cid_braga_PT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Consagrou sua juventude à vida de oração e recolhimento ascético nas terras montanhosas do Minho. Sofreu violência e morte às mãos de invasores mouriscos para resguardar a todo custo sua pureza e integridade de fé."
     },
     {
       "id": "x_029",
@@ -4632,7 +4654,8 @@
       "cidadeId": "cid_ponferrada_ES",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Nobre visigodo e metropolita insigne, redigiu célebres regras monásticas e fundou múltiplos cenóbios na Galécia e Lusitânia. Destacou-se pela profunda austeridade e pelo ordenamento pastoral da Igreja peninsular."
     },
     {
       "id": "x_030",
@@ -4646,7 +4669,8 @@
       "cidadeId": "cid_evora_PT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Venerado pela tradição como o primeiro pregador e pioneiro evangelizador das comunidades romanas no Alentejo. Selou seu apostolado missionário com o martírio durante as investidas imperiais contra o cristianismo nascente."
     },
     {
       "id": "x_031",
@@ -4660,7 +4684,8 @@
       "cidadeId": "cid_beja_PT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Diácono que viajou à corte califal de Córdova e debateu publicamente em defesa dos dogmas da Trindade e da Encarnação. Foi aprisionado, torturado e decapitado por ordem do emir após negar-se a abraçar o Islã."
     },
     {
       "id": "x_032",
@@ -4674,7 +4699,8 @@
       "cidadeId": "810",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Jovem hispano-romano aprisionado com suas irmãs pelo juiz imperial Daciano por repudiar os cultos pagãos. Manteve-se firme sob o tormento do estiramento no cavalete e foi degolado junto às praias do Tejo."
     },
     {
       "id": "x_033",
@@ -4688,7 +4714,8 @@
       "cidadeId": "810",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Recusou as adulações e pressões dos magistrados romanos para abandonar sua fé consagrada a Deus. Testemunhou o sacrifício de seu irmão Veríssimo antes de padecer açoites impiedosos e a pena capital por decapitação."
     },
     {
       "id": "x_034",
@@ -4702,7 +4729,8 @@
       "cidadeId": "810",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "A mais jovem do trio de irmãos de Olisipo, manifestou maturidade evangélica espantosa perante o tribunal gentio. Entregou serenamente a própria vida ao cutelo dos verdugos imperiais, unindo-se ao holocausto familiar."
     },
     {
       "id": "x_035",
@@ -4716,7 +4744,8 @@
       "cidadeId": "cid_ponta_delgada_PT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Pároco em Natal que conduziu sua comunidade de fiéis em fuga pelas matas potiguares sob o cerco das forças calvinistas. Foi cercado em Uruaçu, cruelmente torturado, esfolado e esquartejado com seus paroquianos."
     },
     {
       "id": "x_036",
@@ -4730,7 +4759,8 @@
       "cidadeId": "cid_porto_PT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Colono leigo que permaneceu ao lado dos sacerdotes e do povo católico nas invasões bélicas do Nordeste colonial. Recusou salvar a própria vida pela apostasia, sendo ferido e massacrado no campo de Uruaçu."
     },
     {
       "id": "x_037",
@@ -4744,7 +4774,8 @@
       "cidadeId": "cid_cabeceiras_de_basto_PT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Lavrador residente na capitania do Rio Grande, protegeu a liturgia católica contra as profanações heréticas invasoras. Foi imolado a golpes de clava e sabre enquanto proclamava louvores ao Santíssimo Sacramento."
     },
     {
       "id": "x_038",
@@ -4758,7 +4789,8 @@
       "cidadeId": null,
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Pioneiro no sertão potiguar que acompanhou os clérigos na assistência espiritual e na oração durante o cerco militar. Enfrentou com firmeza as tropas mercenárias e consumou o martírio sem esmorecer em sua profissão de fé."
     },
     {
       "id": "x_039",
@@ -4772,7 +4804,8 @@
       "cidadeId": "cid_pamplona_ES",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Fidalgo navarro estabelecido no Brasil que se destacou pela sólida defesa da fé perante a dominação calvinista. Teve o corpo dilacerado com violência bárbara no morticínio de Uruaçu por amor a Cristo e à Igreja."
     },
     {
       "id": "x_040",
@@ -4786,7 +4819,8 @@
       "cidadeId": "cid_funchal_PT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Pai de família exemplar e esteio dos fiéis perseguidos, confortou seus familiares e vizinhos ante a iminência da morte. Foi amarrado a troncos e sacrificado cruelmente enquanto invocava com fervor o nome de Jesus."
     },
     {
       "id": "x_041",
@@ -4800,7 +4834,8 @@
       "cidadeId": "cid_cernache_do_bonjardim_PT",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Herói nacional e chefe militar na Batalha de Aljubarrota, despojou-se de todas as suas riquezas e honrarias mundanas. Ingressou como modesto irmão oblato carmelita, dedicando-se inteiramente à caridade com os desvalidos."
     },
     {
       "id": "x_042",
@@ -4814,7 +4849,8 @@
       "cidadeId": "cid_ceuta_ES",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Fidalga que abandonou as intrigas da corte castelhana para viver décadas em clausura silenciosa com o rosto coberto por um véu. Fundou em Toledo a Ordem da Imaculada Conceição de estrita contemplação e adoração."
     },
     {
       "id": "x_043",
@@ -4828,7 +4864,8 @@
       "cidadeId": "cid_bacaim_IN",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Irmão leigo franciscano e hábil catequista no Japão feudal, serviu como intérprete missionário perante o shogunato. Conduzido em cortejo humilhante até a colina de Nagasaki, foi crucificado e alvejado por lanças."
     },
     {
       "id": "x_044",
@@ -4842,7 +4879,8 @@
       "cidadeId": "cid_benaulim_IN",
       "idGrafo": null,
       "temGrafo": false,
-      "urlPost": null
+      "urlPost": null,
+      "resumo": "Sacerdote oratoriano que ingressou disfarçado no Ceilão para socorrer clandestinamente os católicos perseguidos pelos holandeses. Traduziu orações, atendeu leprosos, percorreu a ilha a pé e fundou a missão cingalesa."
     },
     {
       "id": "x_045",
