@@ -89,6 +89,7 @@ var regrasDoGrafo = {
       BE: { nome: 'Bélgica', lat: 50.5039, lng: 4.4699 },
       KR: { nome: 'Coreia do Sul', lat: 35.9078, lng: 127.7669 },
       VN: { nome: 'Vietnã', lat: 14.0583, lng: 108.2772 },
+	  LY: { nome: 'Líbia', lat: 26.3351, lng: 17.2283 },
       UG: { nome: 'Uganda', lat: 1.3733, lng: 32.2903 }
     }
   }
