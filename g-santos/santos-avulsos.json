@@ -82,7 +82,8 @@
     "iso": "IL",
     "lat": 31.6128,
     "lng": 34.8978,
-    "data_morte": "17 de novembro de 303"
+    "data_morte": "17 de novembro de 303",
+    "resumo": "Leitor e exorcista durante a perseguição de Diocleciano. Confessou intrepidamente a fé cristã diante do governador imperial, suportou severos tormentos corporais e foi degolado junto com Zaqueu."
   },
   {
     "id": "x_008",
@@ -94,7 +95,8 @@
     "iso": "JO",
     "lat": 32.6542,
     "lng": 35.6841,
-    "data_morte": "17 de novembro de 303"
+    "data_morte": "17 de novembro de 303",
+    "resumo": "Dedicou seu ministério eclesiástico ao serviço do altar e à assistência caritativa aos perseguidos. Preso pelas autoridades romanas, foi submetido ao suplício do cepo antes de consumar o martírio por decapitação."
   },
   {
     "id": "x_009",
@@ -106,7 +108,8 @@
     "iso": "ES",
     "lat": 37.8882,
     "lng": -4.7794,
-    "data_morte": "cerca de 304"
+    "data_morte": "cerca de 304",
+    "resumo": "Jovem cristão hispano-romano que resistiu com bravura às exigências imperiais de apostasia. Sobreviveu aos suplícios do fogo e à tentativa de afogamento no rio Guadalquivir, sendo finalmente decapitado no anfiteatro."
   },
   {
     "id": "x_010",
@@ -118,7 +121,8 @@
     "iso": "ES",
     "lat": 37.8882,
     "lng": -4.7794,
-    "data_morte": "cerca de 304"
+    "data_morte": "cerca de 304",
+    "resumo": "Encorajou seu irmão Acisclo nos cárceres e proclamou publicamente sua consagração a Cristo perante o tribunal pagão. Teve o martírio consumado por flechadas após testemunhar a execução fraterna."
   },
   {
     "id": "x_011",
@@ -130,7 +134,8 @@
     "iso": "EG",
     "lat": 31.2001,
     "lng": 29.9187,
-    "data_morte": "22 de março de 265"
+    "data_morte": "22 de março de 265",
+    "resumo": "Discípulo de Orígenes e grande mestre da escola catequética, conduziu sua grei com prudência durante terríveis perseguições e epidemias. Redigiu tratados teológicos decisivos contra o sabelianismo e o milenarismo."
   },
   {
     "id": "x_012",
@@ -142,7 +147,8 @@
     "iso": "FR",
     "lat": 45.525,
     "lng": 4.8744,
-    "data_morte": "cerca de 453"
+    "data_morte": "cerca de 453",
+    "resumo": "Organizou a defesa civil e espiritual de sua diocese cercada pelas tropas de Átila, o Huno. Suas súplicas e liderança garantiram a tempo o socorro do exército do general Aécio, preservando o povo do massacre."
   },
   {
     "id": "x_013",
@@ -154,9 +160,10 @@
     "iso": "FR",
     "lat": 45.4244,
     "lng": 6.0175,
-    "data_morte": "16 de novembro de 1200"
+    "data_morte": "16 de novembro de 1200",
+    "resumo": "Monge cartuxo chamado à Inglaterra pelo rei Henrique II, notabilizou-se pela reconstrução gótica de sua catedral. Destacou-se pela corajosa defesa dos pobres e pela proteção física das comunidades judaicas perseguidas."
   },
-{
+  {
     "id": "x_014",
     "nome": "Hilda de Whitby",
     "atributo_liturgico": "Abadessa",
@@ -166,7 +173,8 @@
     "iso": "GB",
     "lat": 53.9599,
     "lng": -1.0873,
-    "data_morte": "17 de novembro de 680"
+    "data_morte": "17 de novembro de 680",
+    "resumo": "Nobre anglo-saxã e mestra monástica de extraordinária prudência, presidiu o histórico Sínodo de Whitby. Formou e aconselhou diversos reis, teólogos e pastores eminentes da Igreja na Britânia medieval."
   },
   {
     "id": "x_015",
@@ -178,7 +186,8 @@
     "iso": "FR",
     "lat": 45.7772,
     "lng": 3.087,
-    "data_morte": "17 de novembro de 594"
+    "data_morte": "17 de novembro de 594",
+    "resumo": "Principal cronista da Gália merovíngia, legou a monumental 'História dos Francos' e vidas de santos. Defendeu com tenacidade as imunidades da Igreja e a doutrina católica frente às arbitrariedades dos governantes."
   },
   {
     "id": "x_016",
@@ -190,11 +199,12 @@
     "iso": "IT",
     "lat": 43.7696,
     "lng": 11.2558,
-    "data_morte": "cerca de 422"
+    "data_morte": "cerca de 422",
+    "resumo": "Formado sob a orientação de Santo Ambrósio de Milão, colaborou ativamente com São Zinóbio no pastoreio toscano. Notabilizou-se pelo fervor na proclamação da Palavra e pelo auxílio constante aos necessitados."
   },
   {
     "id": "x_017",
-    "nome": "Bernardo de Narni",
+    "nome": "Bernardo",
     "atributo_liturgico": "Presbítero e Mártir",
     "dia_festa_liturgica": "16 de janeiro",
     "cidade_nascimento": "Narni",
@@ -202,7 +212,8 @@
     "iso": "IT",
     "lat": 42.5173,
     "lng": 12.5165,
-    "data_morte": "16 de janeiro de 1220"
+    "data_morte": "16 de janeiro de 1220",
+    "resumo": "Enviado por São Francisco de Assis como chefe da primeira missão franciscana aos territórios islâmicos. Pregou a fé nas praças e mesquitas de Sevilha e Marrocos, sendo decapitado pelo próprio sultão com seus confrades."
   },
   {
     "id": "x_018",
@@ -214,11 +225,12 @@
     "iso": "IT",
     "lat": 42.4975,
     "lng": 12.6644,
-    "data_morte": "16 de janeiro de 1220"
+    "data_morte": "16 de janeiro de 1220",
+    "resumo": "Sacerdote dos Frades Menores, profundo conhecedor das Sagradas Escrituras, acompanhou a expedição ao Magrebe. Proclamou publicamente a divindade de Jesus Cristo na corte sarracena antes de ser degolado."
   },
   {
     "id": "x_019",
-    "nome": "Pedro de San Gemini",
+    "nome": "Pedro",
     "atributo_liturgico": "Presbítero e Mártir",
     "dia_festa_liturgica": "16 de janeiro",
     "cidade_nascimento": "San Gemini",
@@ -226,7 +238,8 @@
     "iso": "IT",
     "lat": 42.6133,
     "lng": 12.5467,
-    "data_morte": "16 de janeiro de 1220"
+    "data_morte": "16 de janeiro de 1220",
+    "resumo": "Atuou como pregador da comitiva franciscana que passou por Coimbra rumo ao norte da África. Rejeitou promessas de honras e riquezas para abandonar o Evangelho, selando seu ministério com o sangue."
   },
   {
     "id": "x_020",
@@ -238,7 +251,8 @@
     "iso": "IT",
     "lat": 43.0847,
     "lng": 12.2197,
-    "data_morte": "16 de janeiro de 1220"
+    "data_morte": "16 de janeiro de 1220",
+    "resumo": "Irmão franciscano leigo dedicado às tarefas servis, cuidou dos encarcerados e enfermos durante a viagem apostólica. Suportou cruéis flagelações e foi executado ao lado dos presbíteros de sua ordem."
   },
   {
     "id": "x_021",
@@ -250,7 +264,8 @@
     "iso": "IT",
     "lat": 42.5173,
     "lng": 12.5165,
-    "data_morte": "16 de janeiro de 1220"
+    "data_morte": "16 de janeiro de 1220",
+    "resumo": "Exerceu com profunda humildade a vida mendicante franciscana entre os cristãos escravizados na África. Teve a cabeça golpeada pela espada do monarca mouro por manter inquebrantável fidelidade a Cristo."
   },
   {
     "id": "x_022",
@@ -262,7 +277,8 @@
     "iso": "PT",
     "lat": 38.7223,
     "lng": -9.1393,
-    "data_morte": "4 de fevereiro de 1693"
+    "data_morte": "4 de fevereiro de 1693",
+    "resumo": "Missionário jesuíta que adotou o modo de vida dos monges ascetas hindus para evangelizar o sul da Índia. Converteu multidões e príncipes locais, acabando preso e degolado a mando do governante de Marava."
   },
   {
     "id": "x_023",
@@ -274,7 +290,8 @@
     "iso": "PT",
     "lat": 42.0406,
     "lng": -8.6272,
-    "data_morte": "18 de fevereiro de 1162"
+    "data_morte": "18 de fevereiro de 1162",
+    "resumo": "Cofundador do Mosteiro de Santa Cruz de Coimbra e primeiro santo de Portugal. Conselheiro destemido de D. Afonso Henriques, celebrizou-se pela integridade moral, oração contínua e libertação de cativos cristãos."
   },
   {
     "id": "x_024",
@@ -286,7 +303,8 @@
     "iso": "PT",
     "lat": 39.6175,
     "lng": -8.6672,
-    "data_morte": "4 de abril de 1919"
+    "data_morte": "4 de abril de 1919",
+    "resumo": "Vidente das aparições marianas na Cova da Iria, cultivou uma vocação contemplativa de adoração silenciosa ao sacrário. Ofereceu seus dolorosos sofrimentos físicos com paciência heróica para consolar a Deus."
   },
   {
     "id": "x_025",
@@ -298,7 +316,8 @@
     "iso": "PT",
     "lat": 39.6175,
     "lng": -8.6672,
-    "data_morte": "20 de fevereiro de 1920"
+    "data_morte": "20 de fevereiro de 1920",
+    "resumo": "Vidente das aparições marianas em Fátima, abraçou com generosidade infantil a oração contínua e a mortificação heróica. Ofereceu seus dolorosos sofrimentos na solidão hospitalar pela conversão dos pecadores e pelo Papa."
   },
   {
     "id": "x_026",
@@ -310,7 +329,8 @@
     "iso": "PT",
     "lat": 41.3431,
     "lng": -8.4738,
-    "data_morte": "1 de março de 977"
+    "data_morte": "1 de março de 977",
+    "resumo": "Fundador e abade do célebre Mosteiro de Celanova, pacificou conflitos entre a nobreza e conteve incursões de normandos e sarracenos. Governou com sabedoria as dioceses galego-portuguesas, renovando o fervor monástico."
   },
   {
     "id": "x_027",
@@ -322,7 +342,8 @@
     "iso": "PT",
     "lat": 41.5454,
     "lng": -8.4265,
-    "data_morte": "cerca de 303"
+    "data_morte": "cerca de 303",
+    "resumo": "Jovem catecúmeno que recusou expressamente participar de sacrifícios pagãos perante o tribunal romano. Recebeu o batismo no próprio sangue ao ser degolado por sua perseverante e inabalável confissão de Cristo."
   },
   {
     "id": "x_028",
@@ -334,7 +355,8 @@
     "iso": "PT",
     "lat": 41.5454,
     "lng": -8.4265,
-    "data_morte": "cerca de 1050"
+    "data_morte": "cerca de 1050",
+    "resumo": "Consagrou sua juventude à vida de oração e recolhimento ascético nas terras montanhosas do Minho. Sofreu violência e morte às mãos de invasores mouriscos para resguardar a todo custo sua pureza e integridade de fé."
   },
   {
     "id": "x_029",
@@ -346,7 +368,8 @@
     "iso": "ES",
     "lat": 42.5466,
     "lng": -6.5909,
-    "data_morte": "16 de abril de 665"
+    "data_morte": "16 de abril de 665",
+    "resumo": "Nobre visigodo e metropolita insigne, redigiu célebres regras monásticas e fundou múltiplos cenóbios na Galécia e Lusitânia. Destacou-se pela profunda austeridade e pelo ordenamento pastoral da Igreja peninsular."
   },
   {
     "id": "x_030",
@@ -358,7 +381,8 @@
     "iso": "PT",
     "lat": 38.5714,
     "lng": -7.9135,
-    "data_morte": "cerca de 100"
+    "data_morte": "cerca de 100",
+    "resumo": "Venerado pela tradição como o primeiro pregador e pioneiro evangelizador das comunidades romanas no Alentejo. Selou seu apostolado missionário com o martírio durante as investidas imperiais contra o cristianismo nascente."
   },
   {
     "id": "x_031",
@@ -370,7 +394,8 @@
     "iso": "PT",
     "lat": 37.9942,
     "lng": -7.8683,
-    "data_morte": "16 de julho de 851"
+    "data_morte": "16 de julho de 851",
+    "resumo": "Diácono que viajou à corte califal de Córdova e debateu publicamente em defesa dos dogmas da Trindade e da Encarnação. Foi aprisionado, torturado e decapitado por ordem do emir após negar-se a abraçar o Islã."
   },
   {
     "id": "x_032",
@@ -382,7 +407,8 @@
     "iso": "PT",
     "lat": 38.7223,
     "lng": -9.1393,
-    "data_morte": "cerca de 304"
+    "data_morte": "cerca de 304",
+    "resumo": "Jovem hispano-romano aprisionado com suas irmãs pelo juiz imperial Daciano por repudiar os cultos pagãos. Manteve-se firme sob o tormento do estiramento no cavalete e foi degolado junto às praias do Tejo."
   },
   {
     "id": "x_033",
@@ -394,7 +420,8 @@
     "iso": "PT",
     "lat": 38.7223,
     "lng": -9.1393,
-    "data_morte": "cerca de 304"
+    "data_morte": "cerca de 304",
+    "resumo": "Recusou as adulações e pressões dos magistrados romanos para abandonar sua fé consagrada a Deus. Testemunhou o sacrifício de seu irmão Veríssimo antes de padecer açoites impiedosos e a pena capital por decapitação."
   },
   {
     "id": "x_034",
@@ -406,7 +433,8 @@
     "iso": "PT",
     "lat": 38.7223,
     "lng": -9.1393,
-    "data_morte": "cerca de 304"
+    "data_morte": "cerca de 304",
+    "resumo": "A mais jovem do trio de irmãos de Olisipo, manifestou maturidade evangélica espantosa perante o tribunal gentio. Entregou serenamente a própria vida ao cutelo dos verdugos imperiais, unindo-se ao holocausto familiar."
   },
   {
     "id": "x_035",
@@ -418,7 +446,8 @@
     "iso": "PT",
     "lat": 37.7412,
     "lng": -25.6756,
-    "data_morte": "3 de outubro de 1645"
+    "data_morte": "3 de outubro de 1645",
+    "resumo": "Pároco em Natal que conduziu sua comunidade de fiéis em fuga pelas matas potiguares sob o cerco das forças calvinistas. Foi cercado em Uruaçu, cruelmente torturado, esfolado e esquartejado com seus paroquianos."
   },
   {
     "id": "x_036",
@@ -430,7 +459,8 @@
     "iso": "PT",
     "lat": 41.1579,
     "lng": -8.6291,
-    "data_morte": "3 de outubro de 1645"
+    "data_morte": "3 de outubro de 1645",
+    "resumo": "Colono leigo que permaneceu ao lado dos sacerdotes e do povo católico nas invasões bélicas do Nordeste colonial. Recusou salvar a própria vida pela apostasia, sendo ferido e massacrado no campo de Uruaçu."
   },
   {
     "id": "x_037",
@@ -442,7 +472,8 @@
     "iso": "PT",
     "lat": 41.5126,
     "lng": -8.0076,
-    "data_morte": "3 de outubro de 1645"
+    "data_morte": "3 de outubro de 1645",
+    "resumo": "Lavrador residente na capitania do Rio Grande, protegeu a liturgia católica contra as profanações heréticas invasoras. Foi imolado a golpes de clava e sabre enquanto proclamava louvores ao Santíssimo Sacramento."
   },
   {
     "id": "x_038",
@@ -451,7 +482,8 @@
     "dia_festa_liturgica": "3 de outubro",
     "pais_nascimento": "Portugal",
     "iso": "PT",
-    "data_morte": "3 de outubro de 1645"
+    "data_morte": "3 de outubro de 1645",
+    "resumo": "Pioneiro no sertão potiguar que acompanhou os clérigos na assistência espiritual e na oração durante o cerco militar. Enfrentou com firmeza as tropas mercenárias e consumou o martírio sem esmorecer em sua profissão de fé."
   },
   {
     "id": "x_039",
@@ -463,7 +495,8 @@
     "iso": "ES",
     "lat": 42.8125,
     "lng": -1.6458,
-    "data_morte": "3 de outubro de 1645"
+    "data_morte": "3 de outubro de 1645",
+    "resumo": "Fidalgo navarro estabelecido no Brasil que se destacou pela sólida defesa da fé perante a dominação calvinista. Teve o corpo dilacerado com violência bárbara no morticínio de Uruaçu por amor a Cristo e à Igreja."
   },
   {
     "id": "x_040",
@@ -475,7 +508,8 @@
     "iso": "PT",
     "lat": 32.65,
     "lng": -16.9086,
-    "data_morte": "3 de outubro de 1645"
+    "data_morte": "3 de outubro de 1645",
+    "resumo": "Pai de família exemplar e esteio dos fiéis perseguidos, confortou seus familiares e vizinhos ante a iminência da morte. Foi amarrado a troncos e sacrificado cruelmente enquanto invocava com fervor o nome de Jesus."
   },
   {
     "id": "x_041",
@@ -487,7 +521,8 @@
     "iso": "PT",
     "lat": 39.8142,
     "lng": -8.1889,
-    "data_morte": "1 de novembro de 1431"
+    "data_morte": "1 de novembro de 1431",
+    "resumo": "Herói nacional e chefe militar na Batalha de Aljubarrota, despojou-se de todas as suas riquezas e honrarias mundanas. Ingressou como modesto irmão oblato carmelita, dedicando-se inteiramente à caridade com os desvalidos."
   },
   {
     "id": "x_042",
@@ -499,7 +534,8 @@
     "iso": "ES",
     "lat": 35.8894,
     "lng": -5.3198,
-    "data_morte": "16 de agosto de 1492"
+    "data_morte": "16 de agosto de 1492",
+    "resumo": "Fidalga que abandonou as intrigas da corte castelhana para viver décadas em clausura silenciosa com o rosto coberto por um véu. Fundou em Toledo a Ordem da Imaculada Conceição de estrita contemplação e adoração."
   },
   {
     "id": "x_043",
@@ -511,7 +547,8 @@
     "iso": "IN",
     "lat": 19.34,
     "lng": 72.81,
-    "data_morte": "5 de fevereiro de 1597"
+    "data_morte": "5 de fevereiro de 1597",
+    "resumo": "Irmão leigo franciscano e hábil catequista no Japão feudal, serviu como intérprete missionário perante o shogunato. Conduzido em cortejo humilhante até a colina de Nagasaki, foi crucificado e alvejado por lanças."
   },
   {
     "id": "x_044",
@@ -523,7 +560,8 @@
     "iso": "IN",
     "lat": 15.2539,
     "lng": 73.9317,
-    "data_morte": "16 de janeiro de 1711"
+    "data_morte": "16 de janeiro de 1711",
+    "resumo": "Sacerdote oratoriano que ingressou disfarçado no Ceilão para socorrer clandestinamente os católicos perseguidos pelos holandeses. Traduziu orações, atendeu leprosos, percorreu a ilha a pé e fundou a missão cingalesa."
   },
   {
     "id": "x_045",
