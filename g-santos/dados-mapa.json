@@ -11210,6 +11210,14 @@
       "lng": 17.2283,
       "qtd": 2,
       "qtdGrafo": 0
+    },
+    {
+      "iso": "CN",
+      "nome": "China",
+      "lat": 35.8617,
+      "lng": 104.1954,
+      "qtd": 1,
+      "qtdGrafo": 0
     }
   ]
 }
