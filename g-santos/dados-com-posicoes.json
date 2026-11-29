@@ -1083,8 +1083,8 @@
       "localNasc": "300",
       "dataMorte": "cerca de 165",
       "urlPost": "https://f1descatholica.blogspot.com/2026/06/19-junho-ss-gervasio-e-protasio.html",
-      "x": 421,
-      "y": 1012.5
+      "x": 159,
+      "y": 937.5
     },
     {
       "id": "1162",
@@ -1095,8 +1095,8 @@
       "localNasc": "300",
       "dataMorte": "cerca de 165",
       "urlPost": "https://f1descatholica.blogspot.com/2026/06/19-junho-ss-gervasio-e-protasio.html",
-      "x": 159,
-      "y": 937.5
+      "x": 421,
+      "y": 1012.5
     },
     {
       "id": "236",
@@ -1364,8 +1364,8 @@
       "localNasc": "512",
       "dataMorte": "cerca de 120",
       "urlPost": "https://f1descatholica.blogspot.com/2025/02/liturgia-diaria-15-fev-s-faustino-e.html",
-      "x": -1371,
-      "y": 937.5
+      "x": -1605,
+      "y": 1012.5
     },
     {
       "id": "1165",
@@ -1376,8 +1376,8 @@
       "localNasc": "512",
       "dataMorte": "cerca de 120",
       "urlPost": "https://f1descatholica.blogspot.com/2025/02/liturgia-diaria-15-fev-s-faustino-e.html",
-      "x": -1619,
-      "y": 1012.5
+      "x": -1357,
+      "y": 937.5
     },
     {
       "id": "427",
@@ -1629,8 +1629,8 @@
       "localNasc": "26",
       "dataMorte": "cerca de 100",
       "urlPost": "https://f1descatholica.blogspot.com/2025/05/12-maio-ss-nereu-aquileu-domitila-e.html",
-      "x": 613,
-      "y": 787.5
+      "x": 365,
+      "y": 862.5
     },
     {
       "id": "1170",
@@ -1641,8 +1641,8 @@
       "localNasc": "26",
       "dataMorte": "cerca de 100",
       "urlPost": "https://f1descatholica.blogspot.com/2025/05/12-maio-ss-nereu-aquileu-domitila-e.html",
-      "x": 379,
-      "y": 862.5
+      "x": 599,
+      "y": 787.5
     },
     {
       "id": "1171",
@@ -4946,8 +4946,8 @@
       "grupo": "localizacao",
       "pais": "França",
       "iso": "FR",
-      "x": -70,
-      "y": 4387.5
+      "x": 318,
+      "y": 4462.5
     },
     {
       "id": "500",
@@ -5149,8 +5149,8 @@
       "iso": "TN",
       "lat": 36.8531,
       "lng": 10.3231,
-      "x": 297,
-      "y": 4462.5
+      "x": -49,
+      "y": 4387.5
     },
     {
       "id": "517",
@@ -5346,8 +5346,8 @@
       "iso": "PE",
       "lat": -12.0464,
       "lng": -77.0428,
-      "x": 1302,
-      "y": 5212.5
+      "x": 914,
+      "y": 5137.5
     },
     {
       "id": "807",
@@ -5435,8 +5435,8 @@
       "iso": "PS",
       "lat": 31.7054,
       "lng": 35.2024,
-      "x": 956,
-      "y": 5137.5
+      "x": 1260,
+      "y": 5212.5
     },
     {
       "id": "816",
@@ -11660,17 +11660,17 @@
     {
       "from": "204",
       "to": "26",
-      "texto": "martirizados em"
+      "texto": "martirizados em / nasceram em"
     },
     {
       "from": "1143",
       "to": "26",
-      "texto": "martirizada em"
+      "texto": "martirizada em / nasceu em"
     },
     {
       "from": "1144",
       "to": "26",
-      "texto": "martirizada em"
+      "texto": "martirizada em / nasceu em"
     },
     {
       "from": "205",
@@ -11745,12 +11745,12 @@
     {
       "from": "226",
       "to": "26",
-      "texto": "martirizado em"
+      "texto": "martirizado em / nasceu em"
     },
     {
       "from": "1148",
       "to": "26",
-      "texto": "martirizado em"
+      "texto": "martirizado em / nasceu em"
     },
     {
       "from": "230",
@@ -11775,7 +11775,7 @@
     {
       "from": "1162",
       "to": "300",
-      "texto": "martirizado em"
+      "texto": "martirizado em / nasceu em"
     },
     {
       "from": "234",
@@ -11790,7 +11790,7 @@
     {
       "from": "1163",
       "to": "26",
-      "texto": "martirizado em"
+      "texto": "martirizado em / nasceu em"
     },
     {
       "from": "6",
@@ -11895,7 +11895,7 @@
     {
       "from": "229",
       "to": "1068",
-      "texto": "bispo de"
+      "texto": "bispo de / nasceu em"
     },
     {
       "from": "231",
@@ -12010,7 +12010,7 @@
     {
       "from": "404",
       "to": "26",
-      "texto": "sede em"
+      "texto": "sede em / nasceu em"
     },
     {
       "from": "405",
@@ -12045,7 +12045,7 @@
     {
       "from": "408",
       "to": "26",
-      "texto": "sede em"
+      "texto": "sede em / nasceu em"
     },
     {
       "from": "409",
@@ -12110,7 +12110,7 @@
     {
       "from": "419",
       "to": "1068",
-      "texto": "martirizada em"
+      "texto": "martirizada em / nasceu em"
     },
     {
       "from": "420",
@@ -12150,7 +12150,7 @@
     {
       "from": "1165",
       "to": "512",
-      "texto": "martirizado em"
+      "texto": "martirizado em / nasceu em"
     },
     {
       "from": "427",
@@ -12185,7 +12185,7 @@
     {
       "from": "1166",
       "to": "516",
-      "texto": "martirizada em"
+      "texto": "martirizada em / nasceu em"
     },
     {
       "from": "433",
@@ -12265,12 +12265,12 @@
     {
       "from": "1167",
       "to": "26",
-      "texto": "martirizado em"
+      "texto": "martirizado em / nasceu em"
     },
     {
       "from": "1168",
       "to": "26",
-      "texto": "martirizado em"
+      "texto": "martirizado em / nasceu em"
     },
     {
       "from": "449",
@@ -12305,7 +12305,7 @@
     {
       "from": "454",
       "to": "26",
-      "texto": "sede em"
+      "texto": "sede em / nasceu em"
     },
     {
       "from": "455",
@@ -12385,12 +12385,12 @@
     {
       "from": "1170",
       "to": "26",
-      "texto": "martirizado em"
+      "texto": "martirizado em / nasceu em"
     },
     {
       "from": "1171",
       "to": "26",
-      "texto": "martirizada em"
+      "texto": "martirizada em / nasceu em"
     },
     {
       "from": "1172",
@@ -12415,7 +12415,7 @@
     {
       "from": "611",
       "to": "1104",
-      "texto": "bispo de"
+      "texto": "bispo de / nasceu em"
     },
     {
       "from": "612",
@@ -12465,7 +12465,7 @@
     {
       "from": "621",
       "to": "1108",
-      "texto": "viveu em"
+      "texto": "viveu em / nasceu em"
     },
     {
       "from": "622",
@@ -12535,12 +12535,12 @@
     {
       "from": "1173",
       "to": "26",
-      "texto": "martirizado em"
+      "texto": "martirizado em / nasceu em"
     },
     {
       "from": "1174",
       "to": "26",
-      "texto": "martirizado em"
+      "texto": "martirizado em / nasceu em"
     },
     {
       "from": "635",
@@ -12555,7 +12555,7 @@
     {
       "from": "1175",
       "to": "26",
-      "texto": "martirizada em"
+      "texto": "martirizada em / nasceu em"
     },
     {
       "from": "637",
@@ -12565,7 +12565,7 @@
     {
       "from": "1176",
       "to": "1084",
-      "texto": "martirizado em"
+      "texto": "martirizado em / nasceu em"
     },
     {
       "from": "638",
@@ -12665,22 +12665,22 @@
     {
       "from": "657",
       "to": "26",
-      "texto": "martirizado em"
+      "texto": "martirizado em / nasceu em"
     },
     {
       "from": "1155",
       "to": "26",
-      "texto": "martirizado em"
+      "texto": "martirizado em / nasceu em"
     },
     {
       "from": "658",
       "to": "26",
-      "texto": "sede em"
+      "texto": "sede em / nasceu em"
     },
     {
       "from": "1156",
       "to": "516",
-      "texto": "bispo/mártir em"
+      "texto": "bispo/mártir em / nasceu em"
     },
     {
       "from": "659",
@@ -12720,7 +12720,7 @@
     {
       "from": "1177",
       "to": "138",
-      "texto": "martirizada em"
+      "texto": "martirizada em / nasceu em"
     },
     {
       "from": "666",
@@ -12910,7 +12910,7 @@
     {
       "from": "699",
       "to": "1083",
-      "texto": "bispo de"
+      "texto": "bispo de / nasceu em"
     },
     {
       "from": "700",
@@ -13030,7 +13030,7 @@
     {
       "from": "722",
       "to": "806",
-      "texto": "atuou em"
+      "texto": "atuou em / nasceu em"
     },
     {
       "from": "723",
@@ -13258,11 +13258,6 @@
       "texto": "nasceu em"
     },
     {
-      "from": "722",
-      "to": "806",
-      "texto": "nasceu em"
-    },
-    {
       "from": "71",
       "to": "1061",
       "texto": "nasceu em"
@@ -13298,21 +13293,6 @@
       "texto": "nasceu em"
     },
     {
-      "from": "204",
-      "to": "26",
-      "texto": "nasceram em"
-    },
-    {
-      "from": "1143",
-      "to": "26",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "1144",
-      "to": "26",
-      "texto": "nasceu em"
-    },
-    {
       "from": "205",
       "to": "1067",
       "texto": "nasceu em"
@@ -13328,28 +13308,8 @@
       "texto": "nasceu em"
     },
     {
-      "from": "226",
-      "to": "26",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "1148",
-      "to": "26",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "229",
-      "to": "1068",
-      "texto": "nasceu em"
-    },
-    {
       "from": "231",
       "to": "1069",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "1162",
-      "to": "300",
       "texto": "nasceu em"
     },
     {
@@ -13358,23 +13318,8 @@
       "texto": "nasceu em"
     },
     {
-      "from": "1163",
-      "to": "26",
-      "texto": "nasceu em"
-    },
-    {
       "from": "400",
       "to": "1071",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "404",
-      "to": "26",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "408",
-      "to": "26",
       "texto": "nasceu em"
     },
     {
@@ -13383,33 +13328,8 @@
       "texto": "nasceu em"
     },
     {
-      "from": "419",
-      "to": "1068",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "1165",
-      "to": "512",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "1166",
-      "to": "516",
-      "texto": "nasceu em"
-    },
-    {
       "from": "447",
       "to": "1072",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "1167",
-      "to": "26",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "1168",
-      "to": "26",
       "texto": "nasceu em"
     },
     {
@@ -13423,23 +13343,8 @@
       "texto": "nasceu em"
     },
     {
-      "from": "454",
-      "to": "26",
-      "texto": "nasceu em"
-    },
-    {
       "from": "604",
       "to": "1075",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "1170",
-      "to": "26",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "1171",
-      "to": "26",
       "texto": "nasceu em"
     },
     {
@@ -13458,28 +13363,8 @@
       "texto": "nasceu em"
     },
     {
-      "from": "1173",
-      "to": "26",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "1174",
-      "to": "26",
-      "texto": "nasceu em"
-    },
-    {
       "from": "635",
       "to": "1078",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "1175",
-      "to": "26",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "1176",
-      "to": "1084",
       "texto": "nasceu em"
     },
     {
@@ -13488,34 +13373,9 @@
       "texto": "nasceu em"
     },
     {
-      "from": "657",
-      "to": "26",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "1155",
-      "to": "26",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "658",
-      "to": "26",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "1156",
-      "to": "516",
-      "texto": "nasceu em"
-    },
-    {
       "from": "663",
       "to": "1080",
       "texto": "nasceram em"
-    },
-    {
-      "from": "1177",
-      "to": "138",
-      "texto": "nasceu em"
     },
     {
       "from": "683",
@@ -13530,11 +13390,6 @@
     {
       "from": "693",
       "to": "1082",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "699",
-      "to": "1083",
       "texto": "nasceu em"
     },
     {
@@ -13643,11 +13498,6 @@
       "texto": "nasceu em"
     },
     {
-      "from": "611",
-      "to": "1104",
-      "texto": "nasceu em"
-    },
-    {
       "from": "614",
       "to": "1105",
       "texto": "nasceu em"
@@ -13660,11 +13510,6 @@
     {
       "from": "617",
       "to": "1107",
-      "texto": "nasceu em"
-    },
-    {
-      "from": "621",
-      "to": "1108",
       "texto": "nasceu em"
     },
     {
