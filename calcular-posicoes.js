@@ -715,12 +715,88 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
   var nosPorId = {};
   (todosNos || []).forEach(function(n) { nosPorId[String(n.id)] = n; });
 
+  var setasPorFrom = {};
   var setasPorTo = {};
   (todosSetas || []).forEach(function(s) {
+    var de = String(s.from);
     var para = String(s.to);
+    if (!setasPorFrom[de]) setasPorFrom[de] = [];
+    setasPorFrom[de].push(s);
     if (!setasPorTo[para]) setasPorTo[para] = [];
     setasPorTo[para].push(s);
   });
+
+  var rotulosNiveisMapa = (regrasCarregadas && regrasCarregadas.layout && regrasCarregadas.layout.rotulosNiveis) || {};
+  var RE_SIMETRICO = /^(AMIGO DE|AMIGA DE|IRMAO DE|IRMA DE|CASADOS|COMPANHEIROS|MISSIONARIO COM)$/;
+
+  function extrairRelacoesDoNo(n) {
+    var idStr = String(n.id);
+    var porNivel = {};
+    var lacosSantos = [];
+    var vistos = new Set();
+
+    function registrarFrase(chaveNivel, frase, ehSanto) {
+      var f = String(frase || '').trim();
+      if (!f) return;
+      var chaveDup = chaveNivel + '|' + f;
+      if (vistos.has(chaveDup)) return;
+      vistos.add(chaveDup);
+      if (ehSanto) {
+        lacosSantos.push(f);
+      } else {
+        if (!porNivel[chaveNivel]) porNivel[chaveNivel] = [];
+        porNivel[chaveNivel].push(f);
+      }
+    }
+
+    (setasPorFrom[idStr] || []).forEach(function(s) {
+      if (s[campoIgnorarMapa] === true) return;
+      var dest = nosPorId[String(s.to)];
+      if (!dest) return;
+      var mesValD = dest[campoMesNumero];
+      if ((mesValD !== undefined && mesValD !== null && !isNaN(Number(mesValD))) || dest.level === nivelTitulos) return;
+      var txt = String(s.texto || '').trim();
+      var txtNorm = normalizarSemAcentoMaiuscula(txt);
+      if (txtNorm.indexOf('NASCEU') === 0 || txtNorm.indexOf('NASCERAM') === 0) return;
+      var frase = txt ? (txt + ' ' + String(dest.label || '').trim()) : String(dest.label || '').trim();
+      if (niveisSet.has(dest.level)) registrarFrase('santos', frase, true);
+      else if (rotulosNiveisMapa[dest.level] !== undefined) registrarFrase(String(dest.level), frase, false);
+    });
+
+    (setasPorTo[idStr] || []).forEach(function(s) {
+      if (s[campoIgnorarMapa] === true) return;
+      var orig = nosPorId[String(s.from)];
+      if (!orig) return;
+      var mesValO = orig[campoMesNumero];
+      if ((mesValO !== undefined && mesValO !== null && !isNaN(Number(mesValO))) || orig.level === nivelTitulos) return;
+      var txt = String(s.texto || '').trim();
+      var txtNorm = normalizarSemAcentoMaiuscula(txt);
+      var nomeOrig = String(orig.label || '').trim();
+      var frase = RE_SIMETRICO.test(txtNorm)
+        ? (txt ? (txt + ' ' + nomeOrig) : nomeOrig)
+        : (txt ? (nomeOrig + ' (' + txt + ')') : nomeOrig);
+      if (niveisSet.has(orig.level)) registrarFrase('santos', frase, true);
+      else if (rotulosNiveisMapa[orig.level] !== undefined) registrarFrase(String(orig.level), frase, false);
+    });
+
+    function formatarLinha(lista) {
+      var unido = lista.join('; ').trim();
+      if (!unido) return '';
+      unido = unido.charAt(0).toUpperCase() + unido.slice(1);
+      return unido.endsWith('.') ? unido : (unido + '.');
+    }
+
+    var linhas = [];
+    Object.keys(porNivel).map(Number).sort(function(a, b) { return a - b; }).forEach(function(lvl) {
+      var f = formatarLinha(porNivel[String(lvl)]);
+      if (f) linhas.push(f);
+    });
+    if (lacosSantos.length > 0) {
+      var fl = formatarLinha(lacosSantos);
+      if (fl) linhas.push(fl);
+    }
+    return linhas;
+  }
 
   var qtdExcluidosAplicados = 0;
   var comConflito = [];
@@ -863,6 +939,7 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
       anoInvalidoTexto: anoInvalidoTexto,
       dataMorteGrafo: dataMorteGrafo,
       resumo: n.resumo ? String(n.resumo).trim() : '',
+      relacoes: extrairRelacoesDoNo(n),
       urlPost: n.urlPost || null,
       cidade: cidadeGrafo,
       pais: paisGrafo,
@@ -1120,6 +1197,7 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
       iso: isoFinal,
       dataMorte: morteFinal,
       resumo: resumoFinal,
+      relacoes: (g && g.relacoes) ? g.relacoes : [],
       idGrafo: g ? g.idGrafo : null,
       temGrafo: !!g,
       urlPost: (g && g.urlPost) || null,
@@ -1280,7 +1358,8 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
       idGrafo: s.idGrafo,
       temGrafo: s.temGrafo,
       urlPost: s.urlPost || null,
-      resumo: s.resumo || undefined
+      resumo: s.resumo || undefined,
+      relacoes: (s.relacoes && s.relacoes.length > 0) ? s.relacoes : undefined
     };
   });
 
