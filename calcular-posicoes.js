@@ -551,12 +551,21 @@ function extrairDiaMesDeTexto(texto) {
   if (isNaN(dia) || dia < 1 || dia > 31) return null;
   var mesNorm = normalizarSemAcentoMaiuscula(m[2]).toLowerCase();
   var mesNum = MAPA_MES_POR_NOME[mesNorm];
+  var matchTexto = m[0];
+  if (!mesNum && m[2].length > 3 && /^[A-ZÀ-Ý]$/.test(m[2].slice(3, 4))) {
+    var pref = normalizarSemAcentoMaiuscula(m[2].slice(0, 3)).toLowerCase();
+    if (MAPA_MES_POR_NOME[pref]) {
+      mesNum = MAPA_MES_POR_NOME[pref];
+      var tirar = m[2].length - 3 + (m[0].endsWith('.') ? 1 : 0);
+      matchTexto = m[0].slice(0, m[0].length - tirar);
+    }
+  }
   if (!mesNum) return null;
   return {
     dia: dia,
     mesNum: mesNum,
     diaMesStr: dia + ' de ' + NOMES_MESES_MAPA[mesNum - 1],
-    matchTexto: m[0]
+    matchTexto: matchTexto
   };
 }
 
@@ -1406,6 +1415,10 @@ async function carregarPostsDoBlog() {
     return (dadosBlog.nodes || []).filter(function(n) {
       if (n.tipoNo !== 'post' || !n.url) return false;
       var marcadores = Array.isArray(n.labels) ? n.labels : [];
+      var ehIngles = marcadores.some(function(lb) {
+        return String(lb || '').trim().toLowerCase().indexOf('english version') !== -1;
+      });
+      if (ehIngles) return false;
       return marcadores.some(function(lb) {
         var s = String(lb || '').trim().toLowerCase();
         return s.indexOf('l ') === 0 || s.indexOf('p ') === 0;
