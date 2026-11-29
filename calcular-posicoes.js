@@ -1424,7 +1424,7 @@ function vincularPostsAosSantos(todosNos, regrasCarregadas, todosSetas, posts) {
   var niveisSet = new Set((regrasCarregadas && regrasCarregadas.mapa && regrasCarregadas.mapa.niveisSantos) || [2, 3, 4, 5, 6]);
 
   posts.forEach(function(p) {
-    var tituloBruto = String(p.label || '');
+    var tituloBruto = String(p.label || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/gi, ' ').replace(/\s+/g, ' ').trim();
     var dataPost = extrairDiaMesDeTexto(tituloBruto);
     if (!dataPost) return;
 
