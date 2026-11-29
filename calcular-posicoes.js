@@ -27,6 +27,12 @@
 //
 //Nova regra genérica de layout: quebrarSempreEntreCategorias (default true). //Presente em REGRAS_PADRAO (build) e no fallback do motor. Pode ser desativada por //grafo, em regrasDoGrafo.layout, se algum grafo específico preferir o //comportamento antigo (categorias pequenas podem ficar juntas na mesma fileira).
 //Resolve a centrifugação: categoria "ideia" com 1 nó (ex: filtro mártir) agora //sempre quebra fileira antes de "documento" entrar, independente do tamanho.
+//
+//Consolidação genérica de arestas (consolidarArestasPorPar):
+//  Arestas com mesmo (from, to) são unificadas na saída do grafo (dados-com-posicoes.json)
+//  e no baricentro, juntando textos distintos com " / " na ordem em que aparecem e
+//  mantendo linha contínua se ao menos uma não for tracejada.
+//  dados.todosSetas original permanece intacto para mapa, auditoria, posts e data-chave.
 // ============================================================
 
 const fs = require('fs');
@@ -175,6 +181,55 @@ function construirFileirasDoNivel(nosDoNivel, dataChavePorNo, regras) {
   return fileiras;
 }
 
+function consolidarArestasPorPar(todosSetas) {
+  var lista = Array.isArray(todosSetas) ? todosSetas : [];
+  var mapaPorPar = {};
+  var ordemPares = [];
+
+  lista.forEach(function(e) {
+    if (!e) return;
+    var chave = JSON.stringify([String(e.from), String(e.to)]);
+    var texto = (e.texto !== undefined && e.texto !== null) ? String(e.texto).trim() : '';
+
+    if (!mapaPorPar[chave]) {
+      mapaPorPar[chave] = {
+        base: Object.assign({}, e),
+        textos: texto ? [texto] : [],
+        todosTracejados: !!e.dashes,
+        todosIgnorarMapa: !!e.ignorarMapa
+      };
+      ordemPares.push(chave);
+      return;
+    }
+
+    var reg = mapaPorPar[chave];
+    if (texto && reg.textos.indexOf(texto) === -1) {
+      reg.textos.push(texto);
+    }
+    if (!e.dashes) reg.todosTracejados = false;
+    if (!e.ignorarMapa) reg.todosIgnorarMapa = false;
+  });
+
+  return ordemPares.map(function(chave) {
+    var reg = mapaPorPar[chave];
+    var saida = Object.assign({}, reg.base);
+    if (reg.textos.length > 0) {
+      saida.texto = reg.textos.join(' / ');
+    }
+    if (reg.todosTracejados) {
+      saida.dashes = true;
+    } else {
+      delete saida.dashes;
+    }
+    if (reg.todosIgnorarMapa) {
+      saida.ignorarMapa = true;
+    } else {
+      delete saida.ignorarMapa;
+    }
+    return saida;
+  });
+}
+
 function calcularPosicoesDeUmGrafo(todosNos, todosSetas, regrasCarregadas) {
   var regras = mesclarComPadrao(regrasCarregadas);
   var ALTURA_POR_FILEIRA = regras.layout.alturaPorFileira;
@@ -218,9 +273,11 @@ function calcularPosicoesDeUmGrafo(todosNos, todosSetas, regrasCarregadas) {
 
   var listaLinhasVisuais = Object.keys(niveis).map(Number).sort(function(a, b) { return a - b; });
 
+  var arestasConsolidadas = consolidarArestasPorPar(todosSetas);
+
   var vizinhos = {};
   todosNos.forEach(function(n) { vizinhos[n.id] = []; });
-  todosSetas.forEach(function(e) {
+  arestasConsolidadas.forEach(function(e) {
     if (vizinhos[e.from]) vizinhos[e.from].push(e.to);
     if (vizinhos[e.to]) vizinhos[e.to].push(e.from);
   });
@@ -432,6 +489,7 @@ function calcularPosicoesDeUmGrafo(todosNos, todosSetas, regrasCarregadas) {
     nodes: todosNos.map(function(n) {
       return Object.assign({}, n, { x: xPorNo[n.id], y: yFinalPorNo[n.id] });
     }),
+    edges: arestasConsolidadas,
     bandasEpoca: bandasEpoca,
     bandasNiveis: bandasNiveis
   };
@@ -1583,13 +1641,13 @@ async function main() {
       // pro conteúdo de regras (evita fonte extra de cache/defasagem).
       var resultado = {
         nodes: resultadoCalculo.nodes,
-        edges: dados.todosSetas,
+        edges: resultadoCalculo.edges,
         regras: mesclarComPadrao(regrasCarregadas),
         bandasEpoca: resultadoCalculo.bandasEpoca,
         bandasNiveis: resultadoCalculo.bandasNiveis
       };
       fs.writeFileSync(arquivoSaida, JSON.stringify(resultado, null, 2), 'utf8');
-      console.log('OK: "' + nomeGrafo + '" -> ' + resultadoCalculo.nodes.length + ' nós, ' + dados.todosSetas.length + ' arestas.');
+      console.log('OK: "' + nomeGrafo + '" -> ' + resultadoCalculo.nodes.length + ' nós, ' + resultadoCalculo.edges.length + ' arestas.');
 
       if (regrasCarregadas && regrasCarregadas.mapa) {
         var arquivoSaidaMapa = path.join(pastaAtual, 'dados-mapa.json');
