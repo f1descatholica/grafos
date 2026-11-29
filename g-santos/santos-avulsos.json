@@ -2169,7 +2169,234 @@
     "lng": 38.4239,
     "data_morte": "29 de novembro de 521",
     "resumo": "Insigne teólogo e poeta da Igreja Síria Ocidental cognominado 'a Flauta do Espírito Santo', compôs centenas de homilias metrificadas. Destacou-se pela caridade imensa com os desabrigados das guerras com a Pérsia e por excelsos hinos à Virgem Maria."
-  }
+  },
+{
+  "id": "x_174",
+  "nome": "Mirocletes",
+  "atributo_liturgico": "Bispo e Confessor",
+  "dia_festa_liturgica": "30 de novembro",
+  "pais_nascimento": "Itália",
+  "iso": "IT",
+  "data_morte": "após 314",
+  "resumo": "Pastor da Igreja de Milão, na Itália, durante a transição da era das perseguições para a paz constantiniana. Participou do Concílio de Roma de 313 contra o donatismo, sendo posteriormente exaltado por Santo Ambrósio como modelo de fidelidade apostólica."
+},
+{
+  "id": "x_175",
+  "nome": "Tudual de Tréguier",
+  "atributo_liturgico": "Abade e Bispo",
+  "dia_festa_liturgica": "30 de novembro",
+  "pais_nascimento": "Reino Unido",
+  "iso": "GB",
+  "data_morte": "século VI",
+  "resumo": "Monge e evangelizador céltico que exerceu intenso apostolado na Bretanha, atual França, onde ficou conhecido pelo apelido de Pabu. Fundou o célebre mosteiro de Tréguier e pastoreou os cristãos da Armórica com zelo missionário e vida austera."
+},
+{
+  "id": "x_176",
+  "nome": "Galgano Guidotti",
+  "atributo_liturgico": "Eremita",
+  "dia_festa_liturgica": "30 de novembro",
+  "cidade_nascimento": "Chiusdino",
+  "pais_nascimento": "Itália",
+  "iso": "IT",
+  "lat": 43.1553,
+  "lng": 11.0844,
+  "data_morte": "30 de novembro de 1181",
+  "resumo": "Antigo cavaleiro medieval da Toscana, na Itália, onde viveu profunda conversão e renunciou às armas. Retirou-se para o Monte Siepi, cravando sua espada na rocha como símbolo da cruz e da renúncia definitiva à violência mundana."
+},
+{
+  "id": "x_177",
+  "nome": "Cutberto Mayne",
+  "atributo_liturgico": "Presbítero e Mártir",
+  "dia_festa_liturgica": "30 de novembro",
+  "cidade_nascimento": "Shirwell",
+  "pais_nascimento": "Reino Unido",
+  "iso": "GB",
+  "lat": 51.1167,
+  "lng": -4.0167,
+  "data_morte": "29 de novembro de 1577",
+  "resumo": "Formado em Douai, regressou clandestinamente à Inglaterra para assistir os católicos perseguidos sob o reinado de Elisabete I. Atuando na Cornualha, tornou-se o primeiro sacerdote seminarista executado na Inglaterra por recusar a supremacia religiosa da Coroa."
+},
+{
+  "id": "x_178",
+  "nome": "Tadeu Liu Ruiting",
+  "atributo_liturgico": "Presbítero e Mártir",
+  "dia_festa_liturgica": "30 de novembro",
+  "cidade_nascimento": "Qionglai",
+  "pais_nascimento": "China",
+  "iso": "CN",
+  "lat": 30.4133,
+  "lng": 103.4644,
+  "data_morte": "30 de novembro de 1823",
+  "resumo": "Sacerdote chinês que desenvolveu incansável ministério clandestino na província de Sichuan, na China, sustentando as comunidades cristãs locais durante as perseguições da dinastia Qing. Preso por sua fé, recusou a apostasia mesmo sob tortura, sendo condenado ao estrangulamento."
+},
+{
+  "id": "x_179",
+  "nome": "José Marchand",
+  "atributo_liturgico": "Presbítero e Mártir",
+  "dia_festa_liturgica": "30 de novembro",
+  "cidade_nascimento": "Passavant",
+  "pais_nascimento": "França",
+  "iso": "FR",
+  "lat": 47.2747,
+  "lng": 6.3867,
+  "data_morte": "30 de novembro de 1835",
+  "resumo": "Missionário da Sociedade das Missões Estrangeiras de Paris que consagrou sua vida à evangelização no Vietnã. Perseguido sob o imperador Minh Mang, permaneceu firme junto aos fiéis da Cochinchina até sofrer o suplício dos cem cortes."
+},
+{
+  "id": "x_180",
+  "nome": "Carlos de Foucauld",
+  "atributo_liturgico": "Presbítero e Confessor",
+  "dia_festa_liturgica": "1 de dezembro",
+  "cidade_nascimento": "Estrasburgo",
+  "pais_nascimento": "França",
+  "iso": "FR",
+  "lat": 48.5734,
+  "lng": 7.7521,
+  "data_morte": "1 de dezembro de 1916",
+  "resumo": "Ex-oficial e explorador convertido à vida contemplativa, radicou-se no deserto do Saara, na Argélia, onde ficou conhecido como o irmão universal entre os tuaregues. Viveu em pobreza radical e adoração eucarística até ser assassinado em Tamanrasset."
+},
+{
+  "id": "x_181",
+  "nome": "Naum",
+  "atributo_liturgico": "Profeta",
+  "dia_festa_liturgica": "1 de dezembro",
+  "pais_nascimento": "Israel",
+  "iso": "IL",
+  "data_morte": "século VII a.C.",
+  "resumo": "Profeta menor do Antigo Testamento que exerceu seu ministério no Reino de Judá, atual Israel, durante o declínio do Império Assírio. Em seus oráculos poéticos, anunciou a ruína de Nínive e proclamou a justiça soberana de Deus sobre as nações."
+},
+{
+  "id": "x_182",
+  "nome": "Castriciano de Milão",
+  "atributo_liturgico": "Bispo e Confessor",
+  "dia_festa_liturgica": "1 de dezembro",
+  "pais_nascimento": "Itália",
+  "iso": "IT",
+  "data_morte": "século III",
+  "resumo": "Um dos primeiros pastores da comunidade cristã de Milão, na Itália, onde exerceu longo ministério antes da paz da Igreja. Dedicou-se à consolidação da fé, à edificação de oratórios e ao cuidado pastoral da Igreja lombarda."
+},
+{
+  "id": "x_183",
+  "nome": "Florência de Poitiers",
+  "atributo_liturgico": "Virgem",
+  "dia_festa_liturgica": "1 de dezembro",
+  "pais_nascimento": "Turquia",
+  "iso": "TR",
+  "data_morte": "século IV",
+  "resumo": "Convertida e batizada por Santo Hilário durante seu exílio no Oriente, acompanhou-o até Poitiers, na França, onde se tornou célebre por sua santidade. Consagrou-se à vida eremítica e penitente em Comblé, edificando os fiéis da Aquitânia."
+},
+{
+  "id": "x_184",
+  "nome": "Leôncio de Fréjus",
+  "atributo_liturgico": "Bispo e Confessor",
+  "dia_festa_liturgica": "1 de dezembro",
+  "pais_nascimento": "França",
+  "iso": "FR",
+  "data_morte": "cerca de 433",
+  "resumo": "Figura proeminente do cristianismo na Provença, no sul da França, onde governou a diocese de Fréjus e impulsionou o monaquismo ocidental. Amigo de São João Cassiano e protetor de Santo Honorato, favoreceu a fundação da Abadia de Lérins."
+},
+{
+  "id": "x_185",
+  "nome": "Donolo de Le Mans",
+  "atributo_liturgico": "Bispo e Confessor",
+  "dia_festa_liturgica": "1 de dezembro",
+  "pais_nascimento": "França",
+  "iso": "FR",
+  "data_morte": "16 de maio de 581",
+  "resumo": "Antigo abade em Paris que exerceu notável governo pastoral em Le Mans, na região da Nêustria, atual França. Destacou-se pela caridade para com os pobres, pela fundação de mosteiros e pela firmeza espiritual em tempos turbulentos."
+},
+{
+  "id": "x_186",
+  "nome": "Agérico de Verdun",
+  "atributo_liturgico": "Bispo e Confessor",
+  "dia_festa_liturgica": "1 de dezembro",
+  "pais_nascimento": "França",
+  "iso": "FR",
+  "data_morte": "1 de dezembro de 588",
+  "resumo": "De origem humilde, pastoreou a diocese de Verdun, na Austrásia, atual França, gozando da estima de reis merovíngios e de São Venâncio Fortunato. Defendeu o povo oprimido, combateu injustiças fiscais e dedicou-se à assistência aos necessitados."
+},
+{
+  "id": "x_187",
+  "nome": "Elói de Noyon",
+  "atributo_liturgico": "Bispo e Confessor",
+  "dia_festa_liturgica": "1 de dezembro",
+  "cidade_nascimento": "Chaptelat",
+  "pais_nascimento": "França",
+  "iso": "FR",
+  "lat": 45.9086,
+  "lng": 1.2586,
+  "data_morte": "1 de dezembro de 660",
+  "resumo": "Célebre ourives e conselheiro da corte merovíngia que usou suas riquezas para resgatar escravos e fundar mosteiros na França e na atual Bélgica. À frente da diocese de Noyon-Tournai, evangelizou ativamente os povos da Flandres."
+},
+{
+  "id": "x_188",
+  "nome": "Edmundo Campion",
+  "atributo_liturgico": "Presbítero e Mártir",
+  "dia_festa_liturgica": "1 de dezembro",
+  "cidade_nascimento": "Londres",
+  "pais_nascimento": "Reino Unido",
+  "iso": "GB",
+  "lat": 51.5074,
+  "lng": -0.1278,
+  "data_morte": "1 de dezembro de 1581",
+  "resumo": "Brilhante acadêmico de Oxford convertido ao catolicismo e jesuíta, retornou à Inglaterra para liderar a missão secreta de apoio aos católicos perseguidos. Reconhecido por sua eloquência e escritos apologéticos em solo inglês, foi executado em Tyburn."
+},
+{
+  "id": "x_189",
+  "nome": "Rodolfo Sherwin",
+  "atributo_liturgico": "Presbítero e Mártir",
+  "dia_festa_liturgica": "1 de dezembro",
+  "cidade_nascimento": "Rodsley",
+  "pais_nascimento": "Reino Unido",
+  "iso": "GB",
+  "lat": 52.9333,
+  "lng": -1.7000,
+  "data_morte": "1 de dezembro de 1581",
+  "resumo": "Primeiro aluno do Colégio Inglês de Roma a derramar o sangue pela fé na Inglaterra sob Elisabete I. Pregou com ardor no ministério clandestino inglês e, após meses de prisão e tortura na Torre de Londres, sofreu o suplício em Tyburn."
+},
+{
+  "id": "x_190",
+  "nome": "Alexandre Briant",
+  "atributo_liturgico": "Presbítero e Mártir",
+  "dia_festa_liturgica": "1 de dezembro",
+  "pais_nascimento": "Reino Unido",
+  "iso": "GB",
+  "data_morte": "1 de dezembro de 1581",
+  "resumo": "Sacerdote missionário e jesuíta que atuou no sudoeste da Inglaterra, particularmente em Somerset, reconduzindo muitos fiéis à comunhão católica. Suportou terríveis torturas na Torre de Londres sem denunciar companheiros, testemunhando alegria e firmeza até o martírio em Tyburn."
+},
+{
+  "id": "x_191",
+  "nome": "Habacuc",
+  "atributo_liturgico": "Profeta",
+  "dia_festa_liturgica": "2 de dezembro",
+  "pais_nascimento": "Israel",
+  "iso": "IL",
+  "data_morte": "século VII a.C.",
+  "resumo": "Profeta do Antigo Testamento atuante no Reino de Judá, atual Israel, às vésperas da invasão babilônica. Dialogando com Deus diante do triunfo aparente da injustiça, proclamou a célebre sentença espiritual de que o justo viverá pela sua fé."
+},
+{
+  "id": "x_192",
+  "nome": "Pimênio de Roma",
+  "atributo_liturgico": "Presbítero e Mártir",
+  "dia_festa_liturgica": "2 de dezembro",
+  "pais_nascimento": "Itália",
+  "iso": "IT",
+  "data_morte": "século III ou IV",
+  "resumo": "Sacerdote da comunidade cristã primitiva de Roma, na Itália, onde exerceu seu ministério pastoral em tempos de perseguição imperial. Segundo antigos itinerários e relatos hagiográficos, testemunhou a fé até o sangue, sendo venerado no cemitério de Ponciano."
+},
+{
+  "id": "x_193",
+  "nome": "Cromácio de Aquileia",
+  "atributo_liturgico": "Bispo e Confessor",
+  "dia_festa_liturgica": "2 de dezembro",
+  "cidade_nascimento": "Aquileia",
+  "pais_nascimento": "Itália",
+  "iso": "IT",
+  "lat": 45.7697,
+  "lng": 13.3708,
+  "data_morte": "cerca de 407",
+  "resumo": "Teólogo e escritor eclesiástico que pastoreou a importante sé de Aquileia, no norte da Itália, combatendo o arianismo e promovendo a reconciliação entre São Jerônimo e Rufino. Amigo de Santo Ambrósio e defensor de São João Crisóstomo, notabilizou-se como artífice da paz."
+}
 
 
   ]
