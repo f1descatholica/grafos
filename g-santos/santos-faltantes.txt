@@ -1,7 +1,7 @@
 ============================================================
 AUDITORIA: SANTOS DO CALENDÁRIO AUSENTES NO GRAFO
 ============================================================
-Total no Calendário: 572 | Faltantes no Grafo: 141
+Total no Calendário: 572 | Faltantes no Grafo: 132
 ------------------------------------------------------------
 - 11-11: S. Menas, mártir
 - 11-10: Ss. Trifônio, Respício e Ninfa, mártires
@@ -22,13 +22,10 @@ Total no Calendário: 572 | Faltantes no Grafo: 141
 - 1-11: Na Oitava da Epifania
 - 1-12: Na Oitava da Epifania
 - 1-13: Oitava da Epifania
-- 1-18: Cátedra de S. Pedro em Roma
 - 1-18: S. Paulo Apóstolo
-- 1-25: Conversão de S. Paulo Apóstolo
 - 1-25: S. Pedro Apóstolo
 - 1-28: S. Inês, virgem e mártir (segunda vez)
 - 2-2: Purificação da Santíssima Virgem Maria
-- 2-22: Cátedra de S. Pedro em Antioquia
 - 2-22: S. Paulo Apóstolo
 - 2-23: Vigília de S. Matias, apóstolo
 - 3-28: S. João de Capistrano, confessor
@@ -36,7 +33,6 @@ Total no Calendário: 572 | Faltantes no Grafo: 141
 - 4-25: Litanias Maiores (Rogações)
 - 5-1: Ss. Filipe e Tiago Menor, apóstolos
 - 5-3: Invenção da Santa Cruz
-- 5-6: S. João ante a Porta Latina
 - 5-14: S. Bonifácio, mártir
 - 6-1: Santa Ângela Merici, virgem
 - 6-4: S. Francisco Caracciolo, confessor
@@ -73,11 +69,9 @@ Total no Calendário: 572 | Faltantes no Grafo: 141
 - 7-24: Vigília de S. Tiago Maior, apóstolo
 - 7-25: S. Cristóvão, mártir
 - 7-29: Ss. Félix II, Simplício, Faustino e Beatriz, mártires
-- 8-1: S. Pedro Acorrentado
 - 8-1: S. Paulo Apóstolo
 - 8-1: Santos Macabeus, mártires
 - 8-2: S. Estêvão I, papa e mártir
-- 8-3: Invenção (encontro das relíquias) de S. Estêvão, protomártir
 - 8-6: Ss. Xisto II, papa, Felicíssimo e Agapito, mártires
 - 8-7: S. Donato, bispo e mártir
 - 8-9: Vigília de S. Lourenço
@@ -95,7 +89,6 @@ Total no Calendário: 572 | Faltantes no Grafo: 141
 - 8-22: Ss. Timóteo, Hipólito e Sinforiano, mártires
 - 8-23: Vigília de S. Bartolomeu, apóstolo
 - 8-28: S. Hermes, mártir
-- 8-29: Decapitação de S. João Batista
 - 8-29: Santa Sabina, mártir
 - 8-30: Santos Félix e Adaucto, mártires
 - 9-8: Natividade da B. V. Maria (com Oitava Simples)
@@ -105,7 +98,6 @@ Total no Calendário: 572 | Faltantes no Grafo: 141
 - 9-14: Exaltação da Santa Cruz
 - 9-15: As Sete Dores de Nossa Senhora
 - 9-15: Oitava da Natividade de Nossa Senhora
-- 9-17: Impressão dos Estigmas de S. Francisco de Assis
 - 9-20: Vigília de S. Mateus, apóstolo e evang.
 - 9-24: Nossa Senhora das Mercês
 - 10-2: Santos Anjos da Guarda
@@ -123,7 +115,6 @@ Total no Calendário: 572 | Faltantes no Grafo: 141
 - 11-7: Na Oitava de Todos os Santos
 - 11-8: Oitava de Todos os Santos
 - 11-9: Dedicação da Basílica do SSmo. Salvador (Latrão)
-- 11-18: Dedicação das Basílicas de S. Pedro e S. Paulo
 - 11-21: Apresentação de Nossa Senhora
 - 11-29: Vigília de Santo André
 - 12-7: Vigília da Imaculada Conceição
