@@ -767,6 +767,29 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
   var niveisSet = new Set(cfg.niveisSantos || []);
   var excluidosSet = new Set((cfg.idsExcluidos || []).map(String));
   var mapaPaisesCfg = cfg.paises || {};
+  var rotulosCidadeCfg = cfg.rotulosCidade || {};
+  var rotulosCidadeNorm = {};
+  Object.keys(rotulosCidadeCfg).forEach(function(k) {
+    rotulosCidadeNorm[normalizarSemAcentoMaiuscula(k)] = rotulosCidadeCfg[k];
+  });
+
+  function resolverCidadeAlternativaAvulso(a) {
+    if (!a || typeof a !== 'object') return null;
+    var chaves = Object.keys(a);
+    for (var i = 0; i < chaves.length; i++) {
+      var chave = chaves[i];
+      if (chave === 'cidade_nascimento' || chave.indexOf('cidade_') !== 0) continue;
+      var val = String(a[chave] || '').trim();
+      if (!val) continue;
+      var rotulo = rotulosCidadeCfg[chave] || rotulosCidadeNorm[normalizarSemAcentoMaiuscula(chave)];
+      if (!rotulo) {
+        var bonito = chave.replace(/_/g, ' ').trim();
+        rotulo = bonito.charAt(0).toUpperCase() + bonito.slice(1);
+      }
+      return { cidade: val, rotulo: rotulo };
+    }
+    return null;
+  }
 
   var ocorrenciasRelatorio = [];
   function registrarOcorrencia(tipo, santo, campo, valorGrafo, valorFicou) {
@@ -1194,6 +1217,14 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
     var festaFinal = avFesta || festaGrafo;
 
     var cidadeFinal = avCidade || (g ? g.cidade : '');
+    var rotuloCidadeFinal = '';
+    if (!cidadeFinal && a) {
+      var cidAlt = resolverCidadeAlternativaAvulso(a);
+      if (cidAlt) {
+        cidadeFinal = cidAlt.cidade;
+        rotuloCidadeFinal = cidAlt.rotulo;
+      }
+    }
     var isoFinal = avIso || (g ? g.iso : '');
     if (isoFinal && !mapaPaisesCfg[isoFinal]) isosSemTabela.add(isoFinal);
 
@@ -1260,6 +1291,7 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
       atributoLiturgico: attribFinal,
       diaFesta: festaFinal,
       cidade: cidadeFinal,
+      rotuloCidade: rotuloCidadeFinal || undefined,
       pais: paisFinal,
       iso: isoFinal,
       dataMorte: morteFinal,
@@ -1418,6 +1450,7 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
       atributoLiturgico: s.atributoLiturgico,
       diaFesta: s.diaFesta,
       cidade: s.cidade,
+      rotuloCidade: s.rotuloCidade || undefined,
       pais: s.pais,
       iso: s.iso,
       dataMorte: s.dataMorte,
