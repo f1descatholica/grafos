@@ -14600,6 +14600,12 @@
         "lat": "lat",
         "lng": "lng"
       },
+      "rotulosCidade": {
+        "cidade_martirio": "Cidade do martírio",
+        "cidade_atuacao": "Cidade de atuação",
+        "cidade_morte": "Cidade da morte",
+        "cidade_referencia": "Cidade de referência"
+      },
       "paises": {
         "IT": {
           "nome": "Itália",
