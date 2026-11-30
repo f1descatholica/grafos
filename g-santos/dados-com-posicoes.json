@@ -1,15 +1,15 @@
 {
   "nodes": [
     {
-      "id": "1178",
+      "id": "1256",
       "level": 3,
       "label": "Bárbara",
       "grupo": "pessoa",
       "ano": 306,
       "localNasc": "308",
       "dataMorte": "cerca de 306",
-      "x": -292,
-      "y": 2212.5
+      "x": -1190,
+      "y": 2137.5
     },
     {
       "id": "50",
@@ -53,8 +53,8 @@
       "categoria": "ideia",
       "label": "PAPA",
       "grupo": "ideia",
-      "x": 152,
-      "y": 112.5
+      "x": 372,
+      "y": 37.5
     },
     {
       "id": "57",
@@ -80,8 +80,8 @@
       "categoria": "ideia",
       "label": "VIÚVA",
       "grupo": "ideia",
-      "x": 365,
-      "y": 37.5
+      "x": 159,
+      "y": 112.5
     },
     {
       "id": "58",
@@ -774,7 +774,7 @@
       "localNasc": "139",
       "dataMorte": "cerca de 316",
       "urlPost": "https://f1descatholica.blogspot.com/2025/02/liturgia-diaria-03-fev.html",
-      "x": 1375,
+      "x": 1389,
       "y": 2137.5
     },
     {
@@ -1199,8 +1199,8 @@
       "localNasc": "26",
       "dataMorte": "cerca de 309",
       "urlPost": "https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-16-jan-sao-marcelo-i.html",
-      "x": -760,
-      "y": 2212.5
+      "x": -526,
+      "y": 2137.5
     },
     {
       "id": "405",
@@ -1340,7 +1340,7 @@
       "localNasc": "1068",
       "dataMorte": "cerca de 311",
       "urlPost": "https://f1descatholica.blogspot.com/2026/02/6-fev-s-doroteia-virgem-e-martir.html",
-      "x": -51,
+      "x": -37,
       "y": 2137.5
     },
     {
@@ -1446,7 +1446,7 @@
       "localNasc": "139",
       "dataMorte": "cerca de 320",
       "urlPost": "https://f1descatholica.blogspot.com/2025/03/liturgia-diaria-10-mar-segunda-feira-da.html",
-      "x": 1672,
+      "x": 1686,
       "y": 2212.5
     },
     {
@@ -2164,7 +2164,7 @@
       "paisNasc": "TR",
       "dataMorte": "cerca de 306",
       "urlPost": "https://f1descatholica.blogspot.com/2026/11/sao-teodoro-martir-9-de-novembro.html",
-      "x": -1424,
+      "x": -1438,
       "y": 2212.5
     },
     {
@@ -2248,7 +2248,7 @@
       "localNasc": "510",
       "dataMorte": "cerca de 305",
       "urlPost": "https://f1descatholica.blogspot.com/2026/11/25-nov-s-catarina-de-alexandria-virgem.html",
-      "x": -2025,
+      "x": -2039,
       "y": 2212.5
     },
     {
@@ -2260,7 +2260,7 @@
       "localNasc": "510",
       "dataMorte": "25 de novembro de 311",
       "urlPost": "https://f1descatholica.blogspot.com/2026/11/pedro-de-alexandria-bispo-e-marter-26.html",
-      "x": 774,
+      "x": 788,
       "y": 2137.5
     },
     {
@@ -2332,7 +2332,7 @@
       "paisNasc": "TN",
       "dataMorte": "10 de janeiro de 314",
       "urlPost": "https://f1descatholica.blogspot.com/2024/12/liturgia-diaria-10-dez-s-melquiades.html",
-      "x": 1127,
+      "x": 1141,
       "y": 2212.5
     },
     {
@@ -2380,7 +2380,7 @@
       "localNasc": "26",
       "dataMorte": "31 de dezembro de 335",
       "urlPost": "https://f1descatholica.blogspot.com/2024/12/liturgia-diaria-31-dez-vii-dia-da.html",
-      "x": 2018,
+      "x": 2032,
       "y": 2137.5
     },
     {
@@ -2416,7 +2416,7 @@
       "localNasc": "26",
       "dataMorte": "7 de outubro de 336",
       "urlPost": "https://f1descatholica.blogspot.com/2026/10/7-out-sao-marcos-i-papa-e-confessor.html",
-      "x": 2322,
+      "x": 2336,
       "y": 2212.5
     },
     {
@@ -3860,7 +3860,7 @@
       "localNasc": "824",
       "dataMorte": "4 de agosto de 1859",
       "urlPost": "https://f1descatholica.blogspot.com/2025/08/09-ago-s-joao-maria-vianney-confessor.html",
-      "x": -1365,
+      "x": -1393,
       "y": 4087.5
     },
     {
@@ -3872,7 +3872,7 @@
       "localNasc": "825",
       "dataMorte": "31 de janeiro de 1888",
       "urlPost": "https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-31-jan-s-joao-bosco.html",
-      "x": -152,
+      "x": -124,
       "y": 4162.5
     },
     {
@@ -3884,7 +3884,7 @@
       "localNasc": "826",
       "dataMorte": "30 de setembro de 1897",
       "urlPost": "https://f1descatholica.blogspot.com/2026/10/santa-teresa-do-menino-jesus-virgem.html",
-      "x": 222,
+      "x": 250,
       "y": 4087.5
     },
     {
@@ -3896,13 +3896,13 @@
       "localNasc": "827",
       "dataMorte": "20 de agosto de 1914",
       "urlPost": "https://f1descatholica.blogspot.com/2025/09/03-set-s-pio-x-papa-e-confessor.html",
-      "x": 893,
+      "x": 921,
       "y": 4087.5
     },
     {
       "id": "429",
       "level": 6,
-      "label": "Gabriel da V. Dolorosa",
+      "label": "Gabriel da Virgem Dolorosa",
       "grupo": "pessoa",
       "ano": 1862,
       "localNasc": "143",
@@ -3917,7 +3917,7 @@
       "grupo": "pessoa",
       "ano": 1917,
       "ignorarMapa": true,
-      "x": 1274,
+      "x": 1302,
       "y": 4162.5
     },
     {
@@ -4344,8 +4344,8 @@
       "iso": "IT",
       "lat": 41.9028,
       "lng": 12.4964,
-      "x": -1012,
-      "y": 4912.5
+      "x": -596,
+      "y": 4837.5
     },
     {
       "id": "130",
@@ -4392,8 +4392,8 @@
       "iso": "IL",
       "lat": 31.7683,
       "lng": 35.2137,
-      "x": -1379,
-      "y": 4837.5
+      "x": -963,
+      "y": 4912.5
     },
     {
       "id": "134",
@@ -4819,7 +4819,7 @@
       "iso": "TR",
       "lat": 40.7654,
       "lng": 29.9406,
-      "x": -638,
+      "x": -1372,
       "y": 4837.5
     },
     {
@@ -5422,8 +5422,8 @@
       "iso": "TR",
       "lat": 36.9165,
       "lng": 34.8953,
-      "x": -2218,
-      "y": 5737.5
+      "x": -1690,
+      "y": 5812.5
     },
     {
       "id": "814",
@@ -5474,8 +5474,8 @@
       "iso": "FR",
       "lat": 47.3444,
       "lng": 5.0222,
-      "x": -1774,
-      "y": 5812.5
+      "x": -2134,
+      "y": 5737.5
     },
     {
       "id": "818",
@@ -7283,7 +7283,7 @@
       "localNasc": "1230",
       "dataMorte": "cerca de 309",
       "urlPost": "https://f1descatholica.blogspot.com/2026/11/11-nov-sao-menas-martir.html",
-      "x": -292,
+      "x": -278,
       "y": 2212.5
     },
     {
@@ -7319,7 +7319,7 @@
       "localNasc": "1234",
       "dataMorte": "século IV ou VI",
       "urlPost": "https://f1descatholica.blogspot.com/2026/11/sao-trifonio-e-companheiros-martires-10.html",
-      "x": -2364,
+      "x": -2378,
       "y": 2137.5
     },
     {
@@ -7342,8 +7342,8 @@
       "localNasc": "26",
       "dataMorte": "cerca de 307",
       "urlPost": "https://f1descatholica.blogspot.com/2025/05/14-maio-missa-da-feria.html",
-      "x": -1099,
-      "y": 2137.5
+      "x": -865,
+      "y": 2212.5
     },
     {
       "id": "1190",
@@ -7635,7 +7635,7 @@
       "ano": 311,
       "paisNasc": "IT",
       "dataMorte": "cerca de 311",
-      "x": 323,
+      "x": 337,
       "y": 2212.5
     },
     {
@@ -7717,7 +7717,7 @@
       "localNasc": "308",
       "dataMorte": "cerca de 306",
       "urlPost": "https://f1descatholica.blogspot.com/2026/09/8-setembro-sao-adriano-martir.html",
-      "x": -1672,
+      "x": -1686,
       "y": 2137.5
     },
     {
@@ -7809,7 +7809,7 @@
       "localNasc": "1235",
       "dataMorte": "24 de outubro de 1870",
       "urlPost": "https://f1descatholica.blogspot.com/2025/10/23-out-s-antonio-maria-claret-bispo-e.html",
-      "x": -512,
+      "x": -484,
       "y": 4087.5
     },
     {
@@ -7821,7 +7821,7 @@
       "localNasc": "1245",
       "dataMorte": "6 de julho de 1902",
       "urlPost": "https://f1descatholica.blogspot.com/2026/07/09-julho-santa-maria-goretti-virgem-e.html",
-      "x": 617,
+      "x": 645,
       "y": 4162.5
     },
     {
@@ -16514,17 +16514,22 @@
       "texto": "martirizado em"
     },
     {
+      "from": "50",
+      "to": "1256",
+      "texto": "é"
+    },
+    {
       "from": "52",
-      "to": "1178",
+      "to": "1256",
       "texto": "é"
     },
     {
       "from": "99",
-      "to": "1178",
+      "to": "1256",
       "texto": "Dia 4"
     },
     {
-      "from": "1178",
+      "from": "1256",
       "to": "308",
       "texto": "nasceu em"
     }
@@ -16843,6 +16848,16 @@
           "nome": "Cuba",
           "lat": 21.5218,
           "lng": -77.7812
+        },
+        "MA": {
+          "nome": "Marrocos",
+          "lat": 31.7917,
+          "lng": -7.0926
+        },
+        "CH": {
+          "nome": "Suíça",
+          "lat": 46.8182,
+          "lng": 8.2275
         },
         "CN": {
           "nome": "China",

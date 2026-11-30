@@ -1,21 +1,18 @@
 {
   "santos": [
     {
-      "id": "1178",
+      "id": "1256",
       "nome": "Bárbara",
       "atributoLiturgico": "Mártir e Virgem",
-      "diaFesta": "11 de novembro",
+      "diaFesta": "4 de dezembro",
       "cidade": "Nicomédia",
       "pais": "Turquia",
       "iso": "TR",
       "dataMorte": "cerca de 306",
       "cidadeId": "308",
-      "idGrafo": "1178",
+      "idGrafo": "1256",
       "temGrafo": true,
-      "urlPost": null,
-      "relacoes": [
-        "Martirizado em Cotyaeum (Turquia)."
-      ]
+      "urlPost": null
     },
     {
       "id": "4",
@@ -5367,7 +5364,7 @@
     },
     {
       "id": "429",
-      "nome": "Gabriel da V. Dolorosa",
+      "nome": "Gabriel da Virgem Dolorosa",
       "atributoLiturgico": "Confessor",
       "diaFesta": "27 de fevereiro",
       "cidade": "Assis",
@@ -5403,7 +5400,7 @@
     {
       "id": "1178",
       "nome": "Menas",
-      "atributoLiturgico": "Mártir e Virgem",
+      "atributoLiturgico": "Mártir",
       "diaFesta": "11 de novembro",
       "cidade": "Niciu",
       "pais": "Egito",
@@ -12727,6 +12724,22 @@
       "nome": "China",
       "lat": 35.8617,
       "lng": 104.1954,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "iso": "MA",
+      "nome": "Marrocos",
+      "lat": 31.7917,
+      "lng": -7.0926,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "iso": "CH",
+      "nome": "Suíça",
+      "lat": 46.8182,
+      "lng": 8.2275,
       "qtd": 1,
       "qtdGrafo": 0
     }
