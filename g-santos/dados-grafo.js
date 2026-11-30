@@ -117,12 +117,18 @@ var regrasDoGrafo = {
       VN: { nome: 'Vietnã', lat: 14.0583, lng: 108.2772 },
 	  LY: { nome: 'Líbia', lat: 26.3351, lng: 17.2283 },
       UG: { nome: 'Uganda', lat: 1.3733, lng: 32.2903 },
+	  CU: { nome: 'Cuba', lat: 21.5218, lng: -77.7812 },
 	  CN: { nome: 'China', lat: 35.8617, lng: 104.1954 }
     }
   }
 };
 
 var todosNos = [
+
+    // ==========================================
+    // diversos
+	
+{ id: '1178', level: 3, label: 'Bárbara', grupo: 'pessoa', ano: 306, localNasc: '308', dataMorte: 'cerca de 306' },
 
     // ==========================================
     // NÍVEL 1: TÍTULOS E MESES
@@ -2755,7 +2761,12 @@ var todosSetas = [
 { from: '50', to: '1178', texto: 'é' },
 { from: '98', to: '1178', texto: 'Dia 11' },
 { from: '1178', to: '1230', texto: 'nasceu em' },
-{ from: '1178', to: '1231', texto: 'martirizado em' }
+{ from: '1178', to: '1231', texto: 'martirizado em' },
+
+{ from: '50', to: '1178', texto: 'é' },
+{ from: '52', to: '1178', texto: 'é' },
+{ from: '99', to: '1178', texto: 'Dia 4' },
+{ from: '1178', to: '308', texto: 'nasceu em' }
 
 ];
 
