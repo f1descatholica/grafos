@@ -51,7 +51,7 @@
       "relacoes": [
         "Sede / martírio em Roma (Itália).",
         "Sepultado na Basílica de Pedro (Roma); libertado das Correntes da Prisão; representado por As Chaves do Reino.",
-        "Irmão de André; mestre de Marcos Evangelista."
+        "Irmão de André; mestre de Marcos Evangelista; batizou Processo; batizou Martiniano."
       ]
     },
     {
@@ -121,7 +121,7 @@
       "cidadeId": "814",
       "idGrafo": "110",
       "temGrafo": true,
-      "urlPost": "https://f1descatholica.blogspot.com/2025/09/30-nov-s-andre-apostolo.html",
+      "urlPost": "https://f1descatholica.blogspot.com/2026/11/30-nov-s-andre-apostolo.html",
       "relacoes": [
         "Martirizado em Patras (Grécia).",
         "Irmão de Pedro."
@@ -497,7 +497,8 @@
       "urlPost": "https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-20-jan-s-fabiano-e-s.html",
       "relacoes": [
         "Martirizado em Roma (Itália).",
-        "Martirizado por Flechas do Martírio."
+        "Martirizado por Flechas do Martírio.",
+        "Inspirou Marcos (Mártir); inspirou Marceliano."
       ]
     },
     {
@@ -2149,7 +2150,8 @@
       "urlPost": "https://f1descatholica.blogspot.com/2025/08/10-ago-s-lourenco-martir.html",
       "relacoes": [
         "Martirizado em Roma (Itália).",
-        "Martirizado na A Grelha."
+        "Martirizado na A Grelha.",
+        "Batizou Romão; Xisto II (mestre de)."
       ]
     },
     {
@@ -2624,7 +2626,8 @@
       "urlPost": null,
       "relacoes": [
         "Martirizadas em Mainz (Alemanha).",
-        "Martirizada por Flechas do Martírio."
+        "Martirizada por Flechas do Martírio.",
+        "Inspirou Ângela Merici."
       ]
     },
     {
@@ -2866,7 +2869,7 @@
       "cidadeId": null,
       "idGrafo": "708",
       "temGrafo": true,
-      "urlPost": "https://f1descatholica.blogspot.com/2025/11/s-saturnino-martir-29-nov.html",
+      "urlPost": "https://f1descatholica.blogspot.com/2026/11/s-saturnino-martir-29-nov.html",
       "relacoes": [
         "Martirizado em Paris (França)."
       ]
@@ -4018,7 +4021,8 @@
       "urlPost": "https://f1descatholica.blogspot.com/2025/05/20-maio-s-bernardino-de-sena-confessor.html",
       "relacoes": [
         "Reformou Ordem Franciscana.",
-        "Viveu em Siena (Itália)."
+        "Viveu em Siena (Itália).",
+        "João de Capistrano (discípulo de)."
       ]
     },
     {
@@ -5135,7 +5139,8 @@
       "relacoes": [
         "Liderou a Companhia de Jesus.",
         "Viveu em Roma (Itália).",
-        "Representado por A Caveira (Memento Mori)."
+        "Representado por A Caveira (Memento Mori).",
+        "Inspirou Inácio de Azevedo e Comp."
       ]
     },
     {
@@ -5359,6 +5364,857 @@
       "relacoes": [
         "Pertenceu a Passionistas.",
         "Morreu em Isola del Gran Sasso (Itália)."
+      ]
+    },
+    {
+      "id": "1209",
+      "nome": "Santos Macabeus",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "1 de agosto",
+      "cidade": "",
+      "pais": "Israel",
+      "iso": "IL",
+      "dataMorte": "cerca de 167 a.C.",
+      "cidadeId": null,
+      "idGrafo": "1209",
+      "temGrafo": true,
+      "urlPost": null,
+      "relacoes": [
+        "Martirizado em Antioquia (Turquia)."
+      ]
+    },
+    {
+      "id": "1178",
+      "nome": "Menas",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "11 de novembro",
+      "cidade": "Niciu",
+      "pais": "Egito",
+      "iso": "EG",
+      "dataMorte": "cerca de 309",
+      "cidadeId": "1230",
+      "idGrafo": "1178",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/11/11-nov-sao-menas-martir.html",
+      "relacoes": [
+        "Martirizado em Cotyaeum (Turquia)."
+      ]
+    },
+    {
+      "id": "1179",
+      "nome": "Trifônio",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "10 de novembro",
+      "cidade": "Campsada",
+      "pais": "Turquia",
+      "iso": "TR",
+      "dataMorte": "cerca de 250",
+      "cidadeId": "1232",
+      "idGrafo": "1179",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/11/sao-trifonio-e-companheiros-martires-10.html",
+      "relacoes": [
+        "Martirizado em Niceia (Turquia).",
+        "Companheiros Respício; companheiros Ninfa."
+      ]
+    },
+    {
+      "id": "1180",
+      "nome": "Respício",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "10 de novembro",
+      "cidade": "",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "século III ou IV",
+      "cidadeId": null,
+      "idGrafo": "1180",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/11/sao-trifonio-e-companheiros-martires-10.html",
+      "relacoes": [
+        "Companheiros Ninfa; companheiros Trifônio."
+      ]
+    },
+    {
+      "id": "1181",
+      "nome": "Ninfa",
+      "atributoLiturgico": "Virgem e Mártir",
+      "diaFesta": "10 de novembro",
+      "cidade": "Palermo",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "século IV ou VI",
+      "cidadeId": "1234",
+      "idGrafo": "1181",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/11/sao-trifonio-e-companheiros-martires-10.html",
+      "relacoes": [
+        "Companheiros Trifônio; companheiros Respício."
+      ]
+    },
+    {
+      "id": "1183",
+      "nome": "Telésforo",
+      "atributoLiturgico": "Papa e Mártir",
+      "diaFesta": "5 de janeiro",
+      "cidade": "",
+      "pais": "Grécia",
+      "iso": "GR",
+      "dataMorte": "cerca de 136",
+      "cidadeId": null,
+      "idGrafo": "1183",
+      "temGrafo": true,
+      "urlPost": null,
+      "relacoes": [
+        "Martirizado em Roma (Itália)."
+      ]
+    },
+    {
+      "id": "1186",
+      "nome": "Bonifácio de Tarso",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "14 de maio",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 307",
+      "cidadeId": "26",
+      "idGrafo": "1186",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/05/14-maio-missa-da-feria.html",
+      "relacoes": [
+        "Martirizado em Tarso (Turquia)."
+      ]
+    },
+    {
+      "id": "1190",
+      "nome": "Basílides",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "12 de junho",
+      "cidade": "",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 304",
+      "cidadeId": null,
+      "idGrafo": "1190",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/06/12-junho-ss-basilides-e-companheiros.html",
+      "relacoes": [
+        "Martirizado em Roma (Itália).",
+        "Companheiros Cirino."
+      ]
+    },
+    {
+      "id": "1191",
+      "nome": "Cirino",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "12 de junho",
+      "cidade": "",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 304",
+      "cidadeId": null,
+      "idGrafo": "1191",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/06/12-junho-ss-basilides-e-companheiros.html",
+      "relacoes": [
+        "Martirizado em Roma (Itália).",
+        "Companheiros Nabor (de Roma); companheiros Basílides."
+      ]
+    },
+    {
+      "id": "1192",
+      "nome": "Nabor (de Roma)",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "12 de junho",
+      "cidade": "",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 304",
+      "cidadeId": null,
+      "idGrafo": "1192",
+      "temGrafo": true,
+      "urlPost": null,
+      "relacoes": [
+        "Martirizado em Roma (Itália).",
+        "Companheiros Nazário (de Roma); companheiros Cirino."
+      ]
+    },
+    {
+      "id": "1193",
+      "nome": "Nazário (de Roma)",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "12 de junho",
+      "cidade": "",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 304",
+      "cidadeId": null,
+      "idGrafo": "1193",
+      "temGrafo": true,
+      "urlPost": null,
+      "relacoes": [
+        "Martirizado em Roma (Itália).",
+        "Companheiros Nabor (de Roma)."
+      ]
+    },
+    {
+      "id": "1194",
+      "nome": "Marcos (Mártir)",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "18 de junho",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 286",
+      "cidadeId": "26",
+      "idGrafo": "1194",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/06/18-jun-santos-marcos-e-marceliano.html",
+      "relacoes": [
+        "Martirizado em Roma (Itália).",
+        "Irmão de Marceliano; Sebastião (inspirou)."
+      ]
+    },
+    {
+      "id": "1195",
+      "nome": "Marceliano",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "18 de junho",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 286",
+      "cidadeId": "26",
+      "idGrafo": "1195",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/06/18-jun-santos-marcos-e-marceliano.html",
+      "relacoes": [
+        "Martirizado em Roma (Itália).",
+        "Irmão de Marcos (Mártir); Sebastião (inspirou)."
+      ]
+    },
+    {
+      "id": "1196",
+      "nome": "Processo",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "2 de julho",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 67",
+      "cidadeId": "26",
+      "idGrafo": "1196",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/07/02-julho-ss-processo-e-martiano-martires.html",
+      "relacoes": [
+        "Martirizado em Roma (Itália).",
+        "Companheiros Martiniano; Pedro (batizou)."
+      ]
+    },
+    {
+      "id": "1197",
+      "nome": "Martiniano",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "2 de julho",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 67",
+      "cidadeId": "26",
+      "idGrafo": "1197",
+      "temGrafo": true,
+      "urlPost": null,
+      "relacoes": [
+        "Martirizado em Roma (Itália).",
+        "Companheiros Processo; Pedro (batizou)."
+      ]
+    },
+    {
+      "id": "1199",
+      "nome": "Nabor (de Milão)",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "12 de julho",
+      "cidade": "",
+      "pais": "Argélia",
+      "iso": "DZ",
+      "dataMorte": "cerca de 304",
+      "cidadeId": null,
+      "idGrafo": "1199",
+      "temGrafo": true,
+      "urlPost": null,
+      "relacoes": [
+        "Martirizado em Lodi (Itália).",
+        "Companheiros Félix (de Milão)."
+      ]
+    },
+    {
+      "id": "1200",
+      "nome": "Félix (de Milão)",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "12 de julho",
+      "cidade": "",
+      "pais": "Argélia",
+      "iso": "DZ",
+      "dataMorte": "cerca de 304",
+      "cidadeId": null,
+      "idGrafo": "1200",
+      "temGrafo": true,
+      "urlPost": null,
+      "relacoes": [
+        "Martirizado em Lodi (Itália).",
+        "Companheiros Nabor (de Milão)."
+      ]
+    },
+    {
+      "id": "1202",
+      "nome": "Sinforosa e 7 Filhos",
+      "atributoLiturgico": "Mártir e Viúva",
+      "diaFesta": "18 de julho",
+      "cidade": "Tívoli",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 138",
+      "cidadeId": "1250",
+      "idGrafo": "1202",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/07/18-julho-s-sinforosa-e-seus-sete-filhos.html",
+      "relacoes": [
+        "Martirizada em Tívoli (Itália)."
+      ]
+    },
+    {
+      "id": "1203",
+      "nome": "Margarida de Antioquia",
+      "atributoLiturgico": "Virgem e Mártir",
+      "diaFesta": "20 de julho",
+      "cidade": "Antioquia",
+      "pais": "Turquia",
+      "iso": "TR",
+      "dataMorte": "cerca de 304",
+      "cidadeId": "138",
+      "idGrafo": "1203",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/07/20-julho-s-margarida-virgem-e-martir.html",
+      "relacoes": [
+        "Martirizada em Antioquia (Turquia).",
+        "Venceu o O Dragão."
+      ]
+    },
+    {
+      "id": "1204",
+      "nome": "Cristóvão",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "25 de julho",
+      "cidade": "",
+      "pais": "Turquia",
+      "iso": "TR",
+      "dataMorte": "cerca de 250",
+      "cidadeId": null,
+      "idGrafo": "1204",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/07/25-julho-s-cristovao-martir.html",
+      "relacoes": [
+        "Martirizado em Lícia (Turquia)."
+      ]
+    },
+    {
+      "id": "1205",
+      "nome": "Félix II (Mártir)",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "29 de julho",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "século IV",
+      "cidadeId": "26",
+      "idGrafo": "1205",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/07/29-julho-santos-felix-ii-simplicio.html",
+      "relacoes": [
+        "Martirizado em Roma (Itália).",
+        "Companheiros Simplício."
+      ]
+    },
+    {
+      "id": "1206",
+      "nome": "Simplício",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "29 de julho",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 303",
+      "cidadeId": "26",
+      "idGrafo": "1206",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/07/29-julho-santos-felix-ii-simplicio.html",
+      "relacoes": [
+        "Martirizado em Roma (Itália).",
+        "Irmão de Faustino (de Roma); companheiros Félix II (Mártir)."
+      ]
+    },
+    {
+      "id": "1207",
+      "nome": "Faustino (de Roma)",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "29 de julho",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 303",
+      "cidadeId": "26",
+      "idGrafo": "1207",
+      "temGrafo": true,
+      "urlPost": null,
+      "relacoes": [
+        "Martirizado em Roma (Itália).",
+        "Irmão de Beatriz; irmão de Simplício."
+      ]
+    },
+    {
+      "id": "1208",
+      "nome": "Beatriz",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "29 de julho",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 303",
+      "cidadeId": "26",
+      "idGrafo": "1208",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/07/29-julho-santos-felix-ii-simplicio.html",
+      "relacoes": [
+        "Martirizada em Roma (Itália).",
+        "Irmão de Faustino (de Roma)."
+      ]
+    },
+    {
+      "id": "1210",
+      "nome": "Estêvão I",
+      "atributoLiturgico": "Papa e Mártir",
+      "diaFesta": "2 de agosto",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "2 de agosto de 257",
+      "cidadeId": "26",
+      "idGrafo": "1210",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/08/02-ago-s-estevao-i-papa-e-martir-rocha.html",
+      "relacoes": [
+        "Martirizado em Roma (Itália)."
+      ]
+    },
+    {
+      "id": "1211",
+      "nome": "Xisto II",
+      "atributoLiturgico": "Papa e Mártir",
+      "diaFesta": "6 de agosto",
+      "cidade": "",
+      "pais": "Grécia",
+      "iso": "GR",
+      "dataMorte": "6 de agosto de 258",
+      "cidadeId": null,
+      "idGrafo": "1211",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/08/06-ago-ss-xisto-ii-papa-felicissimo-e_0900200832.html",
+      "relacoes": [
+        "Martirizado em Roma (Itália).",
+        "Companheiros Felicíssimo; companheiros Agapito (Diácono); mestre de Lourenço."
+      ]
+    },
+    {
+      "id": "1212",
+      "nome": "Felicíssimo",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "6 de agosto",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "6 de agosto de 258",
+      "cidadeId": "26",
+      "idGrafo": "1212",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/08/06-ago-ss-xisto-ii-papa-felicissimo-e_0900200832.html",
+      "relacoes": [
+        "Martirizado em Roma (Itália).",
+        "Companheiros Agapito (Diácono); companheiros Xisto II."
+      ]
+    },
+    {
+      "id": "1213",
+      "nome": "Agapito (Diácono)",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "6 de agosto",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "6 de agosto de 258",
+      "cidadeId": "26",
+      "idGrafo": "1213",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/08/06-ago-ss-xisto-ii-papa-felicissimo-e_0900200832.html",
+      "relacoes": [
+        "Martirizado em Roma (Itália).",
+        "Companheiros Xisto II; companheiros Felicíssimo."
+      ]
+    },
+    {
+      "id": "1214",
+      "nome": "Donato de Arezzo",
+      "atributoLiturgico": "Bispo e Mártir",
+      "diaFesta": "7 de agosto",
+      "cidade": "",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 362",
+      "cidadeId": null,
+      "idGrafo": "1214",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/08/07-ago-s-donato-bispo-e-martir.html",
+      "relacoes": [
+        "Bispo de Arezzo (Itália); martirizado em Arezzo (Itália)."
+      ]
+    },
+    {
+      "id": "1215",
+      "nome": "Romão",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "9 de agosto",
+      "cidade": "",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 258",
+      "cidadeId": null,
+      "idGrafo": "1215",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/08/9-ago-s.html",
+      "relacoes": [
+        "Martirizado em Roma (Itália).",
+        "Lourenço (batizou)."
+      ]
+    },
+    {
+      "id": "1216",
+      "nome": "Eusébio de Roma",
+      "atributoLiturgico": "Confessor",
+      "diaFesta": "14 de agosto",
+      "cidade": "",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 357",
+      "cidadeId": null,
+      "idGrafo": "1216",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/08/14-ago-sao-eusebio-confessor-coragem.html",
+      "relacoes": [
+        "Morreu em Roma (Itália)."
+      ]
+    },
+    {
+      "id": "1217",
+      "nome": "Timóteo (Mártir de Roma)",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "22 de agosto",
+      "cidade": "",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 311",
+      "cidadeId": null,
+      "idGrafo": "1217",
+      "temGrafo": true,
+      "urlPost": null,
+      "relacoes": [
+        "Martirizado em Roma (Itália)."
+      ]
+    },
+    {
+      "id": "1218",
+      "nome": "Hipólito (Bispo do Porto)",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "22 de agosto",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 235",
+      "cidadeId": "26",
+      "idGrafo": "1218",
+      "temGrafo": true,
+      "urlPost": null,
+      "relacoes": [
+        "Martirizado em Roma (Itália)."
+      ]
+    },
+    {
+      "id": "1219",
+      "nome": "Sinforiano",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "22 de agosto",
+      "cidade": "Autun",
+      "pais": "França",
+      "iso": "FR",
+      "dataMorte": "cerca de 178",
+      "cidadeId": "1253",
+      "idGrafo": "1219",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/08/22-agosto-ss-timoteo-hipolito-e.html",
+      "relacoes": [
+        "Martirizado em Autun (França)."
+      ]
+    },
+    {
+      "id": "1220",
+      "nome": "Hermes",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "28 de agosto",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 120",
+      "cidadeId": "26",
+      "idGrafo": "1220",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/08/28-agosto-s.html",
+      "relacoes": [
+        "Martirizado em Roma (Itália)."
+      ]
+    },
+    {
+      "id": "1221",
+      "nome": "Sabina",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "29 de agosto",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 126",
+      "cidadeId": "26",
+      "idGrafo": "1221",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/08/29-agosto-santa-sabina-martir-perola.html",
+      "relacoes": [
+        "Martirizada em Roma (Itália)."
+      ]
+    },
+    {
+      "id": "1222",
+      "nome": "Félix (de Roma)",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "30 de agosto",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 303",
+      "cidadeId": "26",
+      "idGrafo": "1222",
+      "temGrafo": true,
+      "urlPost": null,
+      "relacoes": [
+        "Martirizado em Roma (Itália).",
+        "Companheiros Adaucto."
+      ]
+    },
+    {
+      "id": "1223",
+      "nome": "Adaucto",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "30 de agosto",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 303",
+      "cidadeId": "26",
+      "idGrafo": "1223",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/08/30-agosto-santos-felix-e-adaucto.html",
+      "relacoes": [
+        "Martirizado em Roma (Itália).",
+        "Companheiros Félix (de Roma)."
+      ]
+    },
+    {
+      "id": "1224",
+      "nome": "Adriano",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "8 de setembro",
+      "cidade": "Nicomédia",
+      "pais": "Turquia",
+      "iso": "TR",
+      "dataMorte": "cerca de 306",
+      "cidadeId": "308",
+      "idGrafo": "1224",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/09/8-setembro-sao-adriano-martir.html",
+      "relacoes": [
+        "Martirizado em Nicomédia (Turquia)."
+      ]
+    },
+    {
+      "id": "1184",
+      "nome": "João de Capistrano",
+      "atributoLiturgico": "Confessor",
+      "diaFesta": "28 de março",
+      "cidade": "Capestrano",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "23 de outubro de 1456",
+      "cidadeId": "1237",
+      "idGrafo": "1184",
+      "temGrafo": true,
+      "urlPost": null,
+      "relacoes": [
+        "Pertenceu a Ordem Franciscana.",
+        "Morreu em Ilok (Croácia).",
+        "Discípulo de Bernardino de Sena."
+      ]
+    },
+    {
+      "id": "1189",
+      "nome": "João de São Facundo",
+      "atributoLiturgico": "Confessor",
+      "diaFesta": "12 de junho",
+      "cidade": "Sahagún",
+      "pais": "Espanha",
+      "iso": "ES",
+      "dataMorte": "11 de junho de 1479",
+      "cidadeId": "1243",
+      "idGrafo": "1189",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/06/12-junho-sao-joao-de-sao-facundo.html",
+      "relacoes": [
+        "Pertenceu a Ordem Agostiniana.",
+        "Morreu em Salamanca (Espanha)."
+      ]
+    },
+    {
+      "id": "1185",
+      "nome": "Francisco de Paula",
+      "atributoLiturgico": "Confessor",
+      "diaFesta": "2 de abril",
+      "cidade": "Paola",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "2 de abril de 1507",
+      "cidadeId": "1239",
+      "idGrafo": "1185",
+      "temGrafo": true,
+      "urlPost": null,
+      "relacoes": [
+        "Fundou Ordem dos Mínimos.",
+        "Morreu em Tours (França)."
+      ]
+    },
+    {
+      "id": "1187",
+      "nome": "Ângela Merici",
+      "atributoLiturgico": "Virgem",
+      "diaFesta": "31 de maio",
+      "cidade": "Desenzano del Garda",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "27 de janeiro de 1540",
+      "cidadeId": "1240",
+      "idGrafo": "1187",
+      "temGrafo": true,
+      "urlPost": null,
+      "relacoes": [
+        "Fundou Companhia de Santa Úrsula (Ursulinas).",
+        "Morreu em Bréscia (Itália).",
+        "Possui Corpo Incorrupto.",
+        "Úrsula e Comp. (inspirou)."
+      ]
+    },
+    {
+      "id": "1188",
+      "nome": "Francisco Caracciolo",
+      "atributoLiturgico": "Confessor",
+      "diaFesta": "4 de junho",
+      "cidade": "Villa Santa Maria",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "4 de junho de 1608",
+      "cidadeId": "1241",
+      "idGrafo": "1188",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/06/04-junho-s-francisco-caracciolo.html",
+      "relacoes": [
+        "Co-fundou Clérigos Regulares Menores (Caracciolinos).",
+        "Morreu em Agnone (Itália)."
+      ]
+    },
+    {
+      "id": "1201",
+      "nome": "Inácio de Azevedo e Comp.",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "15 de julho",
+      "cidade": "Porto",
+      "pais": "Portugal",
+      "iso": "PT",
+      "dataMorte": "15 de julho de 1570",
+      "cidadeId": "1248",
+      "idGrafo": "1201",
+      "temGrafo": true,
+      "urlPost": null,
+      "relacoes": [
+        "Pertenceu a Companhia de Jesus.",
+        "Martirizado em Ilhas Canárias (Espanha).",
+        "Francisco de Borja (inspirou)."
+      ]
+    },
+    {
+      "id": "1225",
+      "nome": "Pedro Claver",
+      "atributoLiturgico": "Confessor",
+      "diaFesta": "9 de setembro",
+      "cidade": "Verdú",
+      "pais": "Espanha",
+      "iso": "ES",
+      "dataMorte": "8 de setembro de 1654",
+      "cidadeId": "1254",
+      "idGrafo": "1225",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/09/09-de-setembro-s-pedro-claver-confessor.html",
+      "relacoes": [
+        "Pertenceu a Companhia de Jesus.",
+        "Atuou em Cartagena das Índias (Colômbia); morreu em Cartagena das Índias (Colômbia)."
+      ]
+    },
+    {
+      "id": "1182",
+      "nome": "Antônio Maria Claret",
+      "atributoLiturgico": "Bispo e Confessor",
+      "diaFesta": "23 de outubro",
+      "cidade": "Sallent",
+      "pais": "Espanha",
+      "iso": "ES",
+      "dataMorte": "24 de outubro de 1870",
+      "cidadeId": "1235",
+      "idGrafo": "1182",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/10/23-out-s-antonio-maria-claret-bispo-e.html",
+      "relacoes": [
+        "Fundou Claretianos.",
+        "Bispo de Santiago de Cuba (Cuba); morreu em Narbona (França)."
+      ]
+    },
+    {
+      "id": "1198",
+      "nome": "Maria Goretti",
+      "atributoLiturgico": "Virgem e Mártir",
+      "diaFesta": "9 de julho",
+      "cidade": "Corinaldo",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "6 de julho de 1902",
+      "cidadeId": "1245",
+      "idGrafo": "1198",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/07/09-julho-santa-maria-goretti-virgem-e.html",
+      "relacoes": [
+        "Martirizada em Nettuno (Itália).",
+        "Representada por O Lírio (Pureza)."
       ]
     },
     {
@@ -5895,7 +6751,7 @@
       "pais": "Portugal",
       "iso": "PT",
       "dataMorte": "3 de outubro de 1645",
-      "cidadeId": "cid_porto_PT",
+      "cidadeId": "1248",
       "idGrafo": null,
       "temGrafo": false,
       "urlPost": null,
@@ -6941,7 +7797,7 @@
       "pais": "Turquia",
       "iso": "TR",
       "dataMorte": "século IV",
-      "cidadeId": "cid_niceia_TR",
+      "cidadeId": "1233",
       "idGrafo": null,
       "temGrafo": false,
       "urlPost": null,
@@ -7466,7 +8322,7 @@
       "pais": "Espanha",
       "iso": "ES",
       "dataMorte": "cerca de 304",
-      "cidadeId": "cid_sahagun_ES",
+      "cidadeId": "1243",
       "idGrafo": null,
       "temGrafo": false,
       "urlPost": null,
@@ -7481,7 +8337,7 @@
       "pais": "Espanha",
       "iso": "ES",
       "dataMorte": "cerca de 304",
-      "cidadeId": "cid_sahagun_ES",
+      "cidadeId": "1243",
       "idGrafo": null,
       "temGrafo": false,
       "urlPost": null,
@@ -8368,8 +9224,8 @@
       "iso": "TR",
       "lat": 36.2021,
       "lng": 36.1606,
-      "qtd": 5,
-      "qtdGrafo": 5
+      "qtd": 6,
+      "qtdGrafo": 6
     },
     {
       "id": "26",
@@ -8378,8 +9234,8 @@
       "iso": "IT",
       "lat": 41.9028,
       "lng": 12.4964,
-      "qtd": 58,
-      "qtdGrafo": 54
+      "qtd": 75,
+      "qtdGrafo": 71
     },
     {
       "id": "1065",
@@ -8458,8 +9314,8 @@
       "iso": "TR",
       "lat": 40.7654,
       "lng": 29.9406,
-      "qtd": 2,
-      "qtdGrafo": 2
+      "qtd": 3,
+      "qtdGrafo": 3
     },
     {
       "id": "1138",
@@ -9722,6 +10578,146 @@
       "qtdGrafo": 1
     },
     {
+      "id": "1230",
+      "nome": "Niciu",
+      "pais": "Egito",
+      "iso": "EG",
+      "lat": 30.4833,
+      "lng": 30.8667,
+      "qtd": 1,
+      "qtdGrafo": 1
+    },
+    {
+      "id": "1232",
+      "nome": "Campsada",
+      "pais": "Turquia",
+      "iso": "TR",
+      "lat": 38.0667,
+      "lng": 30.1667,
+      "qtd": 1,
+      "qtdGrafo": 1
+    },
+    {
+      "id": "1234",
+      "nome": "Palermo",
+      "pais": "Itália",
+      "iso": "IT",
+      "lat": 38.1157,
+      "lng": 13.3615,
+      "qtd": 1,
+      "qtdGrafo": 1
+    },
+    {
+      "id": "1250",
+      "nome": "Tívoli",
+      "pais": "Itália",
+      "iso": "IT",
+      "lat": 41.9636,
+      "lng": 12.7967,
+      "qtd": 1,
+      "qtdGrafo": 1
+    },
+    {
+      "id": "1253",
+      "nome": "Autun",
+      "pais": "França",
+      "iso": "FR",
+      "lat": 46.9511,
+      "lng": 4.2994,
+      "qtd": 1,
+      "qtdGrafo": 1
+    },
+    {
+      "id": "1237",
+      "nome": "Capestrano",
+      "pais": "Itália",
+      "iso": "IT",
+      "lat": 42.2683,
+      "lng": 13.7681,
+      "qtd": 1,
+      "qtdGrafo": 1
+    },
+    {
+      "id": "1243",
+      "nome": "Sahagún",
+      "pais": "Espanha",
+      "iso": "ES",
+      "lat": 42.3714,
+      "lng": -5.0294,
+      "qtd": 3,
+      "qtdGrafo": 1
+    },
+    {
+      "id": "1239",
+      "nome": "Paola",
+      "pais": "Itália",
+      "iso": "IT",
+      "lat": 39.3611,
+      "lng": 16.0358,
+      "qtd": 1,
+      "qtdGrafo": 1
+    },
+    {
+      "id": "1240",
+      "nome": "Desenzano del Garda",
+      "pais": "Itália",
+      "iso": "IT",
+      "lat": 45.4694,
+      "lng": 10.5389,
+      "qtd": 1,
+      "qtdGrafo": 1
+    },
+    {
+      "id": "1241",
+      "nome": "Villa Santa Maria",
+      "pais": "Itália",
+      "iso": "IT",
+      "lat": 41.9486,
+      "lng": 14.3497,
+      "qtd": 1,
+      "qtdGrafo": 1
+    },
+    {
+      "id": "1248",
+      "nome": "Porto",
+      "pais": "Portugal",
+      "iso": "PT",
+      "lat": 41.1579,
+      "lng": -8.6291,
+      "qtd": 2,
+      "qtdGrafo": 1
+    },
+    {
+      "id": "1254",
+      "nome": "Verdú",
+      "pais": "Espanha",
+      "iso": "ES",
+      "lat": 41.6133,
+      "lng": 1.1444,
+      "qtd": 1,
+      "qtdGrafo": 1
+    },
+    {
+      "id": "1235",
+      "nome": "Sallent",
+      "pais": "Espanha",
+      "iso": "ES",
+      "lat": 41.8256,
+      "lng": 1.8947,
+      "qtd": 1,
+      "qtdGrafo": 1
+    },
+    {
+      "id": "1245",
+      "nome": "Corinaldo",
+      "pais": "Itália",
+      "iso": "IT",
+      "lat": 43.6494,
+      "lng": 13.0478,
+      "qtd": 1,
+      "qtdGrafo": 1
+    },
+    {
       "id": "cid_assuncao_PY",
       "nome": "Assunção",
       "pais": "Paraguai",
@@ -9938,16 +10934,6 @@
       "iso": "PT",
       "lat": 37.7412,
       "lng": -25.6756,
-      "qtd": 1,
-      "qtdGrafo": 0
-    },
-    {
-      "id": "cid_porto_PT",
-      "nome": "Porto",
-      "pais": "Portugal",
-      "iso": "PT",
-      "lat": 41.1579,
-      "lng": -8.6291,
       "qtd": 1,
       "qtdGrafo": 0
     },
@@ -10432,7 +11418,7 @@
       "qtdGrafo": 0
     },
     {
-      "id": "cid_niceia_TR",
+      "id": "1233",
       "nome": "Niceia",
       "pais": "Turquia",
       "iso": "TR",
@@ -10618,16 +11604,6 @@
       "iso": "KR",
       "lat": 37.28,
       "lng": 127.4425,
-      "qtd": 2,
-      "qtdGrafo": 0
-    },
-    {
-      "id": "cid_sahagun_ES",
-      "nome": "Sahagún",
-      "pais": "Espanha",
-      "iso": "ES",
-      "lat": 42.3714,
-      "lng": -5.0294,
       "qtd": 2,
       "qtdGrafo": 0
     },
@@ -10948,16 +11924,16 @@
       "nome": "Israel",
       "lat": 31.0461,
       "lng": 34.8516,
-      "qtd": 23,
-      "qtdGrafo": 20
+      "qtd": 24,
+      "qtdGrafo": 21
     },
     {
       "iso": "TR",
       "nome": "Turquia",
       "lat": 38.9637,
       "lng": 35.2433,
-      "qtd": 34,
-      "qtdGrafo": 23
+      "qtd": 38,
+      "qtdGrafo": 27
     },
     {
       "iso": "CY",
@@ -10980,40 +11956,40 @@
       "nome": "Grécia",
       "lat": 39.0742,
       "lng": 21.8243,
-      "qtd": 8,
-      "qtdGrafo": 8
+      "qtd": 10,
+      "qtdGrafo": 10
     },
     {
       "iso": "IT",
       "nome": "Itália",
       "lat": 41.8719,
       "lng": 12.5674,
-      "qtd": 161,
-      "qtdGrafo": 134
+      "qtd": 194,
+      "qtdGrafo": 167
     },
     {
       "iso": "FR",
       "nome": "França",
       "lat": 46.2276,
       "lng": 2.2137,
-      "qtd": 44,
-      "qtdGrafo": 23
+      "qtd": 45,
+      "qtdGrafo": 24
     },
     {
       "iso": "EG",
       "nome": "Egito",
       "lat": 26.8206,
       "lng": 30.8025,
-      "qtd": 15,
-      "qtdGrafo": 10
+      "qtd": 16,
+      "qtdGrafo": 11
     },
     {
       "iso": "DZ",
       "nome": "Argélia",
       "lat": 28.0339,
       "lng": 1.6596,
-      "qtd": 8,
-      "qtdGrafo": 2
+      "qtd": 10,
+      "qtdGrafo": 4
     },
     {
       "iso": "SY",
@@ -11036,8 +12012,8 @@
       "nome": "Espanha",
       "lat": 40.4637,
       "lng": -3.7492,
-      "qtd": 38,
-      "qtdGrafo": 22
+      "qtd": 41,
+      "qtdGrafo": 25
     },
     {
       "iso": "TN",
@@ -11084,8 +12060,8 @@
       "nome": "Portugal",
       "lat": 39.3999,
       "lng": -8.2245,
-      "qtd": 21,
-      "qtdGrafo": 2
+      "qtd": 22,
+      "qtdGrafo": 3
     },
     {
       "iso": "DK",

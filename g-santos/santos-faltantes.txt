@@ -1,38 +1,7 @@
 ============================================================
 AUDITORIA: SANTOS DO CALENDÁRIO AUSENTES NO GRAFO
 ============================================================
-Total no Calendário: 572 | Faltantes no Grafo: 32
+Total no Calendário: 572 | Faltantes no Grafo: 1
 ------------------------------------------------------------
-- 11-11: S. Menas, mártir
-- 11-10: Ss. Trifônio, Respício e Ninfa, mártires
-- 10-23: S. Antônio Maria Claret, bispo e confessor
-- 1-5: S. Telésforo, papa e mártir
-- 3-28: S. João de Capistrano, confessor
-- 4-2: S. Francisco de Paula, confessor
-- 5-14: S. Bonifácio, mártir
 - 6-1: Santa Ângela Merici, virgem
-- 6-4: S. Francisco Caracciolo, confessor
-- 6-12: S. João de S. Facundo, confessor
-- 6-12: Ss. Basílides, Cirino, Nabor e Nazário, mártires
-- 6-18: Ss. Marcos e Marceliano, mártires
-- 7-2: Ss. Processo e Martiniano, mártires
-- 7-9: Santa Maria Goretti, Virgem e Mártir
-- 7-12: Ss. Nabor e Félix, mártires
-- 7-15: S. Inácio de Azevedo e Companheiros, mártires
-- 7-18: S. Sinforosa e seus sete filhos, mártires
-- 7-20: S. Margarida, virgem e mártir
-- 7-25: S. Cristóvão, mártir
-- 7-29: Ss. Félix II, Simplício, Faustino e Beatriz, mártires
-- 8-1: Santos Macabeus, mártires
-- 8-2: S. Estêvão I, papa e mártir
-- 8-6: Ss. Xisto II, papa, Felicíssimo e Agapito, mártires
-- 8-7: S. Donato, bispo e mártir
-- 8-9: S. Romão, mártir
-- 8-14: S. Eusébio, confessor
-- 8-22: Ss. Timóteo, Hipólito e Sinforiano, mártires
-- 8-28: S. Hermes, mártir
-- 8-29: Santa Sabina, mártir
-- 8-30: Santos Félix e Adaucto, mártires
-- 9-8: S. Adriano, mártir
-- 9-9: S. Pedro Claver, confessor
 ============================================================
