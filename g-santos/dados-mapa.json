@@ -1,6 +1,23 @@
 {
   "santos": [
     {
+      "id": "1178",
+      "nome": "Bárbara",
+      "atributoLiturgico": "Mártir e Virgem",
+      "diaFesta": "11 de novembro",
+      "cidade": "Nicomédia",
+      "pais": "Turquia",
+      "iso": "TR",
+      "dataMorte": "cerca de 306",
+      "cidadeId": "308",
+      "idGrafo": "1178",
+      "temGrafo": true,
+      "urlPost": null,
+      "relacoes": [
+        "Martirizado em Cotyaeum (Turquia)."
+      ]
+    },
+    {
       "id": "4",
       "nome": "José",
       "atributoLiturgico": "Confessor",
@@ -5386,7 +5403,7 @@
     {
       "id": "1178",
       "nome": "Menas",
-      "atributoLiturgico": "Mártir",
+      "atributoLiturgico": "Mártir e Virgem",
       "diaFesta": "11 de novembro",
       "cidade": "Niciu",
       "pais": "Egito",
@@ -9118,6 +9135,16 @@
   ],
   "cidades": [
     {
+      "id": "308",
+      "nome": "Nicomédia",
+      "pais": "Turquia",
+      "iso": "TR",
+      "lat": 40.7654,
+      "lng": 29.9406,
+      "qtd": 4,
+      "qtdGrafo": 4
+    },
+    {
       "id": "130",
       "nome": "Nazaré",
       "pais": "Israel",
@@ -9306,16 +9333,6 @@
       "lng": 11.9861,
       "qtd": 1,
       "qtdGrafo": 1
-    },
-    {
-      "id": "308",
-      "nome": "Nicomédia",
-      "pais": "Turquia",
-      "iso": "TR",
-      "lat": 40.7654,
-      "lng": 29.9406,
-      "qtd": 3,
-      "qtdGrafo": 3
     },
     {
       "id": "1138",
@@ -11920,20 +11937,20 @@
   ],
   "paises": [
     {
+      "iso": "TR",
+      "nome": "Turquia",
+      "lat": 38.9637,
+      "lng": 35.2433,
+      "qtd": 39,
+      "qtdGrafo": 28
+    },
+    {
       "iso": "IL",
       "nome": "Israel",
       "lat": 31.0461,
       "lng": 34.8516,
       "qtd": 24,
       "qtdGrafo": 21
-    },
-    {
-      "iso": "TR",
-      "nome": "Turquia",
-      "lat": 38.9637,
-      "lng": 35.2433,
-      "qtd": 38,
-      "qtdGrafo": 27
     },
     {
       "iso": "CY",

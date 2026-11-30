@@ -1,7 +1,1 @@
-============================================================
-AUDITORIA: SANTOS DO CALENDÁRIO AUSENTES NO GRAFO
-============================================================
-Total no Calendário: 572 | Faltantes no Grafo: 1
-------------------------------------------------------------
-- 6-1: Santa Ângela Merici, virgem
-============================================================
+Parabéns! 100% dos santos do calendário litúrgico (572) estão presentes no grafo.
