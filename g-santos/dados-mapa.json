@@ -150,7 +150,7 @@
       "id": "112",
       "nome": "Filipe",
       "atributoLiturgico": "Mártir e Apóstolo",
-      "diaFesta": "11 de maio",
+      "diaFesta": "1 de maio",
       "cidade": "Betsaida",
       "pais": "Israel",
       "iso": "IL",
@@ -158,7 +158,7 @@
       "cidadeId": "814",
       "idGrafo": "112",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/05/1-maio-ss-filipe-e-tiago-apostolos.html",
       "relacoes": [
         "Martirizado em Hierápolis (Turquia)."
       ]
@@ -219,7 +219,7 @@
       "id": "116",
       "nome": "Tiago Menor",
       "atributoLiturgico": "Mártir e Apóstolo",
-      "diaFesta": "11 de maio",
+      "diaFesta": "1 de maio",
       "cidade": "",
       "pais": "Israel",
       "iso": "IL",
@@ -5308,7 +5308,7 @@
     },
     {
       "id": "17",
-      "nome": "Teresinha",
+      "nome": "Teresa do Menino Jesus",
       "atributoLiturgico": "Virgem",
       "diaFesta": "3 de outubro",
       "cidade": "Alençon",
@@ -5318,7 +5318,7 @@
       "cidadeId": "826",
       "idGrafo": "17",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/10/santa-teresa-do-menino-jesus-virgem.html",
       "relacoes": [
         "Pertenceu a Carmelo Descalço; escreveu História de uma Alma.",
         "Viveu em Lisieux (França).",

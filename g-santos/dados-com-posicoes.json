@@ -203,8 +203,8 @@
       "label": "AGOSTO",
       "grupo": "documento",
       "mesNumero": 8,
-      "x": 592,
-      "y": 187.5
+      "x": 344,
+      "y": 262.5
     },
     {
       "id": "96",
@@ -223,8 +223,8 @@
       "label": "OUTUBRO",
       "grupo": "documento",
       "mesNumero": 10,
-      "x": 351,
-      "y": 262.5
+      "x": 585,
+      "y": 187.5
     },
     {
       "id": "98",
@@ -277,8 +277,8 @@
       "ano": 67,
       "localNasc": "814",
       "dataMorte": "cerca de 67",
-      "x": -868,
-      "y": 487.5
+      "x": -648,
+      "y": 562.5
     },
     {
       "id": "3",
@@ -288,8 +288,8 @@
       "ano": 67,
       "localNasc": "813",
       "dataMorte": "cerca de 67",
-      "x": -648,
-      "y": 562.5
+      "x": -868,
+      "y": 487.5
     },
     {
       "id": "55",
@@ -347,6 +347,7 @@
       "ano": 80,
       "localNasc": "814",
       "dataMorte": "cerca de 80",
+      "urlPost": "https://f1descatholica.blogspot.com/2025/05/1-maio-ss-filipe-e-tiago-apostolos.html",
       "x": 1165,
       "y": 487.5
     },
@@ -3848,7 +3849,7 @@
       "localNasc": "824",
       "dataMorte": "4 de agosto de 1859",
       "urlPost": "https://f1descatholica.blogspot.com/2025/08/09-ago-s-joao-maria-vianney-confessor.html",
-      "x": -893,
+      "x": -984,
       "y": 3487.5
     },
     {
@@ -3860,17 +3861,18 @@
       "localNasc": "825",
       "dataMorte": "31 de janeiro de 1888",
       "urlPost": "https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-31-jan-s-joao-bosco.html",
-      "x": -110,
+      "x": -201,
       "y": 3487.5
     },
     {
       "id": "17",
       "level": 6,
-      "label": "Teresinha",
+      "label": "Teresa do Menino Jesus",
       "grupo": "pessoa",
       "ano": 1897,
       "localNasc": "826",
       "dataMorte": "30 de setembro de 1897",
+      "urlPost": "https://f1descatholica.blogspot.com/2026/10/santa-teresa-do-menino-jesus-virgem.html",
       "x": 173,
       "y": 3562.5
     },
@@ -3883,7 +3885,7 @@
       "localNasc": "827",
       "dataMorte": "20 de agosto de 1914",
       "urlPost": "https://f1descatholica.blogspot.com/2025/09/03-set-s-pio-x-papa-e-confessor.html",
-      "x": 421,
+      "x": 512,
       "y": 3487.5
     },
     {
@@ -3894,7 +3896,7 @@
       "ano": 1862,
       "localNasc": "143",
       "dataMorte": "27 de fevereiro de 1862",
-      "x": -484,
+      "x": -575,
       "y": 3562.5
     },
     {
@@ -3904,7 +3906,7 @@
       "grupo": "pessoa",
       "ano": 1917,
       "ignorarMapa": true,
-      "x": 802,
+      "x": 893,
       "y": 3562.5
     },
     {
@@ -5346,8 +5348,8 @@
       "iso": "PE",
       "lat": -12.0464,
       "lng": -77.0428,
-      "x": 914,
-      "y": 5137.5
+      "x": 526,
+      "y": 5212.5
     },
     {
       "id": "807",
@@ -5409,8 +5411,8 @@
       "iso": "TR",
       "lat": 36.9165,
       "lng": 34.8953,
-      "x": -1484,
-      "y": 5137.5
+      "x": -1858,
+      "y": 5212.5
     },
     {
       "id": "814",
@@ -5422,8 +5424,8 @@
       "iso": "IL",
       "lat": 32.9089,
       "lng": 35.6322,
-      "x": 568,
-      "y": 5212.5
+      "x": 872,
+      "y": 5137.5
     },
     {
       "id": "815",
@@ -5513,8 +5515,8 @@
       "iso": "ES",
       "lat": 42.5925,
       "lng": -1.2158,
-      "x": -1851,
-      "y": 5212.5
+      "x": -1491,
+      "y": 5137.5
     },
     {
       "id": "822",
@@ -7049,8 +7051,8 @@
       "categoria": "simbolo",
       "label": "As Chaves do Reino",
       "grupo": "iconografia",
-      "x": -1994,
-      "y": 6937.5
+      "x": -222,
+      "y": 7012.5
     },
     {
       "id": "1031",
@@ -7076,8 +7078,8 @@
       "categoria": "simbolo",
       "label": "Chuva de Rosas",
       "grupo": "iconografia",
-      "x": -1330,
-      "y": 6937.5
+      "x": -1732,
+      "y": 7012.5
     },
     {
       "id": "1034",
@@ -7085,8 +7087,8 @@
       "categoria": "simbolo",
       "label": "A Caveira (Memento Mori)",
       "grupo": "iconografia",
-      "x": -264,
-      "y": 7012.5
+      "x": -666,
+      "y": 6937.5
     },
     {
       "id": "1035",
@@ -7112,8 +7114,8 @@
       "categoria": "simbolo",
       "label": "Flechas do Martírio",
       "grupo": "iconografia",
-      "x": -949,
-      "y": 7012.5
+      "x": -1351,
+      "y": 6937.5
     },
     {
       "id": "1038",
@@ -7130,8 +7132,8 @@
       "categoria": "simbolo",
       "label": "O Cordeiro",
       "grupo": "iconografia",
-      "x": -1648,
-      "y": 7012.5
+      "x": -2050,
+      "y": 6937.5
     },
     {
       "id": "1040",
@@ -7175,8 +7177,8 @@
       "categoria": "simbolo",
       "label": "O Leão",
       "grupo": "iconografia",
-      "x": -624,
-      "y": 6937.5
+      "x": -1026,
+      "y": 7012.5
     },
     {
       "id": "1045",
@@ -9485,14 +9487,19 @@
     {
       "from": "70",
       "to": "2",
-      "texto": "Cátedra Roma (18)",
+      "texto": "Cátedra Roma (18) / Comemoração (25)",
       "ignorarMapa": true
     },
     {
       "from": "70",
       "to": "3",
-      "texto": "Conversão (25)",
+      "texto": "Comemoração (18) / Conversão (25)",
       "ignorarMapa": true
+    },
+    {
+      "from": "70",
+      "to": "73",
+      "texto": "Dia 28 (2ª festa) / Dia 21"
     },
     {
       "from": "70",
@@ -9533,11 +9540,6 @@
       "from": "70",
       "to": "72",
       "texto": "Dia 20"
-    },
-    {
-      "from": "70",
-      "to": "73",
-      "texto": "Dia 21"
     },
     {
       "from": "70",
@@ -9683,6 +9685,12 @@
       "from": "80",
       "to": "2",
       "texto": "Cátedra Antioquia (22)",
+      "ignorarMapa": true
+    },
+    {
+      "from": "80",
+      "to": "3",
+      "texto": "Comemoração (22)",
       "ignorarMapa": true
     },
     {
@@ -9902,6 +9910,16 @@
     },
     {
       "from": "92",
+      "to": "112",
+      "texto": "Dia 1"
+    },
+    {
+      "from": "92",
+      "to": "116",
+      "texto": "Dia 1"
+    },
+    {
+      "from": "92",
       "to": "600",
       "texto": "Dia 2"
     },
@@ -9950,16 +9968,6 @@
       "from": "92",
       "to": "1169",
       "texto": "Dia 10"
-    },
-    {
-      "from": "92",
-      "to": "112",
-      "texto": "Dia 11"
-    },
-    {
-      "from": "92",
-      "to": "116",
-      "texto": "Dia 11"
     },
     {
       "from": "92",
@@ -10224,12 +10232,12 @@
     {
       "from": "93",
       "to": "2",
-      "texto": "Dia 29"
+      "texto": "Dia 29 / Dia 30"
     },
     {
       "from": "93",
       "to": "3",
-      "texto": "Dia 29"
+      "texto": "Dia 29 / Comemoração (30)"
     },
     {
       "from": "94",
@@ -10390,6 +10398,12 @@
       "from": "95",
       "to": "2",
       "texto": "Dia 1",
+      "ignorarMapa": true
+    },
+    {
+      "from": "95",
+      "to": "3",
+      "texto": "Comemoração (1)",
       "ignorarMapa": true
     },
     {
@@ -10603,6 +10617,12 @@
       "from": "96",
       "to": "1155",
       "texto": "Dia 11"
+    },
+    {
+      "from": "96",
+      "to": "441",
+      "texto": "Dia 15",
+      "ignorarMapa": true
     },
     {
       "from": "96",
@@ -14591,6 +14611,26 @@
         "638",
         "644",
         "685"
+      ],
+      "auditoriaIgnorarTitulos": [
+        "Oitava",
+        "Vigília",
+        "Nossa Senhora",
+        "Virgem Maria",
+        "B. V. Maria",
+        "Santíssimo Nome de Maria",
+        "Circuncisão de Nosso Senhor",
+        "Epifania do Senhor",
+        "Litanias",
+        "Invenção da Santa Cruz",
+        "Exaltação da Santa Cruz",
+        "Preciosíssimo Sangue",
+        "Anjos da Guarda",
+        "Todos os Santos",
+        "Fiéis Defuntos",
+        "Dedicação da Basílica",
+        "Natal de Nosso Senhor",
+        "Transfiguração do Senhor"
       ],
       "campos": {
         "localNasc": "localNasc",
