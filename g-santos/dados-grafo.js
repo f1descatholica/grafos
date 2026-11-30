@@ -118,6 +118,8 @@ var regrasDoGrafo = {
 	  LY: { nome: 'Líbia', lat: 26.3351, lng: 17.2283 },
       UG: { nome: 'Uganda', lat: 1.3733, lng: 32.2903 },
 	  CU: { nome: 'Cuba', lat: 21.5218, lng: -77.7812 },
+	  MA: { nome: 'Marrocos', lat: 31.7917, lng: -7.0926 },
+	  CH: { nome: 'Suíça', lat: 46.8182, lng: 8.2275 },
 	  CN: { nome: 'China', lat: 35.8617, lng: 104.1954 }
     }
   }
@@ -128,7 +130,7 @@ var todosNos = [
     // ==========================================
     // diversos
 	
-{ id: '1178', level: 3, label: 'Bárbara', grupo: 'pessoa', ano: 306, localNasc: '308', dataMorte: 'cerca de 306' },
+{ id: '1256', level: 3, label: 'Bárbara', grupo: 'pessoa', ano: 306, localNasc: '308', dataMorte: 'cerca de 306' },
 
     // ==========================================
     // NÍVEL 1: TÍTULOS E MESES
@@ -491,7 +493,7 @@ var todosNos = [
     { id: '61',  level: 6, label: 'João Bosco', grupo: 'pessoa', ano: 1888, localNasc: '825', dataMorte: '31 de janeiro de 1888' },
     { id: '17',  level: 6, label: 'Teresa do Menino Jesus', grupo: 'pessoa', ano: 1897, localNasc: '826', dataMorte: '30 de setembro de 1897' },
     { id: '19',  level: 6, label: 'Pio X', grupo: 'pessoa', ano: 1914, localNasc: '827', dataMorte: '20 de agosto de 1914' },
-    { id: '429', level: 6, label: 'Gabriel da V. Dolorosa', grupo: 'pessoa', ano: 1862, localNasc: '143', dataMorte: '27 de fevereiro de 1862' },
+    { id: '429', level: 6, label: 'Gabriel da Virgem Dolorosa', grupo: 'pessoa', ano: 1862, localNasc: '143', dataMorte: '27 de fevereiro de 1862' },
     { id: '609', level: 6, label: 'N. Sra. do Rosário de Fátima', grupo: 'pessoa', ano: 1917, ignorarMapa: true },
 
     // ==========================================
@@ -2763,10 +2765,10 @@ var todosSetas = [
 { from: '1178', to: '1230', texto: 'nasceu em' },
 { from: '1178', to: '1231', texto: 'martirizado em' },
 
-{ from: '50', to: '1178', texto: 'é' },
-{ from: '52', to: '1178', texto: 'é' },
-{ from: '99', to: '1178', texto: 'Dia 4' },
-{ from: '1178', to: '308', texto: 'nasceu em' }
+{ from: '50', to: '1256', texto: 'é' },
+{ from: '52', to: '1256', texto: 'é' },
+{ from: '99', to: '1256', texto: 'Dia 4' },
+{ from: '1256', to: '308', texto: 'nasceu em' }
 
 ];
 
