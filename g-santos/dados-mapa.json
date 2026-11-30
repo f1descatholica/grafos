@@ -9131,6 +9131,346 @@
       "temGrafo": false,
       "urlPost": null,
       "resumo": "Sacerdote da comunidade cristã primitiva da Itália que exerceu seu ministério pastoral em tempos de perseguição imperial. Segundo antigos itinerários e relatos hagiográficos, testemunhou a fé até o sangue, sendo sepultado e venerado no cemitério de Ponciano."
+    },
+    {
+      "id": "x_194",
+      "nome": "Sofonias",
+      "atributoLiturgico": "Profeta",
+      "diaFesta": "3 de dezembro",
+      "cidade": "Jerusalém",
+      "rotuloCidade": "Cidade de atuação",
+      "pais": "Israel",
+      "iso": "IL",
+      "dataMorte": "século VII a.C.",
+      "cidadeId": "133",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Atuou no Reino de Judá, atual Israel, durante a reforma religiosa do rei Josias, denunciando a idolatria e a corrupção social. Anunciou o Dia do Senhor como juízo purificador, prometendo a salvação para um resto humilde e fiel."
+    },
+    {
+      "id": "x_195",
+      "nome": "Cassiano de Tânger",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "3 de dezembro",
+      "cidade": "Tânger",
+      "rotuloCidade": "Cidade do martírio",
+      "pais": "Marrocos",
+      "iso": "MA",
+      "dataMorte": "3 de dezembro de 298",
+      "cidadeId": "cid_tanger_MA",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Taquígrafo do tribunal romano na Mauritânia Tingitana, atual Marrocos, recusou-se a redigir a injusta sentença de morte contra o centurião São Marcelo. Arremessando seus instrumentos diante do juiz, professou publicamente a fé cristã e foi decapitado."
+    },
+    {
+      "id": "x_196",
+      "nome": "Birino de Dorchester",
+      "atributoLiturgico": "Bispo e Confessor",
+      "diaFesta": "3 de dezembro",
+      "cidade": "",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "3 de dezembro de 650",
+      "cidadeId": null,
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Missionário enviado pelo Papa Honório I para evangelizar os saxões ocidentais na Inglaterra, onde ficou conhecido como o apóstolo de Wessex. Batizou o rei Cinegilso, erigiu igrejas na terra inglesa e estabeleceu sua sé em Dorchester."
+    },
+    {
+      "id": "x_197",
+      "nome": "Lúcio de Chur",
+      "atributoLiturgico": "Eremita e Confessor",
+      "diaFesta": "3 de dezembro",
+      "cidade": "Chur",
+      "rotuloCidade": "Cidade de atuação",
+      "pais": "Suíça",
+      "iso": "CH",
+      "dataMorte": "século VI ou VII",
+      "cidadeId": "cid_chur_CH",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Evangelizador e solitário na região alpina da Récia, atual Suíça, onde anunciou o Evangelho entre as populações locais. Venerado como padroeiro da antiga diocese dos Grisões, teve sua memória associada à difusão inicial da fé cristã naqueles vales."
+    },
+    {
+      "id": "x_198",
+      "nome": "Héraclas de Alexandria",
+      "atributoLiturgico": "Bispo e Confessor",
+      "diaFesta": "4 de dezembro",
+      "cidade": "Alexandria",
+      "rotuloCidade": "Cidade de atuação",
+      "pais": "Egito",
+      "iso": "EG",
+      "dataMorte": "cerca de 248",
+      "cidadeId": "510",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Discípulo de Orígenes e mestre de filosofia que dirigiu a célebre escola catequética cristã no Egito antes de assumir o governo pastoral local. Recebeu pela primeira vez o título de Papa na tradição egípcia, zelando pela ortodoxia e pela reconciliação dos fiéis."
+    },
+    {
+      "id": "x_199",
+      "nome": "Melécio de Sebastopol",
+      "atributoLiturgico": "Bispo e Confessor",
+      "diaFesta": "4 de dezembro",
+      "cidade": "Sebastopol do Ponto",
+      "rotuloCidade": "Cidade de atuação",
+      "pais": "Turquia",
+      "iso": "TR",
+      "dataMorte": "século IV",
+      "cidadeId": "cid_sebastopol_do_ponto_TR",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Pastor da região histórica do Ponto, na atual Turquia, celebrizado pela erudição nas letras sagradas e profanas, razão pela qual foi apelidado de 'mel do Ática'. Suportou o exílio na Palestina e consolidou a fé nicena em sua comunidade."
+    },
+    {
+      "id": "x_200",
+      "nome": "Félix de Bolonha",
+      "atributoLiturgico": "Bispo e Confessor",
+      "diaFesta": "4 de dezembro",
+      "cidade": "Bolonha",
+      "rotuloCidade": "Cidade de atuação",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 432",
+      "cidadeId": "144",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Formado na escola pastoral de Santo Ambrósio em Milão, atuou na Emília-Romanha, no norte da Itália, governando a comunidade cristã local com notável sabedoria. Defendeu a ortodoxia contra as heresias e impulsionou a vida litúrgica na região."
+    },
+    {
+      "id": "x_201",
+      "nome": "Apro de Vienne",
+      "atributoLiturgico": "Presbítero e Confessor",
+      "diaFesta": "4 de dezembro",
+      "cidade": "Vienne",
+      "rotuloCidade": "Cidade de atuação",
+      "pais": "França",
+      "iso": "FR",
+      "dataMorte": "século VII",
+      "cidadeId": "cid_vienne_FR",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Sacerdote e solitário venerado na região do Ródano e do Dauphiné, na França, onde abraçou rigorosa vida ascética. Dedicou-se à oração contínua e à direção espiritual, tornando-se referência de santidade eremítica para as populações vizinhas."
+    },
+    {
+      "id": "x_202",
+      "nome": "Sigirano de Longoret",
+      "atributoLiturgico": "Abade e Confessor",
+      "diaFesta": "4 de dezembro",
+      "cidade": "Bourges",
+      "pais": "França",
+      "iso": "FR",
+      "dataMorte": "cerca de 655",
+      "cidadeId": "cid_bourges_FR",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Nobre da Aquitânia que abandonou a corte merovíngia após peregrinar a Roma, dedicando-se à vida monástica na região de Berry, França. Fundou os mosteiros de Méobecq e Longoret, irradiando disciplina cenobítica e assistência aos peregrinos."
+    },
+    {
+      "id": "x_203",
+      "nome": "Ada de Le Mans",
+      "atributoLiturgico": "Virgem e Abadessa",
+      "diaFesta": "4 de dezembro",
+      "cidade": "Le Mans",
+      "rotuloCidade": "Cidade de atuação",
+      "pais": "França",
+      "iso": "FR",
+      "dataMorte": "após 692",
+      "cidadeId": "802",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Religiosa beneditina sobrinha de Santo Engelberto que governou o mosteiro feminino de Nossa Senhora da Regra na região da Nêustria, atual França. Distinguiu-se pela caridade materna, pela observância monástica e pelo socorro espiritual aos necessitados."
+    },
+    {
+      "id": "x_204",
+      "nome": "Sola de Solnhofen",
+      "atributoLiturgico": "Presbítero e Eremita",
+      "diaFesta": "4 de dezembro",
+      "cidade": "",
+      "pais": "Reino Unido",
+      "iso": "GB",
+      "dataMorte": "3 de dezembro de 794",
+      "cidadeId": null,
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Monge anglo-saxão discípulo de São Bonifácio que partiu em missão evangelizadora para a Alemanha, estabelecendo um eremitério na Baviera em terras doadas por Carlos Magno. Em torno de sua cela floresceu um centro monástico de oração e hospitalidade."
+    },
+    {
+      "id": "x_205",
+      "nome": "João de Poliboto",
+      "atributoLiturgico": "Bispo e Confessor",
+      "diaFesta": "4 de dezembro",
+      "cidade": "Poliboto",
+      "rotuloCidade": "Cidade de atuação",
+      "pais": "Turquia",
+      "iso": "TR",
+      "dataMorte": "século IX",
+      "cidadeId": "cid_poliboto_TR",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Pastor da Frígia, na atual Turquia, celebremente venerado como taumaturgo pela defesa intransigente do culto às sagradas imagens durante a crise iconoclasta. Enfrentou o imperador Leão V, o Armênio, sustentando a fé ortodoxa e socorrendo os fiéis perseguidos."
+    },
+    {
+      "id": "x_206",
+      "nome": "Anônio de Colônia",
+      "atributoLiturgico": "Bispo e Confessor",
+      "diaFesta": "4 de dezembro",
+      "cidade": "Altsteußlingen",
+      "pais": "Alemanha",
+      "iso": "DE",
+      "dataMorte": "4 de dezembro de 1075",
+      "cidadeId": "cid_altsteusslingen_DE",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Arcebispo de Colônia e estadista influente no Sacro Império, na Alemanha, onde exerceu papel decisivo durante a menoridade de Henrique IV. Promoveu a reforma monástica beneditina e fundou a célebre Abadia de Siegburg, retirando-se em penitência ao fim da vida."
+    },
+    {
+      "id": "x_207",
+      "nome": "Osmundo de Salisbury",
+      "atributoLiturgico": "Bispo e Confessor",
+      "diaFesta": "4 de dezembro",
+      "cidade": "Sées",
+      "pais": "França",
+      "iso": "FR",
+      "dataMorte": "3 de dezembro de 1099",
+      "cidadeId": "cid_sees_FR",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Nobre normando que exerceu o cargo de Chanceler da Inglaterra antes de assumir o pastoreio episcopal em solo inglês. Construiu a primeira catedral de Salisbury, organizou o influente Rito de Sarum e cultivou pessoalmente a cópia de manuscritos sagrados."
+    },
+    {
+      "id": "x_208",
+      "nome": "Bernardo degli Uberti",
+      "atributoLiturgico": "Bispo e Confessor",
+      "diaFesta": "4 de dezembro",
+      "cidade": "Florença",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "4 de dezembro de 1133",
+      "cidadeId": "317",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Abade geral dos valombrosanos e cardeal legado que trabalhou intensamente pela reforma gregoriana no norte da Itália. Em Parma, sofreu prisões e perseguições por defender a liberdade da Igreja contra as facções cismáticas, conquistando o povo pela caridade."
+    },
+    {
+      "id": "x_209",
+      "nome": "João Calábria",
+      "atributoLiturgico": "Presbítero e Confessor",
+      "diaFesta": "4 de dezembro",
+      "cidade": "Verona",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "4 de dezembro de 1954",
+      "cidadeId": "1103",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Apóstolo da caridade no norte da Itália, fundou a Congregação dos Pobres Servos e das Servas da Divina Providência para acolher órfãos, enfermos e idosos abandonados. Viveu radical confiança no Evangelho e promoveu o diálogo ecumênico cristão."
+    },
+    {
+      "id": "x_210",
+      "nome": "Martinho de Dume",
+      "atributoLiturgico": "Bispo e Confessor",
+      "diaFesta": "5 de dezembro",
+      "cidade": "",
+      "pais": "Hungria",
+      "iso": "HU",
+      "dataMorte": "20 de março de 579",
+      "cidadeId": null,
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Monge e teólogo que evangelizou o Reino Suevo no noroeste da Península Ibérica, particularmente no norte de Portugal, convertendo os suevos do arianismo à fé católica. Fundou o mosteiro de Dume, governou Braga e legou importantes tratados morais e canônicos."
+    },
+    {
+      "id": "x_211",
+      "nome": "Frutuoso de Braga",
+      "atributoLiturgico": "Bispo e Confessor",
+      "diaFesta": "5 de dezembro",
+      "cidade": "",
+      "pais": "Espanha",
+      "iso": "ES",
+      "dataMorte": "cerca de 665",
+      "cidadeId": null,
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Nobre visigodo que abraçou a vida eremítica e fundou numerosos mosteiros na região de Leão e da Galiza antes de governar as sés de Dume e Braga, em Portugal. Legou célebres regras monásticas marcadas pelo rigor ascético e pela disciplina comunitária."
+    },
+    {
+      "id": "x_212",
+      "nome": "Geraldo de Braga",
+      "atributoLiturgico": "Bispo e Confessor",
+      "diaFesta": "5 de dezembro",
+      "cidade": "Cahors",
+      "pais": "França",
+      "iso": "FR",
+      "dataMorte": "5 de dezembro de 1108",
+      "cidadeId": "cid_cahors_FR",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Monge beneditino de Moissac chamado à Península Ibérica para restaurar a vida eclesial em Toledo e, posteriormente, em Braga, Portugal. Promoveu a reforma gregoriana, implantou a liturgia romana em território português e reergueu a disciplina do clero local."
+    },
+    {
+      "id": "x_213",
+      "nome": "Crispina de Tagore",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "5 de dezembro",
+      "cidade": "Taoura",
+      "pais": "Argélia",
+      "iso": "DZ",
+      "dataMorte": "5 de dezembro de 304",
+      "cidadeId": "cid_taoura_DZ",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Nobre matrona e mãe de família na Numídia, atual Argélia, que durante a perseguição de Diocleciano recusou oferecer sacrifícios aos ídolos em Tébessa. Diante do procônsul Anulino, manteve firmeza exemplar até a decapitação, sendo celebrada nos sermões de Santo Agostinho."
+    },
+    {
+      "id": "x_214",
+      "nome": "Lúcido de Aquara",
+      "atributoLiturgico": "Monge e Confessor",
+      "diaFesta": "5 de dezembro",
+      "cidade": "Aquara",
+      "rotuloCidade": "Cidade de atuação",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 938",
+      "cidadeId": "cid_aquara_IT",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Religioso beneditino que floresceu na região da Lucânia e Campânia, no sul da Itália, vivendo em profunda humildade e observância da regra monástica. Destacou-se pelo dom da oração e pelos prodígios realizados em favor dos habitantes locais."
+    },
+    {
+      "id": "x_215",
+      "nome": "João Almond",
+      "atributoLiturgico": "Presbítero e Mártir",
+      "diaFesta": "5 de dezembro",
+      "cidade": "Allerton",
+      "pais": "Reino Unido",
+      "iso": "GB",
+      "dataMorte": "5 de dezembro de 1612",
+      "cidadeId": "cid_allerton_GB",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Sacerdote formado em Roma que exerceu fecundo ministério clandestino em Londres e arredores, na Inglaterra, sob a perseguição de Jaime I. Conhecido pela alegria e ardor apologético, distribuiu seus bens aos necessitados antes de ser executado em Tyburn."
     }
   ],
   "cidades": [
@@ -9241,7 +9581,7 @@
       "iso": "IL",
       "lat": 31.7683,
       "lng": 35.2137,
-      "qtd": 2,
+      "qtd": 3,
       "qtdGrafo": 2
     },
     {
@@ -9441,7 +9781,7 @@
       "iso": "EG",
       "lat": 31.2001,
       "lng": 29.9187,
-      "qtd": 9,
+      "qtd": 10,
       "qtdGrafo": 5
     },
     {
@@ -9771,7 +10111,7 @@
       "iso": "IT",
       "lat": 43.7696,
       "lng": 11.2558,
-      "qtd": 9,
+      "qtd": 10,
       "qtdGrafo": 8
     },
     {
@@ -9951,7 +10291,7 @@
       "iso": "IT",
       "lat": 45.4384,
       "lng": 10.9916,
-      "qtd": 1,
+      "qtd": 2,
       "qtdGrafo": 1
     },
     {
@@ -10801,7 +11141,7 @@
       "iso": "FR",
       "lat": 45.525,
       "lng": 4.8744,
-      "qtd": 1,
+      "qtd": 2,
       "qtdGrafo": 0
     },
     {
@@ -11031,7 +11371,7 @@
       "iso": "FR",
       "lat": 44.4475,
       "lng": 1.4428,
-      "qtd": 1,
+      "qtd": 2,
       "qtdGrafo": 0
     },
     {
@@ -11921,7 +12261,7 @@
       "iso": "FR",
       "lat": 48.0061,
       "lng": 0.1996,
-      "qtd": 1,
+      "qtd": 2,
       "qtdGrafo": 0
     },
     {
@@ -11933,6 +12273,116 @@
       "lng": 5.3844,
       "qtd": 1,
       "qtdGrafo": 0
+    },
+    {
+      "id": "cid_tanger_MA",
+      "nome": "Tânger",
+      "pais": "Marrocos",
+      "iso": "MA",
+      "lat": 35.7595,
+      "lng": -5.834,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "id": "cid_chur_CH",
+      "nome": "Chur",
+      "pais": "Suíça",
+      "iso": "CH",
+      "lat": 46.8508,
+      "lng": 9.532,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "id": "cid_sebastopol_do_ponto_TR",
+      "nome": "Sebastopol do Ponto",
+      "pais": "Turquia",
+      "iso": "TR",
+      "lat": 40.0008,
+      "lng": 36.0861,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "id": "144",
+      "nome": "Bolonha",
+      "pais": "Itália",
+      "iso": "IT",
+      "lat": 44.4949,
+      "lng": 11.3426,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "id": "cid_bourges_FR",
+      "nome": "Bourges",
+      "pais": "França",
+      "iso": "FR",
+      "lat": 47.081,
+      "lng": 2.3988,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "id": "cid_poliboto_TR",
+      "nome": "Poliboto",
+      "pais": "Turquia",
+      "iso": "TR",
+      "lat": 38.7111,
+      "lng": 31.0486,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "id": "cid_altsteusslingen_DE",
+      "nome": "Altsteußlingen",
+      "pais": "Alemanha",
+      "iso": "DE",
+      "lat": 48.3083,
+      "lng": 9.6542,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "id": "cid_sees_FR",
+      "nome": "Sées",
+      "pais": "França",
+      "iso": "FR",
+      "lat": 48.6056,
+      "lng": 0.1714,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "id": "cid_taoura_DZ",
+      "nome": "Taoura",
+      "pais": "Argélia",
+      "iso": "DZ",
+      "lat": 36.1714,
+      "lng": 8.0378,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "id": "cid_aquara_IT",
+      "nome": "Aquara",
+      "pais": "Itália",
+      "iso": "IT",
+      "lat": 40.4439,
+      "lng": 15.2528,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "id": "cid_allerton_GB",
+      "nome": "Allerton",
+      "pais": "Reino Unido",
+      "iso": "GB",
+      "lat": 53.3711,
+      "lng": -2.8936,
+      "qtd": 1,
+      "qtdGrafo": 0
     }
   ],
   "paises": [
@@ -11941,7 +12391,7 @@
       "nome": "Turquia",
       "lat": 38.9637,
       "lng": 35.2433,
-      "qtd": 39,
+      "qtd": 41,
       "qtdGrafo": 28
     },
     {
@@ -11949,7 +12399,7 @@
       "nome": "Israel",
       "lat": 31.0461,
       "lng": 34.8516,
-      "qtd": 24,
+      "qtd": 25,
       "qtdGrafo": 21
     },
     {
@@ -11981,7 +12431,7 @@
       "nome": "Itália",
       "lat": 41.8719,
       "lng": 12.5674,
-      "qtd": 194,
+      "qtd": 199,
       "qtdGrafo": 167
     },
     {
@@ -11989,7 +12439,7 @@
       "nome": "França",
       "lat": 46.2276,
       "lng": 2.2137,
-      "qtd": 45,
+      "qtd": 50,
       "qtdGrafo": 24
     },
     {
@@ -11997,7 +12447,7 @@
       "nome": "Egito",
       "lat": 26.8206,
       "lng": 30.8025,
-      "qtd": 16,
+      "qtd": 17,
       "qtdGrafo": 11
     },
     {
@@ -12005,7 +12455,7 @@
       "nome": "Argélia",
       "lat": 28.0339,
       "lng": 1.6596,
-      "qtd": 10,
+      "qtd": 11,
       "qtdGrafo": 4
     },
     {
@@ -12029,7 +12479,7 @@
       "nome": "Espanha",
       "lat": 40.4637,
       "lng": -3.7492,
-      "qtd": 41,
+      "qtd": 42,
       "qtdGrafo": 25
     },
     {
@@ -12045,7 +12495,7 @@
       "nome": "Reino Unido",
       "lat": 55.3781,
       "lng": -3.436,
-      "qtd": 14,
+      "qtd": 16,
       "qtdGrafo": 6
     },
     {
@@ -12061,7 +12511,7 @@
       "nome": "Hungria",
       "lat": 47.1625,
       "lng": 19.5033,
-      "qtd": 5,
+      "qtd": 6,
       "qtdGrafo": 4
     },
     {
@@ -12069,7 +12519,7 @@
       "nome": "Alemanha",
       "lat": 51.1657,
       "lng": 10.4515,
-      "qtd": 10,
+      "qtd": 11,
       "qtdGrafo": 8
     },
     {
