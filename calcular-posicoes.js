@@ -674,27 +674,31 @@ function extrairTokensIdentidadeSanto(texto) {
   });
 }
 
-function mapearDatasLiturgicasDoGrafo(todosNos, todosSetas, regrasCarregadas) {
+function mapearDatasLiturgicasDoGrafo(todosNos, todosSetas, regrasCarregadas, opcoes) {
+  opcoes = opcoes || {};
+  var incluirIgnoradas = !!opcoes.incluirIgnoradas;
   var cfg = (regrasCarregadas && regrasCarregadas.mapa) || {};
   var campoIgnorar = (cfg.campos && cfg.campos.ignorarMapa) || 'ignorarMapa';
   var campoMes = (cfg.campos && cfg.campos.mesNumero) ||
     (regrasCarregadas && regrasCarregadas.dicionario && regrasCarregadas.dicionario.mesReferencia) ||
     'mesNumero';
-  var ignoradas = (cfg.festasIgnoradas || ['CATEDRA', 'CONVERSAO']).map(normalizarSemAcentoMaiuscula);
+  var ignoradas = incluirIgnoradas
+    ? []
+    : (cfg.festasIgnoradas || ['CATEDRA', 'CONVERSAO']).map(normalizarSemAcentoMaiuscula);
 
   var nosPorId = {};
   (todosNos || []).forEach(function(n) { nosPorId[String(n.id)] = n; });
   var datasPorId = {};
 
   (todosSetas || []).forEach(function(s) {
-    if (s[campoIgnorar] === true) return;
+    if (!incluirIgnoradas && s[campoIgnorar] === true) return;
     var orig = nosPorId[String(s.from)];
     var mesVal = orig ? orig[campoMes] : undefined;
     var mesNum = (mesVal !== undefined && mesVal !== null && !isNaN(Number(mesVal))) ? parseInt(mesVal, 10) : 0;
     if (mesNum < 1 || mesNum > 12) return;
 
     var textoNorm = normalizarSemAcentoMaiuscula(s.texto);
-    if (ignoradas.some(function(p) { return textoNorm.indexOf(p) !== -1; })) return;
+    if (ignoradas.length > 0 && ignoradas.some(function(p) { return textoNorm.indexOf(p) !== -1; })) return;
 
     var dia = extrairDiaDoTexto(s.texto);
     if (dia === null || dia < 1 || dia > 31) return;
@@ -1576,7 +1580,12 @@ async function auditarSantosFaltantesNoGrafo(todosNos, todosSetas, regrasCarrega
       return m + '-' + d;
     }
 
-    var datasGrafo = mapearDatasLiturgicasDoGrafo(todosNos, todosSetas, regrasCarregadas);
+    var cfgMapa = (regrasCarregadas && regrasCarregadas.mapa) || {};
+    var termosIgnoradosAuditoria = (cfgMapa.auditoriaIgnorarTitulos || [])
+      .map(normalizarSemAcentoMaiuscula)
+      .filter(Boolean);
+
+    var datasGrafo = mapearDatasLiturgicasDoGrafo(todosNos, todosSetas, regrasCarregadas, { incluirIgnoradas: true });
     var santosPorChaveMD = {};
     Object.keys(datasGrafo).forEach(function(idSanto) {
       datasGrafo[idSanto].forEach(function(info) {
@@ -1593,6 +1602,8 @@ async function auditarSantosFaltantesNoGrafo(todosNos, todosSetas, regrasCarrega
       var chaveIndice = normalizarChaveMD(item.data);
       var tituloIndice = String(item.t || '').trim();
       if (!chaveIndice || !tituloIndice) return;
+      var tituloNorm = normalizarSemAcentoMaiuscula(tituloIndice);
+      if (termosIgnoradosAuditoria.some(function(termo) { return tituloNorm.indexOf(termo) !== -1; })) return;
 
       var idsNaData = santosPorChaveMD[chaveIndice] || [];
       var toksIndice = extrairTokensIdentidadeSanto(tituloIndice);
