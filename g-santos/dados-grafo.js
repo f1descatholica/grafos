@@ -48,6 +48,12 @@ var regrasDoGrafo = {
       lat: 'lat',
       lng: 'lng'
     },
+    rotulosCidade: {
+      cidade_martirio: 'Cidade do martírio',
+      cidade_atuacao: 'Cidade de atuação',
+      cidade_morte: 'Cidade da morte',
+      cidade_referencia: 'Cidade de referência'
+    },
     paises: {
       IT: { nome: 'Itália', lat: 41.8719, lng: 12.5674 },
       ES: { nome: 'Espanha', lat: 40.4637, lng: -3.7492 },
