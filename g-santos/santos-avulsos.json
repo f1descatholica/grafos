@@ -1,3 +1,4 @@
+
 {
   "santos": [
     {
@@ -764,13 +765,16 @@
     "data_morte": "16 de julho de 1645",
     "resumo": "Pároco no sertão do Rio Grande, celebrava a Eucaristia dominical quando a capela de Cunhaú foi invadida por tropas calvinistas. Consumiu as Sagradas Espécies, abençoou os fiéis encurralados e foi massacrado no presbitério."
   },
-  {
+{
     "id": "x_060",
     "nome": "Mateus Moreira",
     "atributo_liturgico": "Mártir",
     "dia_festa_liturgica": "3 de outubro",
+    "cidade_martirio": "Uruaçu",
     "pais_nascimento": "Brasil",
     "iso": "BR",
+    "lat": -5.7969,
+    "lng": -35.3444,
     "data_morte": "3 de outubro de 1645",
     "resumo": "Leigo colonial supliciado com crueldade inaudita no massacre de Uruaçu por forças holandesas e mercenárias. Teve o peito aberto e o coração arrancado vivo pelos verdugos, bradando antes de expirar: 'Louvado seja o Santíssimo Sacramento'."
   },
@@ -779,8 +783,11 @@
     "nome": "Domingos Carvalho",
     "atributo_liturgico": "Mártir",
     "dia_festa_liturgica": "3 de outubro",
+    "cidade_martirio": "Cunhaú",
     "pais_nascimento": "Brasil",
     "iso": "BR",
+    "lat": -6.3647,
+    "lng": -35.0933,
     "data_morte": "16 de julho de 1645",
     "resumo": "Lavrador presente no Engenho Cunhaú que se colocou como escudo humano para defender os clérigos e as relíquias sacras. Recusou salvar-se mediante juramento de apostasia, sendo ferido e esquartejado pelos invasores."
   },
@@ -789,8 +796,11 @@
     "nome": "Antônio Vilela",
     "atributo_liturgico": "Mártir",
     "dia_festa_liturgica": "3 de outubro",
+    "cidade_martirio": "Uruaçu",
     "pais_nascimento": "Brasil",
     "iso": "BR",
+    "lat": -5.7969,
+    "lng": -35.3444,
     "data_morte": "3 de outubro de 1645",
     "resumo": "Pioneiro respeitado no Rio Grande colonial, defendeu com denodo os altares católicos contra as investidas calvinistas invasoras. Sofreu suplícios atrozes e a morte violenta em Uruaçu após testemunhar o massacre de seus familiares."
   },
@@ -799,8 +809,11 @@
     "nome": "Antônio Vilela Cid",
     "atributo_liturgico": "Mártir",
     "dia_festa_liturgica": "3 de outubro",
+    "cidade_martirio": "Uruaçu",
     "pais_nascimento": "Brasil",
     "iso": "BR",
+    "lat": -5.7969,
+    "lng": -35.3444,
     "data_morte": "3 de outubro de 1645",
     "resumo": "Jovem lavrador que acompanhou seu pai no socorro e proteção aos fiéis perseguidos pelas tropas de ocupação holandesas. Manteve-se inflexível perante as pressões de apostasia e foi abatido a golpes de espada no mesmo holocausto."
   },
@@ -809,8 +822,11 @@
     "nome": "Estêvão Machado de Miranda",
     "atributo_liturgico": "Mártir",
     "dia_festa_liturgica": "3 de outubro",
+    "cidade_martirio": "Uruaçu",
     "pais_nascimento": "Brasil",
     "iso": "BR",
+    "lat": -5.7969,
+    "lng": -35.3444,
     "data_morte": "3 de outubro de 1645",
     "resumo": "Sesmeiro de conduta honrada na capitania potiguar, recusou rechaçar os dogmas católicos perante o tribunal militar herético. Teve os membros mutilados e foi trespassado no campo de Uruaçu enquanto professava o Credo."
   },
@@ -819,8 +835,11 @@
     "nome": "Vicente de Sousa Pereira",
     "atributo_liturgico": "Mártir",
     "dia_festa_liturgica": "3 de outubro",
+    "cidade_martirio": "Uruaçu",
     "pais_nascimento": "Brasil",
     "iso": "BR",
+    "lat": -5.7969,
+    "lng": -35.3444,
     "data_morte": "3 de outubro de 1645",
     "resumo": "Colono fiel que repudiou as exigências de profanação das imagens sacras impostas pelas tropas invasoras mercenárias. Suportou espancamentos brutais e consumou o martírio sem esmorecer em sua lealdade à Sé Apostólica."
   },
@@ -829,8 +848,11 @@
     "nome": "Francisco Mendes Pereira",
     "atributo_liturgico": "Mártir",
     "dia_festa_liturgica": "3 de outubro",
+    "cidade_martirio": "Uruaçu",
     "pais_nascimento": "Brasil",
     "iso": "BR",
+    "lat": -5.7969,
+    "lng": -35.3444,
     "data_morte": "3 de outubro de 1645",
     "resumo": "Leigo exemplar no sertão do Nordeste colonial, animou os prisioneiros católicos à perseverança durante os dias de cativeiro. Entregou a vida sob golpes de clava e lança com o rosário em mãos nas margens do rio Uruaçu."
   },
@@ -839,8 +861,11 @@
     "nome": "João da Silveira",
     "atributo_liturgico": "Mártir",
     "dia_festa_liturgica": "3 de outubro",
+    "cidade_martirio": "Uruaçu",
     "pais_nascimento": "Brasil",
     "iso": "BR",
+    "lat": -5.7969,
+    "lng": -35.3444,
     "data_morte": "3 de outubro de 1645",
     "resumo": "Trabalhador rural que protegeu os sacerdotes em esconderijos clandestinos durante a proibição do culto católico no Brasil colonial. Foi capturado pelas forças repressoras e sumariamente executado por sua fidelidade a Cristo."
   },
@@ -849,8 +874,11 @@
     "nome": "Simão Correia",
     "atributo_liturgico": "Mártir",
     "dia_festa_liturgica": "3 de outubro",
+    "cidade_martirio": "Uruaçu",
     "pais_nascimento": "Brasil",
     "iso": "BR",
+    "lat": -5.7969,
+    "lng": -35.3444,
     "data_morte": "3 de outubro de 1645",
     "resumo": "Fiel que cerrou fileiras com a comunidade paroquial para defender a integridade dos sacramentos católicos frente à pilhagem. Rejeitou promessas de perdão em troca de heresia e foi imolado pelos invasores no morticínio geral."
   },
@@ -859,8 +887,11 @@
     "nome": "Antônio Baracho",
     "atributo_liturgico": "Mártir",
     "dia_festa_liturgica": "3 de outubro",
+    "cidade_martirio": "Uruaçu",
     "pais_nascimento": "Brasil",
     "iso": "BR",
+    "lat": -5.7969,
+    "lng": -35.3444,
     "data_morte": "3 de outubro de 1645",
     "resumo": "Lavrador simples e devoto que colocou sua vida em risco para recolher as relíquias e alfaias sagradas das igrejas atacadas. Foi golpeado mortalmente por sabres e arcabuzes enquanto rezava ajoelhado no chão de Uruaçu."
   },
@@ -869,8 +900,11 @@
     "nome": "João Martins",
     "atributo_liturgico": "Mártir",
     "dia_festa_liturgica": "3 de outubro",
+    "cidade_martirio": "Uruaçu",
     "pais_nascimento": "Brasil",
     "iso": "BR",
+    "lat": -5.7969,
+    "lng": -35.3444,
     "data_morte": "3 de outubro de 1645",
     "resumo": "Resistiu abertamente às ordens calvinistas de supressão da Missa católica na capitania do Rio Grande no séc. XVII. Foi sacrificado com desmedida crueldade bélica ao lado de seus irmãos leigos, confessando o Evangelho."
   },
@@ -2171,16 +2205,6 @@
     "resumo": "Insigne teólogo e poeta da Igreja Síria Ocidental cognominado 'a Flauta do Espírito Santo', compôs centenas de homilias metrificadas. Destacou-se pela caridade imensa com os desabrigados das guerras com a Pérsia e por excelsos hinos à Virgem Maria."
   },
 {
-  "id": "x_174",
-  "nome": "Mirocletes",
-  "atributo_liturgico": "Bispo e Confessor",
-  "dia_festa_liturgica": "30 de novembro",
-  "pais_nascimento": "Itália",
-  "iso": "IT",
-  "data_morte": "após 314",
-  "resumo": "Pastor da Igreja de Milão, na Itália, durante a transição da era das perseguições para a paz constantiniana. Participou do Concílio de Roma de 313 contra o donatismo, sendo posteriormente exaltado por Santo Ambrósio como modelo de fidelidade apostólica."
-},
-{
   "id": "x_175",
   "nome": "Tudual de Tréguier",
   "atributo_liturgico": "Abade e Bispo",
@@ -2266,16 +2290,6 @@
   "resumo": "Profeta menor do Antigo Testamento que exerceu seu ministério no Reino de Judá, atual Israel, durante o declínio do Império Assírio. Em seus oráculos poéticos, anunciou a ruína de Nínive e proclamou a justiça soberana de Deus sobre as nações."
 },
 {
-  "id": "x_182",
-  "nome": "Castriciano de Milão",
-  "atributo_liturgico": "Bispo e Confessor",
-  "dia_festa_liturgica": "1 de dezembro",
-  "pais_nascimento": "Itália",
-  "iso": "IT",
-  "data_morte": "século III",
-  "resumo": "Um dos primeiros pastores da comunidade cristã de Milão, na Itália, onde exerceu longo ministério antes da paz da Igreja. Dedicou-se à consolidação da fé, à edificação de oratórios e ao cuidado pastoral da Igreja lombarda."
-},
-{
   "id": "x_183",
   "nome": "Florência de Poitiers",
   "atributo_liturgico": "Virgem",
@@ -2284,36 +2298,6 @@
   "iso": "TR",
   "data_morte": "século IV",
   "resumo": "Convertida e batizada por Santo Hilário durante seu exílio no Oriente, acompanhou-o até Poitiers, na França, onde se tornou célebre por sua santidade. Consagrou-se à vida eremítica e penitente em Comblé, edificando os fiéis da Aquitânia."
-},
-{
-  "id": "x_184",
-  "nome": "Leôncio de Fréjus",
-  "atributo_liturgico": "Bispo e Confessor",
-  "dia_festa_liturgica": "1 de dezembro",
-  "pais_nascimento": "França",
-  "iso": "FR",
-  "data_morte": "cerca de 433",
-  "resumo": "Figura proeminente do cristianismo na Provença, no sul da França, onde governou a diocese de Fréjus e impulsionou o monaquismo ocidental. Amigo de São João Cassiano e protetor de Santo Honorato, favoreceu a fundação da Abadia de Lérins."
-},
-{
-  "id": "x_185",
-  "nome": "Donolo de Le Mans",
-  "atributo_liturgico": "Bispo e Confessor",
-  "dia_festa_liturgica": "1 de dezembro",
-  "pais_nascimento": "França",
-  "iso": "FR",
-  "data_morte": "16 de maio de 581",
-  "resumo": "Antigo abade em Paris que exerceu notável governo pastoral em Le Mans, na região da Nêustria, atual França. Destacou-se pela caridade para com os pobres, pela fundação de mosteiros e pela firmeza espiritual em tempos turbulentos."
-},
-{
-  "id": "x_186",
-  "nome": "Agérico de Verdun",
-  "atributo_liturgico": "Bispo e Confessor",
-  "dia_festa_liturgica": "1 de dezembro",
-  "pais_nascimento": "França",
-  "iso": "FR",
-  "data_morte": "1 de dezembro de 588",
-  "resumo": "De origem humilde, pastoreou a diocese de Verdun, na Austrásia, atual França, gozando da estima de reis merovíngios e de São Venâncio Fortunato. Defendeu o povo oprimido, combateu injustiças fiscais e dedicou-se à assistência aos necessitados."
 },
 {
   "id": "x_187",
@@ -2355,16 +2339,6 @@
   "resumo": "Primeiro aluno do Colégio Inglês de Roma a derramar o sangue pela fé na Inglaterra sob Elisabete I. Pregou com ardor no ministério clandestino inglês e, após meses de prisão e tortura na Torre de Londres, sofreu o suplício em Tyburn."
 },
 {
-  "id": "x_190",
-  "nome": "Alexandre Briant",
-  "atributo_liturgico": "Presbítero e Mártir",
-  "dia_festa_liturgica": "1 de dezembro",
-  "pais_nascimento": "Reino Unido",
-  "iso": "GB",
-  "data_morte": "1 de dezembro de 1581",
-  "resumo": "Sacerdote missionário e jesuíta que atuou no sudoeste da Inglaterra, particularmente em Somerset, reconduzindo muitos fiéis à comunhão católica. Suportou terríveis torturas na Torre de Londres sem denunciar companheiros, testemunhando alegria e firmeza até o martírio em Tyburn."
-},
-{
   "id": "x_191",
   "nome": "Habacuc",
   "atributo_liturgico": "Profeta",
@@ -2373,16 +2347,6 @@
   "iso": "IL",
   "data_morte": "século VII a.C.",
   "resumo": "Profeta do Antigo Testamento atuante no Reino de Judá, atual Israel, às vésperas da invasão babilônica. Dialogando com Deus diante do triunfo aparente da injustiça, proclamou a célebre sentença espiritual de que o justo viverá pela sua fé."
-},
-{
-  "id": "x_192",
-  "nome": "Pimênio de Roma",
-  "atributo_liturgico": "Presbítero e Mártir",
-  "dia_festa_liturgica": "2 de dezembro",
-  "pais_nascimento": "Itália",
-  "iso": "IT",
-  "data_morte": "século III ou IV",
-  "resumo": "Sacerdote da comunidade cristã primitiva de Roma, na Itália, onde exerceu seu ministério pastoral em tempos de perseguição imperial. Segundo antigos itinerários e relatos hagiográficos, testemunhou a fé até o sangue, sendo venerado no cemitério de Ponciano."
 },
 {
   "id": "x_193",
@@ -2396,6 +2360,97 @@
   "lng": 13.3708,
   "data_morte": "cerca de 407",
   "resumo": "Teólogo e escritor eclesiástico que pastoreou a importante sé de Aquileia, no norte da Itália, combatendo o arianismo e promovendo a reconciliação entre São Jerônimo e Rufino. Amigo de Santo Ambrósio e defensor de São João Crisóstomo, notabilizou-se como artífice da paz."
+},
+{
+  "id": "x_174",
+  "nome": "Mirocletes",
+  "atributo_liturgico": "Bispo e Confessor",
+  "dia_festa_liturgica": "30 de novembro",
+  "cidade_atuacao": "Milão",
+  "pais_nascimento": "Itália",
+  "iso": "IT",
+  "lat": 45.4642,
+  "lng": 9.1900,
+  "data_morte": "após 314",
+  "resumo": "Pastor da comunidade cristã da Lombardia, na Itália, durante a transição da era das perseguições para a paz constantiniana. Participou do Concílio de Roma de 313 contra o donatismo, sendo posteriormente exaltado por Santo Ambrósio como modelo de fidelidade apostólica."
+},
+{
+  "id": "x_182",
+  "nome": "Castriciano de Milão",
+  "atributo_liturgico": "Bispo e Confessor",
+  "dia_festa_liturgica": "1 de dezembro",
+  "cidade_atuacao": "Milão",
+  "pais_nascimento": "Itália",
+  "iso": "IT",
+  "lat": 45.4642,
+  "lng": 9.1900,
+  "data_morte": "século III",
+  "resumo": "Um dos primeiros pastores da Igreja na Lombardia, Itália, onde exerceu longo ministério antes da paz constantiniana. Dedicou-se à consolidação da fé, à edificação de oratórios domésticos e ao fortalecimento pastoral da comunidade cristã local."
+},
+{
+  "id": "x_184",
+  "nome": "Leôncio de Fréjus",
+  "atributo_liturgico": "Bispo e Confessor",
+  "dia_festa_liturgica": "1 de dezembro",
+  "cidade_atuacao": "Fréjus",
+  "pais_nascimento": "França",
+  "iso": "FR",
+  "lat": 43.4332,
+  "lng": 6.7370,
+  "data_morte": "cerca de 433",
+  "resumo": "Figura proeminente do cristianismo na Provença, no sul da França, onde exerceu notável governo pastoral e impulsionou o monaquismo ocidental. Amigo de São João Cassiano e protetor de Santo Honorato, favoreceu decisivamente a fundação da Abadia de Lérins."
+},
+{
+  "id": "x_185",
+  "nome": "Donolo de Le Mans",
+  "atributo_liturgico": "Bispo e Confessor",
+  "dia_festa_liturgica": "1 de dezembro",
+  "cidade_atuacao": "Le Mans",
+  "pais_nascimento": "França",
+  "iso": "FR",
+  "lat": 48.0061,
+  "lng": 0.1996,
+  "data_morte": "16 de maio de 581",
+  "resumo": "Antigo abade em Paris que exerceu fecundo governo pastoral na região da Nêustria, atual França. Destacou-se pela caridade para com os pobres, pela fundação de mosteiros e pela firmeza espiritual em tempos turbulentos."
+},
+{
+  "id": "x_186",
+  "nome": "Agérico de Verdun",
+  "atributo_liturgico": "Bispo e Confessor",
+  "dia_festa_liturgica": "1 de dezembro",
+  "cidade_atuacao": "Verdun",
+  "pais_nascimento": "França",
+  "iso": "FR",
+  "lat": 49.1599,
+  "lng": 5.3844,
+  "data_morte": "1 de dezembro de 588",
+  "resumo": "De origem humilde, pastoreou sua diocese na Austrásia, atual França, gozando da estima de reis merovíngios e de São Venâncio Fortunato. Defendeu o povo oprimido, combateu injustiças fiscais e dedicou-se à assistência aos necessitados."
+},
+{
+  "id": "x_190",
+  "nome": "Alexandre Briant",
+  "atributo_liturgico": "Presbítero e Mártir",
+  "dia_festa_liturgica": "1 de dezembro",
+  "cidade_martirio": "Londres",
+  "pais_nascimento": "Reino Unido",
+  "iso": "GB",
+  "lat": 51.5074,
+  "lng": -0.1278,
+  "data_morte": "1 de dezembro de 1581",
+  "resumo": "Sacerdote missionário e jesuíta que atuou no sudoeste da Inglaterra, particularmente em Somerset, reconduzindo muitos fiéis à comunhão católica. Suportou terríveis torturas na Torre sem denunciar companheiros, testemunhando alegria e firmeza até o suplício em Tyburn."
+},
+{
+  "id": "x_192",
+  "nome": "Pimênio de Roma",
+  "atributo_liturgico": "Presbítero e Mártir",
+  "dia_festa_liturgica": "2 de dezembro",
+  "cidade_martirio": "Roma",
+  "pais_nascimento": "Itália",
+  "iso": "IT",
+  "lat": 41.9028,
+  "lng": 12.4964,
+  "data_morte": "século III ou IV",
+  "resumo": "Sacerdote da comunidade cristã primitiva da Itália que exerceu seu ministério pastoral em tempos de perseguição imperial. Segundo antigos itinerários e relatos hagiográficos, testemunhou a fé até o sangue, sendo sepultado e venerado no cemitério de Ponciano."
 }
 
 
