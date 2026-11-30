@@ -797,7 +797,109 @@ var todosNos = [
     { id: '1049', level: 9, categoria: 'simbolo', label: 'Cão com Tocha na boca', grupo: 'iconografia' },
     { id: '1050', level: 9, categoria: 'simbolo', label: 'O Santo Rosário', grupo: 'iconografia' },
     { id: '1051', level: 9, categoria: 'simbolo', label: 'Faca cravada na cabeça', grupo: 'iconografia' },
-    { id: '1052', level: 9, categoria: 'simbolo', label: 'Sol no peito', grupo: 'iconografia' }
+    { id: '1052', level: 9, categoria: 'simbolo', label: 'Sol no peito', grupo: 'iconografia' },
+	
+	
+// ==========================================
+// NOVOS SANTOS (Níveis 2 a 6)
+// ==========================================
+// Nível 2
+{ id: '1209', level: 2, label: 'Santos Macabeus', grupo: 'pessoa', ano: -167, paisNasc: 'IL', dataMorte: 'cerca de 167 a.C.' },
+
+// Nível 3
+{ id: '1178', level: 3, label: 'Menas', grupo: 'pessoa', ano: 309, localNasc: '1230', dataMorte: 'cerca de 309' },
+{ id: '1179', level: 3, label: 'Trifônio', grupo: 'pessoa', ano: 250, localNasc: '1232', dataMorte: 'cerca de 250' },
+{ id: '1180', level: 3, label: 'Respício', grupo: 'pessoa', ano: 250, paisNasc: 'IT', dataMorte: 'século III ou IV' },
+{ id: '1181', level: 3, label: 'Ninfa', grupo: 'pessoa', ano: 305, localNasc: '1234', dataMorte: 'século IV ou VI' },
+{ id: '1183', level: 3, label: 'Telésforo', grupo: 'pessoa', ano: 136, paisNasc: 'GR', dataMorte: 'cerca de 136' },
+{ id: '1186', level: 3, label: 'Bonifácio de Tarso', grupo: 'pessoa', ano: 307, localNasc: '26', dataMorte: 'cerca de 307' },
+{ id: '1190', level: 3, label: 'Basílides', grupo: 'pessoa', ano: 304, paisNasc: 'IT', dataMorte: 'cerca de 304' },
+{ id: '1191', level: 3, label: 'Cirino', grupo: 'pessoa', ano: 304, paisNasc: 'IT', dataMorte: 'cerca de 304' },
+{ id: '1192', level: 3, label: 'Nabor (de Roma)', grupo: 'pessoa', ano: 304, paisNasc: 'IT', dataMorte: 'cerca de 304' },
+{ id: '1193', level: 3, label: 'Nazário (de Roma)', grupo: 'pessoa', ano: 304, paisNasc: 'IT', dataMorte: 'cerca de 304' },
+{ id: '1194', level: 3, label: 'Marcos (Mártir)', grupo: 'pessoa', ano: 286, localNasc: '26', dataMorte: 'cerca de 286' },
+{ id: '1195', level: 3, label: 'Marceliano', grupo: 'pessoa', ano: 286, localNasc: '26', dataMorte: 'cerca de 286' },
+{ id: '1196', level: 3, label: 'Processo', grupo: 'pessoa', ano: 67, localNasc: '26', dataMorte: 'cerca de 67' },
+{ id: '1197', level: 3, label: 'Martiniano', grupo: 'pessoa', ano: 67, localNasc: '26', dataMorte: 'cerca de 67' },
+{ id: '1199', level: 3, label: 'Nabor (de Milão)', grupo: 'pessoa', ano: 304, paisNasc: 'DZ', dataMorte: 'cerca de 304' },
+{ id: '1200', level: 3, label: 'Félix (de Milão)', grupo: 'pessoa', ano: 304, paisNasc: 'DZ', dataMorte: 'cerca de 304' },
+{ id: '1202', level: 3, label: 'Sinforosa e 7 Filhos', grupo: 'pessoa', ano: 138, localNasc: '1250', dataMorte: 'cerca de 138' },
+{ id: '1203', level: 3, label: 'Margarida de Antioquia', grupo: 'pessoa', ano: 304, localNasc: '138', dataMorte: 'cerca de 304' },
+{ id: '1204', level: 3, label: 'Cristóvão', grupo: 'pessoa', ano: 250, paisNasc: 'TR', dataMorte: 'cerca de 250' },
+{ id: '1205', level: 3, label: 'Félix II (Mártir)', grupo: 'pessoa', ano: 365, localNasc: '26', dataMorte: 'século IV' },
+{ id: '1206', level: 3, label: 'Simplício', grupo: 'pessoa', ano: 303, localNasc: '26', dataMorte: 'cerca de 303' },
+{ id: '1207', level: 3, label: 'Faustino (de Roma)', grupo: 'pessoa', ano: 303, localNasc: '26', dataMorte: 'cerca de 303' },
+{ id: '1208', level: 3, label: 'Beatriz', grupo: 'pessoa', ano: 303, localNasc: '26', dataMorte: 'cerca de 303' },
+{ id: '1210', level: 3, label: 'Estêvão I', grupo: 'pessoa', ano: 257, localNasc: '26', dataMorte: '2 de agosto de 257' },
+{ id: '1211', level: 3, label: 'Xisto II', grupo: 'pessoa', ano: 258, paisNasc: 'GR', dataMorte: '6 de agosto de 258' },
+{ id: '1212', level: 3, label: 'Felicíssimo', grupo: 'pessoa', ano: 258, localNasc: '26', dataMorte: '6 de agosto de 258' },
+{ id: '1213', level: 3, label: 'Agapito (Diácono)', grupo: 'pessoa', ano: 258, localNasc: '26', dataMorte: '6 de agosto de 258' },
+{ id: '1214', level: 3, label: 'Donato de Arezzo', grupo: 'pessoa', ano: 362, paisNasc: 'IT', dataMorte: 'cerca de 362' },
+{ id: '1215', level: 3, label: 'Romão', grupo: 'pessoa', ano: 258, paisNasc: 'IT', dataMorte: 'cerca de 258' },
+{ id: '1216', level: 3, label: 'Eusébio de Roma', grupo: 'pessoa', ano: 357, paisNasc: 'IT', dataMorte: 'cerca de 357' },
+{ id: '1217', level: 3, label: 'Timóteo (Mártir de Roma)', grupo: 'pessoa', ano: 311, paisNasc: 'IT', dataMorte: 'cerca de 311' },
+{ id: '1218', level: 3, label: 'Hipólito (Bispo do Porto)', grupo: 'pessoa', ano: 235, localNasc: '26', dataMorte: 'cerca de 235' },
+{ id: '1219', level: 3, label: 'Sinforiano', grupo: 'pessoa', ano: 178, localNasc: '1253', dataMorte: 'cerca de 178' },
+{ id: '1220', level: 3, label: 'Hermes', grupo: 'pessoa', ano: 120, localNasc: '26', dataMorte: 'cerca de 120' },
+{ id: '1221', level: 3, label: 'Sabina', grupo: 'pessoa', ano: 126, localNasc: '26', dataMorte: 'cerca de 126' },
+{ id: '1222', level: 3, label: 'Félix (de Roma)', grupo: 'pessoa', ano: 303, localNasc: '26', dataMorte: 'cerca de 303' },
+{ id: '1223', level: 3, label: 'Adaucto', grupo: 'pessoa', ano: 303, localNasc: '26', dataMorte: 'cerca de 303' },
+{ id: '1224', level: 3, label: 'Adriano', grupo: 'pessoa', ano: 306, localNasc: '308', dataMorte: 'cerca de 306' },
+
+// Nível 4
+{ id: '1184', level: 4, label: 'João de Capistrano', grupo: 'pessoa', ano: 1456, localNasc: '1237', dataMorte: '23 de outubro de 1456' },
+{ id: '1189', level: 4, label: 'João de São Facundo', grupo: 'pessoa', ano: 1479, localNasc: '1243', dataMorte: '11 de junho de 1479' },
+
+// Nível 5
+{ id: '1185', level: 5, label: 'Francisco de Paula', grupo: 'pessoa', ano: 1507, localNasc: '1239', dataMorte: '2 de abril de 1507' },
+{ id: '1187', level: 5, label: 'Ângela Merici', grupo: 'pessoa', ano: 1540, localNasc: '1240', dataMorte: '27 de janeiro de 1540' },
+{ id: '1188', level: 5, label: 'Francisco Caracciolo', grupo: 'pessoa', ano: 1608, localNasc: '1241', dataMorte: '4 de junho de 1608' },
+{ id: '1201', level: 5, label: 'Inácio de Azevedo e Comp.', grupo: 'pessoa', ano: 1570, localNasc: '1248', dataMorte: '15 de julho de 1570' },
+{ id: '1225', level: 5, label: 'Pedro Claver', grupo: 'pessoa', ano: 1654, localNasc: '1254', dataMorte: '8 de setembro de 1654' },
+
+// Nível 6
+{ id: '1182', level: 6, label: 'Antônio Maria Claret', grupo: 'pessoa', ano: 1870, localNasc: '1235', dataMorte: '24 de outubro de 1870' },
+{ id: '1198', level: 6, label: 'Maria Goretti', grupo: 'pessoa', ano: 1902, localNasc: '1245', dataMorte: '6 de julho de 1902' },
+
+// ==========================================
+// NOVAS CONGREGAÇÕES E ORDENS (Nível 7)
+// ==========================================
+{ id: '1226', level: 7, categoria: 'fundadora', label: 'Ordem dos Mínimos', grupo: 'instituicao' },
+{ id: '1227', level: 7, categoria: 'fundadora', label: 'Companhia de Santa Úrsula (Ursulinas)', grupo: 'instituicao' },
+{ id: '1228', level: 7, categoria: 'fundadora', label: 'Clérigos Regulares Menores (Caracciolinos)', grupo: 'instituicao' },
+{ id: '1229', level: 7, categoria: 'fundadora', label: 'Claretianos', grupo: 'instituicao' },
+
+// ==========================================
+// NOVAS CIDADES E LOCAIS (Nível 8)
+// ==========================================
+{ id: '1230', level: 8, categoria: 'atuacao', label: 'Niciu (Egito)', grupo: 'localizacao', pais: 'Egito', iso: 'EG', lat: 30.4833, lng: 30.8667 },
+{ id: '1231', level: 8, categoria: 'morte', label: 'Cotyaeum (Turquia)', grupo: 'localizacao', pais: 'Turquia', iso: 'TR', lat: 39.4167, lng: 29.9833 },
+{ id: '1232', level: 8, categoria: 'atuacao', label: 'Campsada (Turquia)', grupo: 'localizacao', pais: 'Turquia', iso: 'TR', lat: 38.0667, lng: 30.1667 },
+{ id: '1233', level: 8, categoria: 'morte', label: 'Niceia (Turquia)', grupo: 'localizacao', pais: 'Turquia', iso: 'TR', lat: 40.4286, lng: 29.7211 },
+{ id: '1234', level: 8, categoria: 'atuacao', label: 'Palermo (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT', lat: 38.1157, lng: 13.3615 },
+{ id: '1235', level: 8, categoria: 'atuacao', label: 'Sallent (Espanha)', grupo: 'localizacao', pais: 'Espanha', iso: 'ES', lat: 41.8256, lng: 1.8947 },
+{ id: '1236', level: 8, categoria: 'atuacao', label: 'Santiago de Cuba (Cuba)', grupo: 'localizacao', pais: 'Cuba', iso: 'CU', lat: 20.0247, lng: -75.8219 },
+{ id: '1237', level: 8, categoria: 'atuacao', label: 'Capestrano (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT', lat: 42.2683, lng: 13.7681 },
+{ id: '1238', level: 8, categoria: 'morte', label: 'Ilok (Croácia)', grupo: 'localizacao', pais: 'Croácia', iso: 'HR', lat: 45.2219, lng: 19.3736 },
+{ id: '1239', level: 8, categoria: 'atuacao', label: 'Paola (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT', lat: 39.3611, lng: 16.0358 },
+{ id: '1240', level: 8, categoria: 'atuacao', label: 'Desenzano del Garda (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT', lat: 45.4694, lng: 10.5389 },
+{ id: '1241', level: 8, categoria: 'atuacao', label: 'Villa Santa Maria (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT', lat: 41.9486, lng: 14.3497 },
+{ id: '1242', level: 8, categoria: 'morte', label: 'Agnone (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT', lat: 41.8097, lng: 14.3786 },
+{ id: '1243', level: 8, categoria: 'atuacao', label: 'Sahagún (Espanha)', grupo: 'localizacao', pais: 'Espanha', iso: 'ES', lat: 42.3711, lng: -5.0294 },
+{ id: '1244', level: 8, categoria: 'morte', label: 'Salamanca (Espanha)', grupo: 'localizacao', pais: 'Espanha', iso: 'ES', lat: 40.9701, lng: -5.6635 },
+{ id: '1245', level: 8, categoria: 'atuacao', label: 'Corinaldo (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT', lat: 43.6494, lng: 13.0478 },
+{ id: '1246', level: 8, categoria: 'morte', label: 'Nettuno (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT', lat: 41.4581, lng: 12.6606 },
+{ id: '1247', level: 8, categoria: 'morte', label: 'Lodi (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT', lat: 45.3142, lng: 9.5037 },
+{ id: '1248', level: 8, categoria: 'atuacao', label: 'Porto (Portugal)', grupo: 'localizacao', pais: 'Portugal', iso: 'PT', lat: 41.1579, lng: -8.6291 },
+{ id: '1249', level: 8, categoria: 'morte', label: 'Ilhas Canárias (Espanha)', grupo: 'localizacao', pais: 'Espanha', iso: 'ES', lat: 28.2916, lng: -16.6291 },
+{ id: '1250', level: 8, categoria: 'atuacao', label: 'Tívoli (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT', lat: 41.9636, lng: 12.7967 },
+{ id: '1251', level: 8, categoria: 'morte', label: 'Lícia (Turquia)', grupo: 'localizacao', pais: 'Turquia', iso: 'TR', lat: 36.7000, lng: 29.6000 },
+{ id: '1252', level: 8, categoria: 'atuacao', label: 'Arezzo (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT', lat: 43.4633, lng: 11.8796 },
+{ id: '1253', level: 8, categoria: 'atuacao', label: 'Autun (França)', grupo: 'localizacao', pais: 'França', iso: 'FR', lat: 46.9511, lng: 4.2994 },
+{ id: '1254', level: 8, categoria: 'atuacao', label: 'Verdú (Espanha)', grupo: 'localizacao', pais: 'Espanha', iso: 'ES', lat: 41.6133, lng: 1.1444 },
+{ id: '1255', level: 8, categoria: 'atuacao', label: 'Cartagena das Índias (Colômbia)', grupo: 'localizacao', pais: 'Colômbia', iso: 'CO', lat: 10.3910, lng: -75.4794 }
+
+
 
 ];
 
@@ -2364,7 +2466,296 @@ var todosSetas = [
     { from: '50', to: '1060', texto: 'é' },
     { from: '94', to: '1060', texto: 'Dia 28' },
     { from: '1060', to: '516', texto: 'nasceu em' },
-    { from: '1060', to: '220', texto: 'companheiros', dashes: true }
+    { from: '1060', to: '220', texto: 'companheiros', dashes: true },
+	
+	
+	
+// --- S. Telésforo (05/jan) ---
+{ from: '56', to: '1183', texto: 'é' },
+{ from: '50', to: '1183', texto: 'é' },
+{ from: '70', to: '1183', texto: 'Dia 5' },
+{ from: '1183', to: '26', texto: 'martirizado em' },
+
+// --- S. João de Capistrano (28/mar) ---
+{ from: '53', to: '1184', texto: 'é' },
+{ from: '90', to: '1184', texto: 'Dia 28' },
+{ from: '1184', to: '1237', texto: 'nasceu em' },
+{ from: '1184', to: '1238', texto: 'morreu em' },
+{ from: '1184', to: '23', texto: 'pertenceu a' },
+{ from: '1184', to: '616', texto: 'discípulo de' },
+
+// --- S. Francisco de Paula (02/abr) ---
+{ from: '53', to: '1185', texto: 'é' },
+{ from: '91', to: '1185', texto: 'Dia 2' },
+{ from: '1185', to: '1239', texto: 'nasceu em' },
+{ from: '1185', to: '800', texto: 'morreu em' },
+{ from: '1185', to: '1226', texto: 'fundou' },
+
+// --- S. Bonifácio de Tarso (14/mai) ---
+{ from: '50', to: '1186', texto: 'é' },
+{ from: '92', to: '1186', texto: 'Dia 14' },
+{ from: '1186', to: '26', texto: 'nasceu em' },
+{ from: '1186', to: '813', texto: 'martirizado em' },
+
+// --- Santa Ângela Merici (31/mai pré-1955) ---
+{ from: '52', to: '1187', texto: 'é' },
+{ from: '92', to: '1187', texto: 'Dia 31' },
+{ from: '1187', to: '1240', texto: 'nasceu em' },
+{ from: '1187', to: '512', texto: 'morreu em' },
+{ from: '1187', to: '1227', texto: 'fundou' },
+{ from: '1187', to: '1000', texto: 'possui' },
+{ from: '684', to: '1187', texto: 'inspirou' },
+
+// --- S. Francisco Caracciolo (04/jun) ---
+{ from: '53', to: '1188', texto: 'é' },
+{ from: '93', to: '1188', texto: 'Dia 4' },
+{ from: '1188', to: '1241', texto: 'nasceu em' },
+{ from: '1188', to: '1242', texto: 'morreu em' },
+{ from: '1188', to: '1228', texto: 'co-fundou' },
+
+// --- S. João de São Facundo (12/jun) ---
+{ from: '53', to: '1189', texto: 'é' },
+{ from: '93', to: '1189', texto: 'Dia 12' },
+{ from: '1189', to: '1243', texto: 'nasceu em' },
+{ from: '1189', to: '1244', texto: 'morreu em' },
+{ from: '1189', to: '850', texto: 'pertenceu a' },
+
+// --- Ss. Basílides, Cirino, Nabor e Nazário (12/jun) ---
+{ from: '50', to: '1190', texto: 'é' },
+{ from: '50', to: '1191', texto: 'é' },
+{ from: '50', to: '1192', texto: 'é' },
+{ from: '50', to: '1193', texto: 'é' },
+{ from: '93', to: '1190', texto: 'Dia 12' },
+{ from: '93', to: '1191', texto: 'Dia 12' },
+{ from: '93', to: '1192', texto: 'Dia 12' },
+{ from: '93', to: '1193', texto: 'Dia 12' },
+{ from: '1190', to: '26', texto: 'martirizado em' },
+{ from: '1191', to: '26', texto: 'martirizado em' },
+{ from: '1192', to: '26', texto: 'martirizado em' },
+{ from: '1193', to: '26', texto: 'martirizado em' },
+{ from: '1190', to: '1191', texto: 'companheiros', dashes: true },
+{ from: '1191', to: '1192', texto: 'companheiros', dashes: true },
+{ from: '1192', to: '1193', texto: 'companheiros', dashes: true },
+
+// --- Ss. Marcos e Marceliano (18/jun) ---
+{ from: '50', to: '1194', texto: 'é' },
+{ from: '50', to: '1195', texto: 'é' },
+{ from: '93', to: '1194', texto: 'Dia 18' },
+{ from: '93', to: '1195', texto: 'Dia 18' },
+{ from: '1194', to: '26', texto: 'nasceu em' },
+{ from: '1194', to: '26', texto: 'martirizado em' },
+{ from: '1195', to: '26', texto: 'nasceu em' },
+{ from: '1195', to: '26', texto: 'martirizado em' },
+{ from: '1194', to: '1195', texto: 'irmão de', dashes: true },
+{ from: '72', to: '1194', texto: 'inspirou' },
+{ from: '72', to: '1195', texto: 'inspirou' },
+
+// --- Ss. Processo e Martiniano (02/jul) ---
+{ from: '50', to: '1196', texto: 'é' },
+{ from: '50', to: '1197', texto: 'é' },
+{ from: '94', to: '1196', texto: 'Dia 2' },
+{ from: '94', to: '1197', texto: 'Dia 2' },
+{ from: '1196', to: '26', texto: 'nasceu em' },
+{ from: '1196', to: '26', texto: 'martirizado em' },
+{ from: '1197', to: '26', texto: 'nasceu em' },
+{ from: '1197', to: '26', texto: 'martirizado em' },
+{ from: '1196', to: '1197', texto: 'companheiros', dashes: true },
+{ from: '2', to: '1196', texto: 'batizou' },
+{ from: '2', to: '1197', texto: 'batizou' },
+
+// --- Santa Maria Goretti (09/jul - exceção pós-1954) ---
+{ from: '52', to: '1198', texto: 'é' },
+{ from: '50', to: '1198', texto: 'é' },
+{ from: '94', to: '1198', texto: 'Dia 9' },
+{ from: '1198', to: '1245', texto: 'nasceu em' },
+{ from: '1198', to: '1246', texto: 'martirizada em' },
+{ from: '1198', to: '1032', texto: 'representada por' },
+
+// --- Ss. Nabor e Félix (12/jul) ---
+{ from: '50', to: '1199', texto: 'é' },
+{ from: '50', to: '1200', texto: 'é' },
+{ from: '94', to: '1199', texto: 'Dia 12' },
+{ from: '94', to: '1200', texto: 'Dia 12' },
+{ from: '1199', to: '1247', texto: 'martirizado em' },
+{ from: '1200', to: '1247', texto: 'martirizado em' },
+{ from: '1199', to: '1200', texto: 'companheiros', dashes: true },
+
+// --- S. Inácio de Azevedo e Comp. (15/jul) ---
+{ from: '50', to: '1201', texto: 'é' },
+{ from: '94', to: '1201', texto: 'Dia 15' },
+{ from: '1201', to: '1248', texto: 'nasceu em' },
+{ from: '1201', to: '1249', texto: 'martirizado em' },
+{ from: '1201', to: '25', texto: 'pertenceu a' },
+{ from: '675', to: '1201', texto: 'inspirou' },
+
+// --- Santa Sinforosa e 7 Filhos (18/jul) ---
+{ from: '50', to: '1202', texto: 'é' },
+{ from: '60', to: '1202', texto: 'é' },
+{ from: '94', to: '1202', texto: 'Dia 18' },
+{ from: '1202', to: '1250', texto: 'nasceu em' },
+{ from: '1202', to: '1250', texto: 'martirizada em' },
+
+// --- Santa Margarida de Antioquia (20/jul) ---
+{ from: '52', to: '1203', texto: 'é' },
+{ from: '50', to: '1203', texto: 'é' },
+{ from: '94', to: '1203', texto: 'Dia 20' },
+{ from: '1203', to: '138', texto: 'nasceu em' },
+{ from: '1203', to: '138', texto: 'martirizada em' },
+{ from: '1203', to: '1036', texto: 'venceu o' },
+
+// --- S. Cristóvão (25/jul) ---
+{ from: '50', to: '1204', texto: 'é' },
+{ from: '94', to: '1204', texto: 'Dia 25' },
+{ from: '1204', to: '1251', texto: 'martirizado em' },
+
+// --- Ss. Félix II, Simplício, Faustino e Beatriz (29/jul) ---
+{ from: '50', to: '1205', texto: 'é' },
+{ from: '50', to: '1206', texto: 'é' },
+{ from: '50', to: '1207', texto: 'é' },
+{ from: '50', to: '1208', texto: 'é' },
+{ from: '94', to: '1205', texto: 'Dia 29' },
+{ from: '94', to: '1206', texto: 'Dia 29' },
+{ from: '94', to: '1207', texto: 'Dia 29' },
+{ from: '94', to: '1208', texto: 'Dia 29' },
+{ from: '1205', to: '26', texto: 'nasceu em' },
+{ from: '1205', to: '26', texto: 'martirizado em' },
+{ from: '1206', to: '26', texto: 'nasceu em' },
+{ from: '1206', to: '26', texto: 'martirizado em' },
+{ from: '1207', to: '26', texto: 'nasceu em' },
+{ from: '1207', to: '26', texto: 'martirizado em' },
+{ from: '1208', to: '26', texto: 'nasceu em' },
+{ from: '1208', to: '26', texto: 'martirizada em' },
+{ from: '1206', to: '1207', texto: 'irmão de', dashes: true },
+{ from: '1207', to: '1208', texto: 'irmão de', dashes: true },
+{ from: '1205', to: '1206', texto: 'companheiros', dashes: true },
+
+// --- Santos Macabeus (01/ago) ---
+{ from: '50', to: '1209', texto: 'é' },
+{ from: '95', to: '1209', texto: 'Dia 1' },
+{ from: '1209', to: '138', texto: 'martirizado em' },
+
+// --- S. Estêvão I (02/ago) ---
+{ from: '56', to: '1210', texto: 'é' },
+{ from: '50', to: '1210', texto: 'é' },
+{ from: '95', to: '1210', texto: 'Dia 2' },
+{ from: '1210', to: '26', texto: 'nasceu em' },
+{ from: '1210', to: '26', texto: 'martirizado em' },
+
+// --- Ss. Xisto II, Felicíssimo e Agapito (06/ago) ---
+{ from: '56', to: '1211', texto: 'é' },
+{ from: '50', to: '1211', texto: 'é' },
+{ from: '50', to: '1212', texto: 'é' },
+{ from: '50', to: '1213', texto: 'é' },
+{ from: '95', to: '1211', texto: 'Dia 6' },
+{ from: '95', to: '1212', texto: 'Dia 6' },
+{ from: '95', to: '1213', texto: 'Dia 6' },
+{ from: '1211', to: '26', texto: 'martirizado em' },
+{ from: '1212', to: '26', texto: 'nasceu em' },
+{ from: '1212', to: '26', texto: 'martirizado em' },
+{ from: '1213', to: '26', texto: 'nasceu em' },
+{ from: '1213', to: '26', texto: 'martirizado em' },
+{ from: '1211', to: '1212', texto: 'companheiros', dashes: true },
+{ from: '1211', to: '1213', texto: 'companheiros', dashes: true },
+{ from: '1212', to: '1213', texto: 'companheiros', dashes: true },
+{ from: '1211', to: '635', texto: 'mestre de' },
+
+// --- S. Donato de Arezzo (07/ago) ---
+{ from: '57', to: '1214', texto: 'é' },
+{ from: '50', to: '1214', texto: 'é' },
+{ from: '95', to: '1214', texto: 'Dia 7' },
+{ from: '1214', to: '1252', texto: 'bispo de' },
+{ from: '1214', to: '1252', texto: 'martirizado em' },
+
+// --- S. Romão (09/ago) ---
+{ from: '50', to: '1215', texto: 'é' },
+{ from: '95', to: '1215', texto: 'Dia 9' },
+{ from: '1215', to: '26', texto: 'martirizado em' },
+{ from: '635', to: '1215', texto: 'batizou' },
+
+// --- S. Eusébio de Roma (14/ago) ---
+{ from: '53', to: '1216', texto: 'é' },
+{ from: '95', to: '1216', texto: 'Dia 14' },
+{ from: '1216', to: '26', texto: 'morreu em' },
+
+// --- Ss. Timóteo, Hipólito e Sinforiano (22/ago) ---
+{ from: '50', to: '1217', texto: 'é' },
+{ from: '50', to: '1218', texto: 'é' },
+{ from: '50', to: '1219', texto: 'é' },
+{ from: '95', to: '1217', texto: 'Dia 22' },
+{ from: '95', to: '1218', texto: 'Dia 22' },
+{ from: '95', to: '1219', texto: 'Dia 22' },
+{ from: '1217', to: '26', texto: 'martirizado em' },
+{ from: '1218', to: '26', texto: 'nasceu em' },
+{ from: '1218', to: '26', texto: 'martirizado em' },
+{ from: '1219', to: '1253', texto: 'nasceu em' },
+{ from: '1219', to: '1253', texto: 'martirizado em' },
+
+// --- S. Hermes (28/ago) ---
+{ from: '50', to: '1220', texto: 'é' },
+{ from: '95', to: '1220', texto: 'Dia 28' },
+{ from: '1220', to: '26', texto: 'nasceu em' },
+{ from: '1220', to: '26', texto: 'martirizado em' },
+
+// --- Santa Sabina (29/ago) ---
+{ from: '50', to: '1221', texto: 'é' },
+{ from: '95', to: '1221', texto: 'Dia 29' },
+{ from: '1221', to: '26', texto: 'nasceu em' },
+{ from: '1221', to: '26', texto: 'martirizada em' },
+
+// --- Ss. Félix e Adaucto (30/ago) ---
+{ from: '50', to: '1222', texto: 'é' },
+{ from: '50', to: '1223', texto: 'é' },
+{ from: '95', to: '1222', texto: 'Dia 30' },
+{ from: '95', to: '1223', texto: 'Dia 30' },
+{ from: '1222', to: '26', texto: 'nasceu em' },
+{ from: '1222', to: '26', texto: 'martirizado em' },
+{ from: '1223', to: '26', texto: 'nasceu em' },
+{ from: '1223', to: '26', texto: 'martirizado em' },
+{ from: '1222', to: '1223', texto: 'companheiros', dashes: true },
+
+// --- S. Adriano (08/set) ---
+{ from: '50', to: '1224', texto: 'é' },
+{ from: '96', to: '1224', texto: 'Dia 8' },
+{ from: '1224', to: '308', texto: 'nasceu em' },
+{ from: '1224', to: '308', texto: 'martirizado em' },
+
+// --- S. Pedro Claver (09/set) ---
+{ from: '53', to: '1225', texto: 'é' },
+{ from: '96', to: '1225', texto: 'Dia 9' },
+{ from: '1225', to: '1254', texto: 'nasceu em' },
+{ from: '1225', to: '1255', texto: 'atuou em' },
+{ from: '1225', to: '1255', texto: 'morreu em' },
+{ from: '1225', to: '25', texto: 'pertenceu a' },
+
+// --- S. Antônio Maria Claret (23/out - exceção pós-1954) ---
+{ from: '57', to: '1182', texto: 'é' },
+{ from: '53', to: '1182', texto: 'é' },
+{ from: '97', to: '1182', texto: 'Dia 23' },
+{ from: '1182', to: '1235', texto: 'nasceu em' },
+{ from: '1182', to: '1236', texto: 'bispo de' },
+{ from: '1182', to: '1065', texto: 'morreu em' },
+{ from: '1182', to: '1229', texto: 'fundou' },
+
+// --- Ss. Trifônio, Respício e Ninfa (10/nov) ---
+{ from: '50', to: '1179', texto: 'é' },
+{ from: '50', to: '1180', texto: 'é' },
+{ from: '52', to: '1181', texto: 'é' },
+{ from: '50', to: '1181', texto: 'é' },
+{ from: '98', to: '1179', texto: 'Dia 10' },
+{ from: '98', to: '1180', texto: 'Dia 10' },
+{ from: '98', to: '1181', texto: 'Dia 10' },
+{ from: '1179', to: '1232', texto: 'nasceu em' },
+{ from: '1179', to: '1233', texto: 'martirizado em' },
+{ from: '1181', to: '1234', texto: 'nasceu em' },
+{ from: '1179', to: '1180', texto: 'companheiros', dashes: true },
+{ from: '1179', to: '1181', texto: 'companheiros', dashes: true },
+{ from: '1180', to: '1181', texto: 'companheiros', dashes: true },
+
+// --- S. Menas (11/nov) ---
+{ from: '50', to: '1178', texto: 'é' },
+{ from: '98', to: '1178', texto: 'Dia 11' },
+{ from: '1178', to: '1230', texto: 'nasceu em' },
+{ from: '1178', to: '1231', texto: 'martirizado em' }
 
 ];
 
