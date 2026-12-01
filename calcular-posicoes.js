@@ -1,4 +1,5 @@
 
+
 // ============================================================
 // calcular-posicoes.js github
 // ============================================================
@@ -721,13 +722,9 @@ function nomesSaoProvavelDuplicata(nomeA, nomeB, festasA, festasB) {
     return false;
   }
 
-  var sigA = extrairTokensIdentidadeSanto(nomeA);
-  var sigB = extrairTokensIdentidadeSanto(nomeB);
-  if (sigA.length === 0) sigA = tokA.filter(function(t) { return t !== 'SANTO' && !TITULOS_LITURGICOS_DESCARTE[t]; });
-  if (sigB.length === 0) sigB = tokB.filter(function(t) { return t !== 'SANTO' && !TITULOS_LITURGICOS_DESCARTE[t]; });
+  var sigA = tokA.filter(function(t) { return t !== 'SANTO' && !TITULOS_LITURGICOS_DESCARTE[t]; });
+  var sigB = tokB.filter(function(t) { return t !== 'SANTO' && !TITULOS_LITURGICOS_DESCARTE[t]; });
   if (sigA.length === 0 || sigB.length === 0) return false;
-
-  if (sigA.join(' ') === sigB.join(' ')) return true;
 
   if (Math.min(sigA.length, sigB.length) < 2) {
     if (!mesmaDataFesta(festasA, festasB)) return false;
@@ -735,6 +732,8 @@ function nomesSaoProvavelDuplicata(nomeA, nomeB, festasA, festasB) {
     var maior = sigA.length === 1 ? sigB : sigA;
     return maior.indexOf(menor) !== -1;
   }
+
+  if (sigA.join(' ') === sigB.join(' ')) return true;
 
   var setA = new Set(sigA);
   var setB = new Set(sigB);
