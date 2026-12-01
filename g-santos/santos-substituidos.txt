@@ -1,13 +1,9 @@
 data/hora | tipo | santo | campo | valor_grafo | valor_ficou
-2026-12-01 21:18:15 | provável duplicata nos avulsos | x_062 - Antônio Vilela [3 de outubro] | nome | x_063 - Antônio Vilela Cid [3 de outubro] | x_062 - Antônio Vilela [3 de outubro]
-2026-12-01 21:18:15 | provável duplicata | x_017 - Bernardo [16 de janeiro] | nome | 66 - Bernardo | x_017 - Bernardo
-2026-12-01 21:18:15 | provável duplicata | x_019 - Pedro [16 de janeiro] | nome | 2 - Pedro | x_019 - Pedro
-2026-12-01 21:18:15 | provável duplicata | x_104 - Cecília Yu So-sa [23 de novembro] | nome | 701 - Cecília | x_104 - Cecília Yu So-sa
-2026-12-01 21:18:15 | provável duplicata | x_140 - Águeda Yi So-sa [25 de novembro] | nome | 83 - Águeda | x_140 - Águeda Yi So-sa
-2026-12-01 21:18:15 | escolha entre duas festas | 207 - Anacleto (Cleto) | diaFesta | 13 de julho (Dia 13) | 26 de abril [empate/mais completo]
-2026-12-01 21:18:15 | coordenada divergente | x_193 - Cromácio de Aquileia | lat/lng | 45.7686,13.3703 | 45.7697,13.3708 (mantida primeira do avulso)
-2026-12-01 21:18:15 | coordenada divergente | x_201 - Apro de Vienne | lat/lng | 45.525,4.8744 | 45.5256,4.8743 (mantida primeira do avulso)
-2026-12-01 21:18:15 | coordenada divergente do grafo | Aquileia (IT) | lat/lng | 45.7697,13.3708 | 45.7686,13.3703
-2026-12-01 21:18:15 | coordenada divergente do grafo | Cartago (TN) | lat/lng | 36.8531,10.3231 | 36.8528,10.3233
-2026-12-01 21:18:15 | coordenada divergente do grafo | Todi (IT) | lat/lng | 42.7822,12.4069 | 42.7825,12.4069
-2026-12-01 21:18:15 | coordenada divergente do grafo | Sahagún (ES) | lat/lng | 42.3711,-5.0294 | 42.3714,-5.0294
+2026-12-01 21:27:03 | provável duplicata nos avulsos | x_062 - Antônio Vilela [3 de outubro] | nome | x_063 - Antônio Vilela Cid [3 de outubro] | x_062 - Antônio Vilela [3 de outubro]
+2026-12-01 21:27:03 | escolha entre duas festas | 207 - Anacleto (Cleto) | diaFesta | 13 de julho (Dia 13) | 26 de abril [empate/mais completo]
+2026-12-01 21:27:03 | coordenada divergente | x_193 - Cromácio de Aquileia | lat/lng | 45.7686,13.3703 | 45.7697,13.3708 (mantida primeira do avulso)
+2026-12-01 21:27:03 | coordenada divergente | x_201 - Apro de Vienne | lat/lng | 45.525,4.8744 | 45.5256,4.8743 (mantida primeira do avulso)
+2026-12-01 21:27:03 | coordenada divergente do grafo | Aquileia (IT) | lat/lng | 45.7697,13.3708 | 45.7686,13.3703
+2026-12-01 21:27:03 | coordenada divergente do grafo | Cartago (TN) | lat/lng | 36.8531,10.3231 | 36.8528,10.3233
+2026-12-01 21:27:03 | coordenada divergente do grafo | Todi (IT) | lat/lng | 42.7822,12.4069 | 42.7825,12.4069
+2026-12-01 21:27:03 | coordenada divergente do grafo | Sahagún (ES) | lat/lng | 42.3711,-5.0294 | 42.3714,-5.0294
