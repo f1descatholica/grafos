@@ -554,28 +554,14 @@ function formatarDataHoraAtual() {
 }
 
 function gravarRelatorioAcumulativo(caminhoRelatorio, ocorrencias) {
-  if (!caminhoRelatorio || !ocorrencias || ocorrencias.length === 0) return 0;
+  if (!caminhoRelatorio) return 0;
 
   var cabecalho = 'data/hora | tipo | santo | campo | valor_grafo | valor_ficou';
-  var chavesExistentes = new Set();
-  var conteudoExistente = '';
-
-  if (fs.existsSync(caminhoRelatorio)) {
-    conteudoExistente = fs.readFileSync(caminhoRelatorio, 'utf8');
-    conteudoExistente.split(/\r?\n/).forEach(function(linha) {
-      var l = linha.trim();
-      if (!l || l.indexOf('data/hora |') === 0) return;
-      var partes = l.split(' | ');
-      if (partes.length >= 6) {
-        chavesExistentes.add(partes.slice(1, 6).join(' | '));
-      }
-    });
-  }
-
+  var chavesVistas = new Set();
   var agora = formatarDataHoraAtual();
-  var novasLinhas = [];
+  var linhas = [];
 
-  ocorrencias.forEach(function(oc) {
+  (ocorrencias || []).forEach(function(oc) {
     var chave = [
       sanitizarCampoRelatorio(oc.tipo),
       sanitizarCampoRelatorio(oc.santo),
@@ -583,21 +569,18 @@ function gravarRelatorioAcumulativo(caminhoRelatorio, ocorrencias) {
       sanitizarCampoRelatorio(oc.valorGrafo),
       sanitizarCampoRelatorio(oc.valorFicou)
     ].join(' | ');
-    if (!chavesExistentes.has(chave)) {
-      chavesExistentes.add(chave);
-      novasLinhas.push(agora + ' | ' + chave);
+    if (!chavesVistas.has(chave)) {
+      chavesVistas.add(chave);
+      linhas.push(agora + ' | ' + chave);
     }
   });
 
-  if (novasLinhas.length === 0) return 0;
+  var conteudo = linhas.length > 0
+    ? (cabecalho + '\n' + linhas.join('\n') + '\n')
+    : (cabecalho + '\nNenhuma ocorrência.\n');
 
-  if (!fs.existsSync(caminhoRelatorio) || conteudoExistente.trim() === '') {
-    fs.writeFileSync(caminhoRelatorio, cabecalho + '\n' + novasLinhas.join('\n') + '\n', 'utf8');
-  } else {
-    var prefixo = conteudoExistente.endsWith('\n') ? '' : '\n';
-    fs.appendFileSync(caminhoRelatorio, prefixo + novasLinhas.join('\n') + '\n', 'utf8');
-  }
-  return novasLinhas.length;
+  fs.writeFileSync(caminhoRelatorio, conteudo, 'utf8');
+  return linhas.length;
 }
 
 function extrairDiaMesDeTexto(texto) {
@@ -718,11 +701,19 @@ function extrairRomanos(tokens) {
   return tokens.filter(function(t) { return reRomano.test(t); });
 }
 
-function nomesSaoProvavelDuplicata(nomeA, nomeB) {
+function mesmaDataFesta(festasA, festasB) {
+  if (!festasA || !festasB || festasA.length === 0 || festasB.length === 0) return false;
+  return festasA.some(function(fa) {
+    return festasB.some(function(fb) {
+      return fa.dia === fb.dia && fa.mesNum === fb.mesNum;
+    });
+  });
+}
+
+function nomesSaoProvavelDuplicata(nomeA, nomeB, festasA, festasB) {
   var tokA = normalizarTokensNomeSanto(nomeA);
   var tokB = normalizarTokensNomeSanto(nomeB);
   if (tokA.length === 0 || tokB.length === 0) return false;
-  if (tokA.join(' ') === tokB.join(' ')) return false;
 
   var romA = extrairRomanos(tokA);
   var romB = extrairRomanos(tokB);
@@ -730,10 +721,20 @@ function nomesSaoProvavelDuplicata(nomeA, nomeB) {
     return false;
   }
 
-  var sigA = tokA.filter(function(t) { return t !== 'SANTO'; });
-  var sigB = tokB.filter(function(t) { return t !== 'SANTO'; });
+  var sigA = extrairTokensIdentidadeSanto(nomeA);
+  var sigB = extrairTokensIdentidadeSanto(nomeB);
+  if (sigA.length === 0) sigA = tokA.filter(function(t) { return t !== 'SANTO' && !TITULOS_LITURGICOS_DESCARTE[t]; });
+  if (sigB.length === 0) sigB = tokB.filter(function(t) { return t !== 'SANTO' && !TITULOS_LITURGICOS_DESCARTE[t]; });
   if (sigA.length === 0 || sigB.length === 0) return false;
-  if (Math.min(sigA.length, sigB.length) < 2) return false;
+
+  if (sigA.join(' ') === sigB.join(' ')) return true;
+
+  if (Math.min(sigA.length, sigB.length) < 2) {
+    if (!mesmaDataFesta(festasA, festasB)) return false;
+    var menor = sigA.length === 1 ? sigA[0] : sigB[0];
+    var maior = sigA.length === 1 ? sigB : sigA;
+    return maior.indexOf(menor) !== -1;
+  }
 
   var setA = new Set(sigA);
   var setB = new Set(sigB);
@@ -1122,28 +1123,34 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
     qtdAvulsosSubstituidos++;
   });
 
+  function obterFestasAvulso(a) {
+    var dm = a && a.dia_festa_liturgica ? extrairDiaMesDeTexto(a.dia_festa_liturgica) : null;
+    return dm ? [{ dia: dm.dia, mesNum: dm.mesNum }] : [];
+  }
+
+  for (var ia = 0; ia < avulsosValidos.length; ia++) {
+    var a1 = avulsosValidos[ia];
+    var f1 = obterFestasAvulso(a1);
+    for (var ib = ia + 1; ib < avulsosValidos.length; ib++) {
+      var a2 = avulsosValidos[ib];
+      if (a1.idGrafo && a2.idGrafo && String(a1.idGrafo).trim() === String(a2.idGrafo).trim()) continue;
+      if (nomesSaoProvavelDuplicata(a1.nome, a2.nome, f1, obterFestasAvulso(a2))) {
+        var descA1 = String(a1.id) + ' - ' + String(a1.nome || '') + (a1.dia_festa_liturgica ? ' [' + a1.dia_festa_liturgica + ']' : '');
+        var descA2 = String(a2.id) + ' - ' + String(a2.nome || '') + (a2.dia_festa_liturgica ? ' [' + a2.dia_festa_liturgica + ']' : '');
+        registrarOcorrencia('provável duplicata nos avulsos', descA1, 'nome', descA2, descA1);
+      }
+    }
+  }
+
   avulsosValidos.forEach(function(a) {
     if (a.idGrafo) return;
-    var chaveAv = normalizarChaveNomeSanto(a.nome);
-    var candidatosExatos = (chaveAv && grafoPorNomeNorm[chaveAv]) ? grafoPorNomeNorm[chaveAv] : [];
-
-    candidatosExatos.forEach(function(g) {
-      if (grafoIdsCasados.has(g.idGrafo)) return;
-      registrarOcorrencia(
-        'provável duplicata',
-        String(a.id) + ' - ' + String(a.nome || ''),
-        'nome',
-        g.idGrafo + ' - ' + g.nome,
-        String(a.id) + ' - ' + String(a.nome || '')
-      );
-    });
+    var festasAv = obterFestasAvulso(a);
 
     santosGrafo.forEach(function(g) {
-      if (grafoIdsCasados.has(g.idGrafo)) return;
-      if (nomesSaoProvavelDuplicata(a.nome, g.nome)) {
+      if (nomesSaoProvavelDuplicata(a.nome, g.nome, festasAv, g.festasCandidatas)) {
         registrarOcorrencia(
           'provável duplicata',
-          String(a.id) + ' - ' + String(a.nome || ''),
+          String(a.id) + ' - ' + String(a.nome || '') + (a.dia_festa_liturgica ? ' [' + a.dia_festa_liturgica + ']' : ''),
           'nome',
           g.idGrafo + ' - ' + g.nome,
           String(a.id) + ' - ' + String(a.nome || '')
