@@ -1,5 +1,4 @@
 
-
 {
   "santos": [
     {
@@ -2654,39 +2653,6 @@
   "lng": 10.9916,
   "data_morte": "4 de dezembro de 1954",
   "resumo": "Apóstolo da caridade no norte da Itália, fundou a Congregação dos Pobres Servos e das Servas da Divina Providência para acolher órfãos, enfermos e idosos abandonados. Viveu radical confiança no Evangelho e promoveu o diálogo ecumênico cristão."
-},
-{
-  "id": "x_210",
-  "nome": "Martinho de Dume",
-  "atributo_liturgico": "Bispo e Confessor",
-  "dia_festa_liturgica": "5 de dezembro",
-  "pais_nascimento": "Hungria",
-  "iso": "HU",
-  "data_morte": "20 de março de 579",
-  "resumo": "Monge e teólogo que evangelizou o Reino Suevo no noroeste da Península Ibérica, particularmente no norte de Portugal, convertendo os suevos do arianismo à fé católica. Fundou o mosteiro de Dume, governou Braga e legou importantes tratados morais e canônicos."
-},
-{
-  "id": "x_211",
-  "nome": "Frutuoso de Braga",
-  "atributo_liturgico": "Bispo e Confessor",
-  "dia_festa_liturgica": "5 de dezembro",
-  "pais_nascimento": "Espanha",
-  "iso": "ES",
-  "data_morte": "cerca de 665",
-  "resumo": "Nobre visigodo que abraçou a vida eremítica e fundou numerosos mosteiros na região de Leão e da Galiza antes de governar as sés de Dume e Braga, em Portugal. Legou célebres regras monásticas marcadas pelo rigor ascético e pela disciplina comunitária."
-},
-{
-  "id": "x_212",
-  "nome": "Geraldo de Braga",
-  "atributo_liturgico": "Bispo e Confessor",
-  "dia_festa_liturgica": "5 de dezembro",
-  "cidade_nascimento": "Cahors",
-  "pais_nascimento": "França",
-  "iso": "FR",
-  "lat": 44.4475,
-  "lng": 1.4419,
-  "data_morte": "5 de dezembro de 1108",
-  "resumo": "Monge beneditino de Moissac chamado à Península Ibérica para restaurar a vida eclesial em Toledo e, posteriormente, em Braga, Portugal. Promoveu a reforma gregoriana, implantou a liturgia romana em território português e reergueu a disciplina do clero local."
 },
 {
   "id": "x_213",
