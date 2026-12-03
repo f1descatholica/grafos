@@ -1,6 +1,126 @@
 {
   "nodes": [
     {
+      "id": "1257",
+      "level": 3,
+      "label": "Vital de Bolonha",
+      "grupo": "pessoa",
+      "ano": 304,
+      "localNasc": "144",
+      "dataMorte": "cerca de 304",
+      "urlPost": "https://f1descatholica.blogspot.com/2026/10/4-nov-santos-vital-e-agricola-martires.html",
+      "x": 2326,
+      "y": 1987.5
+    },
+    {
+      "id": "1258",
+      "level": 3,
+      "label": "Agrícola de Bolonha",
+      "grupo": "pessoa",
+      "ano": 304,
+      "localNasc": "144",
+      "dataMorte": "cerca de 304",
+      "urlPost": "https://f1descatholica.blogspot.com/2026/10/4-nov-santos-vital-e-agricola-martires.html",
+      "x": 2721,
+      "y": 2062.5
+    },
+    {
+      "id": "1259",
+      "level": 2,
+      "label": "Anjos da Guarda",
+      "grupo": "pessoa",
+      "ano": 1,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/10/02-out-os-santos-anjos-da-guarda.html",
+      "x": -1120,
+      "y": 337.5
+    },
+    {
+      "id": "1260",
+      "level": 2,
+      "label": "Tecla de Icônio",
+      "grupo": "pessoa",
+      "ano": 90,
+      "localNasc": "1261",
+      "dataMorte": "século I",
+      "urlPost": "https://f1descatholica.blogspot.com/2025/09/23-set-s-tecla-virgem-e-martir.html",
+      "x": -393,
+      "y": 637.5
+    },
+    {
+      "id": "1262",
+      "level": 3,
+      "label": "Eufêmia de Calcedônia",
+      "grupo": "pessoa",
+      "ano": 303,
+      "localNasc": "1263",
+      "dataMorte": "16 de setembro de 303",
+      "urlPost": "https://f1descatholica.blogspot.com/2026/09/16-set-sta-eufemia-lucia-e-geminiano.html",
+      "x": -491,
+      "y": 1837.5
+    },
+    {
+      "id": "1264",
+      "level": 3,
+      "label": "Lúcia de Roma",
+      "grupo": "pessoa",
+      "ano": 303,
+      "localNasc": "26",
+      "dataMorte": "cerca de 303",
+      "urlPost": "https://f1descatholica.blogspot.com/2026/09/16-set-sta-eufemia-lucia-e-geminiano.html",
+      "x": 285,
+      "y": 1837.5
+    },
+    {
+      "id": "1265",
+      "level": 3,
+      "label": "Geminiano de Roma",
+      "grupo": "pessoa",
+      "ano": 303,
+      "localNasc": "26",
+      "dataMorte": "cerca de 303",
+      "urlPost": "https://f1descatholica.blogspot.com/2026/09/16-set-sta-eufemia-lucia-e-geminiano.html",
+      "x": -75,
+      "y": 1912.5
+    },
+    {
+      "id": "1266",
+      "level": 2,
+      "label": "Nicomedes",
+      "grupo": "pessoa",
+      "ano": 90,
+      "localNasc": "26",
+      "dataMorte": "cerca de 90",
+      "urlPost": "https://f1descatholica.blogspot.com/2026/09/15-set-sao-nicomedes-martir.html",
+      "x": -711,
+      "y": 712.5
+    },
+    {
+      "id": "1261",
+      "level": 8,
+      "categoria": "atuacao",
+      "label": "Icônio (Turquia)",
+      "grupo": "localizacao",
+      "pais": "Turquia",
+      "iso": "TR",
+      "lat": 37.8746,
+      "lng": 32.4932,
+      "x": -2452,
+      "y": 4912.5
+    },
+    {
+      "id": "1263",
+      "level": 8,
+      "categoria": "atuacao",
+      "label": "Calcedônia (Turquia)",
+      "grupo": "localizacao",
+      "pais": "Turquia",
+      "iso": "TR",
+      "lat": 40.9906,
+      "lng": 29.0292,
+      "x": -82,
+      "y": 4912.5
+    },
+    {
       "id": "1256",
       "level": 3,
       "label": "Bárbara",
@@ -8,8 +128,8 @@
       "ano": 306,
       "localNasc": "308",
       "dataMorte": "cerca de 306",
-      "x": -1190,
-      "y": 2137.5
+      "x": 309,
+      "y": 2212.5
     },
     {
       "id": "50",
@@ -17,7 +137,7 @@
       "categoria": "ideia",
       "label": "MÁRTIR",
       "grupo": "ideia",
-      "x": -68,
+      "x": 854,
       "y": 37.5
     },
     {
@@ -26,8 +146,8 @@
       "categoria": "ideia",
       "label": "DOUTOR",
       "grupo": "ideia",
-      "x": 840,
-      "y": 37.5
+      "x": 194,
+      "y": 112.5
     },
     {
       "id": "52",
@@ -35,8 +155,8 @@
       "categoria": "ideia",
       "label": "VIRGEM",
       "grupo": "ideia",
-      "x": -840,
-      "y": 112.5
+      "x": -40,
+      "y": 37.5
     },
     {
       "id": "53",
@@ -44,8 +164,8 @@
       "categoria": "ideia",
       "label": "CONFESSOR",
       "grupo": "ideia",
-      "x": -585,
-      "y": 37.5
+      "x": -295,
+      "y": 112.5
     },
     {
       "id": "56",
@@ -53,8 +173,8 @@
       "categoria": "ideia",
       "label": "PAPA",
       "grupo": "ideia",
-      "x": 372,
-      "y": 37.5
+      "x": 634,
+      "y": 112.5
     },
     {
       "id": "57",
@@ -62,8 +182,8 @@
       "categoria": "ideia",
       "label": "BISPO",
       "grupo": "ideia",
-      "x": 1067,
-      "y": 112.5
+      "x": 421,
+      "y": 37.5
     },
     {
       "id": "59",
@@ -80,7 +200,7 @@
       "categoria": "ideia",
       "label": "VIÚVA",
       "grupo": "ideia",
-      "x": 159,
+      "x": 1081,
       "y": 112.5
     },
     {
@@ -89,8 +209,8 @@
       "categoria": "ideia",
       "label": "FESTA",
       "grupo": "ideia",
-      "x": 1591,
-      "y": 112.5
+      "x": -543,
+      "y": 37.5
     },
     {
       "id": "849",
@@ -98,8 +218,8 @@
       "categoria": "ideia",
       "label": "APÓSTOLO",
       "grupo": "ideia",
-      "x": -316,
-      "y": 112.5
+      "x": 1322,
+      "y": 37.5
     },
     {
       "id": "848",
@@ -107,7 +227,7 @@
       "categoria": "ideia",
       "label": "PROFETA",
       "grupo": "ideia",
-      "x": 599,
+      "x": 1577,
       "y": 112.5
     },
     {
@@ -125,8 +245,8 @@
       "categoria": "ideia",
       "label": "EVANGELISTA",
       "grupo": "ideia",
-      "x": 1329,
-      "y": 37.5
+      "x": -805,
+      "y": 112.5
     },
     {
       "id": "1053",
@@ -144,7 +264,7 @@
       "label": "JANEIRO",
       "grupo": "documento",
       "mesNumero": 1,
-      "x": -819,
+      "x": 1053,
       "y": 187.5
     },
     {
@@ -164,7 +284,7 @@
       "label": "MARÇO",
       "grupo": "documento",
       "mesNumero": 3,
-      "x": -585,
+      "x": -1053,
       "y": 262.5
     },
     {
@@ -174,7 +294,7 @@
       "label": "ABRIL",
       "grupo": "documento",
       "mesNumero": 4,
-      "x": -1053,
+      "x": -571,
       "y": 262.5
     },
     {
@@ -184,7 +304,7 @@
       "label": "MAIO",
       "grupo": "documento",
       "mesNumero": 5,
-      "x": 344,
+      "x": 826,
       "y": 262.5
     },
     {
@@ -194,8 +314,8 @@
       "label": "JUNHO",
       "grupo": "documento",
       "mesNumero": 6,
-      "x": 819,
-      "y": 262.5
+      "x": -351,
+      "y": 187.5
     },
     {
       "id": "94",
@@ -204,8 +324,8 @@
       "label": "JULHO",
       "grupo": "documento",
       "mesNumero": 7,
-      "x": 131,
-      "y": 187.5
+      "x": 365,
+      "y": 262.5
     },
     {
       "id": "95",
@@ -214,7 +334,7 @@
       "label": "AGOSTO",
       "grupo": "documento",
       "mesNumero": 8,
-      "x": -358,
+      "x": 138,
       "y": 187.5
     },
     {
@@ -234,8 +354,8 @@
       "label": "OUTUBRO",
       "grupo": "documento",
       "mesNumero": 10,
-      "x": 1315,
-      "y": 262.5
+      "x": 599,
+      "y": 187.5
     },
     {
       "id": "98",
@@ -244,8 +364,8 @@
       "label": "NOVEMBRO",
       "grupo": "documento",
       "mesNumero": 11,
-      "x": 1060,
-      "y": 187.5
+      "x": 1308,
+      "y": 262.5
     },
     {
       "id": "99",
@@ -254,7 +374,7 @@
       "label": "DEZEMBRO",
       "grupo": "documento",
       "mesNumero": 12,
-      "x": 578,
+      "x": -812,
       "y": 187.5
     },
     {
@@ -265,8 +385,8 @@
       "ano": 30,
       "localNasc": "130",
       "dataMorte": "cerca de 30",
-      "x": 267,
-      "y": 412.5
+      "x": 641,
+      "y": 337.5
     },
     {
       "id": "71",
@@ -277,8 +397,8 @@
       "localNasc": "1061",
       "dataMorte": "cerca de 29",
       "urlPost": "https://f1descatholica.blogspot.com/2025/06/24-junho-natividade-de-s-joao-batista.html",
-      "x": 5,
-      "y": 337.5
+      "x": 379,
+      "y": 412.5
     },
     {
       "id": "2",
@@ -288,7 +408,7 @@
       "ano": 67,
       "localNasc": "814",
       "dataMorte": "cerca de 67",
-      "x": -655,
+      "x": -47,
       "y": 562.5
     },
     {
@@ -299,7 +419,7 @@
       "ano": 67,
       "localNasc": "813",
       "dataMorte": "cerca de 67",
-      "x": -435,
+      "x": -267,
       "y": 487.5
     },
     {
@@ -311,8 +431,8 @@
       "localNasc": "814",
       "dataMorte": "cerca de 100",
       "urlPost": "https://f1descatholica.blogspot.com/2024/12/liturgia-diaria-27-dez-sao-joao.html",
-      "x": -168,
-      "y": 637.5
+      "x": 344,
+      "y": 712.5
     },
     {
       "id": "86",
@@ -323,8 +443,8 @@
       "paisNasc": "IL",
       "dataMorte": "cerca de 80",
       "urlPost": "https://f1descatholica.blogspot.com/2025/02/liturgia-diaria-24-fev-s-matias.html",
-      "x": 1144,
-      "y": 487.5
+      "x": 1532,
+      "y": 562.5
     },
     {
       "id": "110",
@@ -335,8 +455,8 @@
       "localNasc": "814",
       "dataMorte": "cerca de 60",
       "urlPost": "https://f1descatholica.blogspot.com/2026/11/30-nov-s-andre-apostolo.html",
-      "x": -1993,
-      "y": 487.5
+      "x": -1605,
+      "y": 562.5
     },
     {
       "id": "111",
@@ -347,8 +467,8 @@
       "localNasc": "814",
       "dataMorte": "cerca de 44",
       "urlPost": "https://f1descatholica.blogspot.com/2025/07/25-julho-s-tiago-maior-apostolo.html",
-      "x": 1896,
-      "y": 412.5
+      "x": 2270,
+      "y": 337.5
     },
     {
       "id": "112",
@@ -359,8 +479,8 @@
       "localNasc": "814",
       "dataMorte": "cerca de 80",
       "urlPost": "https://f1descatholica.blogspot.com/2025/05/1-maio-ss-filipe-e-tiago-apostolos.html",
-      "x": 1378,
-      "y": 562.5
+      "x": 1766,
+      "y": 487.5
     },
     {
       "id": "113",
@@ -371,8 +491,8 @@
       "localNasc": "1062",
       "dataMorte": "cerca de 71",
       "urlPost": "https://f1descatholica.blogspot.com/2025/08/24-ago-s-bartolomeu-apostolo.html",
-      "x": 442,
-      "y": 562.5
+      "x": 830,
+      "y": 487.5
     },
     {
       "id": "114",
@@ -383,8 +503,8 @@
       "paisNasc": "IL",
       "dataMorte": "cerca de 72",
       "urlPost": "https://f1descatholica.blogspot.com/2024/12/liturgia-diaria-21-dez-sao-tome-apostolo.html",
-      "x": 690,
-      "y": 487.5
+      "x": 1078,
+      "y": 562.5
     },
     {
       "id": "115",
@@ -395,8 +515,8 @@
       "paisNasc": "IL",
       "dataMorte": "cerca de 74",
       "urlPost": "https://f1descatholica.blogspot.com/2025/09/21-set-s-mateus-apostolo-e-evangelista.html",
-      "x": 910,
-      "y": 562.5
+      "x": 1298,
+      "y": 487.5
     },
     {
       "id": "116",
@@ -407,8 +527,8 @@
       "paisNasc": "IL",
       "dataMorte": "cerca de 62",
       "urlPost": "https://f1descatholica.blogspot.com/2025/05/1-maio-ss-filipe-e-tiago-apostolos.html",
-      "x": -1483,
-      "y": 487.5
+      "x": -1095,
+      "y": 562.5
     },
     {
       "id": "117",
@@ -419,8 +539,8 @@
       "paisNasc": "IL",
       "dataMorte": "cerca de 70",
       "urlPost": "https://f1descatholica.blogspot.com/2026/10/28-out-s-simao-e-s-judas-tadeu-apostolos.html",
-      "x": 187,
-      "y": 487.5
+      "x": 575,
+      "y": 562.5
     },
     {
       "id": "118",
@@ -431,8 +551,8 @@
       "paisNasc": "IL",
       "dataMorte": "cerca de 65",
       "urlPost": "https://f1descatholica.blogspot.com/2026/10/28-out-s-simao-e-s-judas-tadeu-apostolos.html",
-      "x": -875,
-      "y": 487.5
+      "x": -487,
+      "y": 562.5
     },
     {
       "id": "228",
@@ -443,8 +563,8 @@
       "paisNasc": "CY",
       "dataMorte": "cerca de 61",
       "urlPost": "https://f1descatholica.blogspot.com/2025/06/11-junho-s-barnabe-apostolo.html",
-      "x": -1759,
-      "y": 562.5
+      "x": -1371,
+      "y": 487.5
     },
     {
       "id": "215",
@@ -455,8 +575,8 @@
       "localNasc": "1063",
       "dataMorte": "cerca de 63",
       "urlPost": "https://f1descatholica.blogspot.com/2025/07/s-maria-madalena-penitente.html",
-      "x": -1158,
-      "y": 562.5
+      "x": -770,
+      "y": 487.5
     },
     {
       "id": "218",
@@ -467,8 +587,8 @@
       "localNasc": "815",
       "dataMorte": "cerca de 10",
       "urlPost": "https://f1descatholica.blogspot.com/2025/07/26-julho-s-ana-mae-de-nossa-senhora.html",
-      "x": -498,
-      "y": 337.5
+      "x": -124,
+      "y": 412.5
     },
     {
       "id": "221",
@@ -479,8 +599,8 @@
       "localNasc": "309",
       "dataMorte": "cerca de 80",
       "urlPost": "https://f1descatholica.blogspot.com/2025/07/29-julho-s-marta-virgem.html",
-      "x": 1605,
-      "y": 487.5
+      "x": 1993,
+      "y": 562.5
     },
     {
       "id": "412",
@@ -491,8 +611,8 @@
       "localNasc": "1064",
       "dataMorte": "cerca de 97",
       "urlPost": "https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-24-jan-sao-timoteo.html",
-      "x": -395,
-      "y": 712.5
+      "x": 117,
+      "y": 637.5
     },
     {
       "id": "418",
@@ -503,8 +623,8 @@
       "paisNasc": "GR",
       "dataMorte": "cerca de 96",
       "urlPost": "https://f1descatholica.blogspot.com/2025/02/liturgia-diaria-06-fev-s-tito.html",
-      "x": -622,
-      "y": 637.5
+      "x": -110,
+      "y": 712.5
     },
     {
       "id": "424",
@@ -513,8 +633,8 @@
       "grupo": "pessoa",
       "ano": 1858,
       "ignorarMapa": true,
-      "x": 524,
-      "y": 637.5
+      "x": 1036,
+      "y": 712.5
     },
     {
       "id": "439",
@@ -524,7 +644,7 @@
       "ano": 1,
       "ignorarMapa": true,
       "urlPost": "https://f1descatholica.blogspot.com/2025/03/24-de-marco-sao-gabriel-arcanjo-o.html",
-      "x": -2284,
+      "x": -2270,
       "y": 412.5
     },
     {
@@ -535,7 +655,7 @@
       "ano": 1,
       "ignorarMapa": true,
       "urlPost": "https://f1descatholica.blogspot.com/2025/03/25-mar-anunciacao-de-nossa-senhora.html",
-      "x": -1882,
+      "x": -1868,
       "y": 337.5
     },
     {
@@ -545,8 +665,8 @@
       "grupo": "pessoa",
       "ano": 33,
       "ignorarMapa": true,
-      "x": 1085,
-      "y": 412.5
+      "x": 1459,
+      "y": 337.5
     },
     {
       "id": "453",
@@ -557,8 +677,8 @@
       "paisNasc": "IL",
       "dataMorte": "cerca de 68",
       "urlPost": "https://f1descatholica.blogspot.com/2025/04/25-de-abril-sao-marcos-evangelista.html",
-      "x": -124,
-      "y": 562.5
+      "x": 264,
+      "y": 487.5
     },
     {
       "id": "603",
@@ -568,7 +688,7 @@
       "ano": 1,
       "ignorarMapa": true,
       "urlPost": "https://f1descatholica.blogspot.com/2026/09/29-set-dedicacao-de-s-miguel-arcanjo.html",
-      "x": -1487,
+      "x": -1473,
       "y": 412.5
     },
     {
@@ -580,8 +700,8 @@
       "localNasc": "133",
       "dataMorte": "cerca de 36",
       "urlPost": "https://f1descatholica.blogspot.com/2025/12/26-dez-s-estevao-protomartir.html",
-      "x": 1529,
-      "y": 337.5
+      "x": 1903,
+      "y": 412.5
     },
     {
       "id": "631",
@@ -590,8 +710,8 @@
       "grupo": "pessoa",
       "ano": 352,
       "ignorarMapa": true,
-      "x": 129,
-      "y": 712.5
+      "x": 641,
+      "y": 637.5
     },
     {
       "id": "632",
@@ -601,8 +721,8 @@
       "ano": 32,
       "ignorarMapa": true,
       "urlPost": "https://f1descatholica.blogspot.com/2025/08/06-ago-transfiguracao-de-nosso-senhor.html",
-      "x": 613,
-      "y": 337.5
+      "x": 987,
+      "y": 412.5
     },
     {
       "id": "638",
@@ -611,8 +731,8 @@
       "grupo": "pessoa",
       "ano": 48,
       "ignorarMapa": true,
-      "x": 2242,
-      "y": 337.5
+      "x": 2616,
+      "y": 412.5
     },
     {
       "id": "639",
@@ -623,8 +743,8 @@
       "localNasc": "130",
       "dataMorte": "cerca de 10",
       "urlPost": "https://f1descatholica.blogspot.com/2025/08/16-ago-s-joaquim-confessor-pai-de-nossa.html",
-      "x": -278,
-      "y": 412.5
+      "x": 96,
+      "y": 337.5
     },
     {
       "id": "644",
@@ -634,8 +754,8 @@
       "ano": 48,
       "ignorarMapa": true,
       "urlPost": "https://f1descatholica.blogspot.com/2025/08/22-ago-imaculado-coracao-de-maria.html",
-      "x": 2630,
-      "y": 412.5
+      "x": -1909,
+      "y": 487.5
     },
     {
       "id": "680",
@@ -646,8 +766,8 @@
       "localNasc": "138",
       "dataMorte": "cerca de 84",
       "urlPost": "https://f1descatholica.blogspot.com/2026/10/18-out-s-lucas-evangelista.html",
-      "x": 1909,
-      "y": 562.5
+      "x": -1043,
+      "y": 637.5
     },
     {
       "id": "685",
@@ -657,8 +777,8 @@
       "ano": 1,
       "ignorarMapa": true,
       "urlPost": "https://f1descatholica.blogspot.com/2026/10/24-out-s-rafael-arcanjo.html",
-      "x": -1141,
-      "y": 337.5
+      "x": -767,
+      "y": 412.5
     },
     {
       "id": "718",
@@ -669,8 +789,8 @@
       "localNasc": "815",
       "dataMorte": "cerca de 4 a.C.",
       "urlPost": "https://f1descatholica.blogspot.com/2024/12/liturgia-diaria-28-dez-os-santos.html",
-      "x": -781,
-      "y": 412.5
+      "x": -407,
+      "y": 337.5
     },
     {
       "id": "73",
@@ -681,8 +801,8 @@
       "localNasc": "26",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-21-jan-santa-ines.html",
-      "x": -135,
-      "y": 1837.5
+      "x": 994,
+      "y": 1912.5
     },
     {
       "id": "72",
@@ -717,8 +837,8 @@
       "paisNasc": "EG",
       "dataMorte": "cerca de 341",
       "urlPost": "https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-15-jan-sao-paulo.html",
-      "x": -2455,
-      "y": 2287.5
+      "x": -963,
+      "y": 2362.5
     },
     {
       "id": "74",
@@ -729,8 +849,8 @@
       "localNasc": "1066",
       "dataMorte": "17 de janeiro de 356",
       "urlPost": "https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-17-jan-s-antao-abade.html",
-      "x": -1931,
-      "y": 2287.5
+      "x": -439,
+      "y": 2362.5
     },
     {
       "id": "64",
@@ -741,8 +861,8 @@
       "localNasc": "811",
       "dataMorte": "cerca de 387",
       "urlPost": "https://f1descatholica.blogspot.com/2026/05/405-santa-monica-viuva-modelo-de-esposa.html",
-      "x": -1417,
-      "y": 2512.5
+      "x": 173,
+      "y": 2437.5
     },
     {
       "id": "5",
@@ -753,8 +873,8 @@
       "localNasc": "811",
       "dataMorte": "28 de agosto de 430",
       "urlPost": "https://f1descatholica.blogspot.com/2025/08/28-ago-s-agostinho-bispo-confessor-e.html",
-      "x": 1008,
-      "y": 2512.5
+      "x": -851,
+      "y": 2587.5
     },
     {
       "id": "81",
@@ -777,8 +897,8 @@
       "localNasc": "139",
       "dataMorte": "cerca de 316",
       "urlPost": "https://f1descatholica.blogspot.com/2025/02/liturgia-diaria-03-fev.html",
-      "x": 1389,
-      "y": 2137.5
+      "x": -2228,
+      "y": 2362.5
     },
     {
       "id": "83",
@@ -873,8 +993,8 @@
       "localNasc": "26",
       "dataMorte": "cerca de 412",
       "urlPost": "https://f1descatholica.blogspot.com/2025/07/17-julho-santo-aleixo-confessor.html",
-      "x": 491,
-      "y": 2512.5
+      "x": 2081,
+      "y": 2437.5
     },
     {
       "id": "214",
@@ -909,8 +1029,8 @@
       "localNasc": "307",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2025/07/24-julho-santa-cristina-virgem-e-martir.html",
-      "x": -421,
-      "y": 1987.5
+      "x": 484,
+      "y": 2062.5
     },
     {
       "id": "219",
@@ -921,8 +1041,8 @@
       "localNasc": "308",
       "dataMorte": "cerca de 305",
       "urlPost": "https://f1descatholica.blogspot.com/2025/07/27-julho-s-pantaleao-martir.html",
-      "x": 2228,
-      "y": 1987.5
+      "x": -1501,
+      "y": 2212.5
     },
     {
       "id": "220",
@@ -981,8 +1101,8 @@
       "paisNasc": "IT",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2025/06/2-junho-feria-ss-marcelino-pedro-e.html",
-      "x": 1567,
-      "y": 1912.5
+      "x": -2700,
+      "y": 1987.5
     },
     {
       "id": "1146",
@@ -993,8 +1113,8 @@
       "paisNasc": "IT",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2025/06/2-junho-feria-ss-marcelino-pedro-e.html",
-      "x": 1976,
-      "y": 1837.5
+      "x": -2291,
+      "y": 2062.5
     },
     {
       "id": "1147",
@@ -1041,8 +1161,8 @@
       "localNasc": "1068",
       "dataMorte": "1 de janeiro de 379",
       "urlPost": "https://f1descatholica.blogspot.com/2025/06/14-junho-s-basilio-magno-bispo.html",
-      "x": 2455,
-      "y": 2362.5
+      "x": -1134,
+      "y": 2437.5
     },
     {
       "id": "230",
@@ -1053,7 +1173,7 @@
       "paisNasc": "IT",
       "dataMorte": "cerca de 303",
       "urlPost": "https://f1descatholica.blogspot.com/2026/06/15-jun-santos-vito-modesto-e-crescencia.html",
-      "x": 564,
+      "x": 1102,
       "y": 1687.5
     },
     {
@@ -1065,8 +1185,8 @@
       "paisNasc": "IT",
       "dataMorte": "cerca de 303",
       "urlPost": "https://f1descatholica.blogspot.com/2026/06/15-jun-santos-vito-modesto-e-crescencia.html",
-      "x": 791,
-      "y": 1762.5
+      "x": 585,
+      "y": 1687.5
     },
     {
       "id": "1150",
@@ -1077,8 +1197,8 @@
       "paisNasc": "IT",
       "dataMorte": "cerca de 303",
       "urlPost": "https://f1descatholica.blogspot.com/2026/06/15-jun-santos-vito-modesto-e-crescencia.html",
-      "x": 1060,
-      "y": 1687.5
+      "x": 854,
+      "y": 1762.5
     },
     {
       "id": "231",
@@ -1089,8 +1209,8 @@
       "localNasc": "1069",
       "dataMorte": "9 de junho de 373",
       "urlPost": "https://f1descatholica.blogspot.com/2025/06/18-junho-s-efrem-diacono-confessor-e.html",
-      "x": 2179,
-      "y": 2287.5
+      "x": -1410,
+      "y": 2512.5
     },
     {
       "id": "233",
@@ -1125,8 +1245,8 @@
       "localNasc": "1070",
       "dataMorte": "22 de junho de 431",
       "urlPost": "https://f1descatholica.blogspot.com/2026/06/22-junho-sao-paulino-de-nola-bispo-e.html",
-      "x": 1326,
-      "y": 2437.5
+      "x": -533,
+      "y": 2662.5
     },
     {
       "id": "237",
@@ -1137,8 +1257,8 @@
       "localNasc": "26",
       "dataMorte": "cerca de 362",
       "urlPost": "https://f1descatholica.blogspot.com/2025/06/26-junho-ss-joao-e-paulo-martires.html",
-      "x": -977,
-      "y": 2362.5
+      "x": 515,
+      "y": 2287.5
     },
     {
       "id": "1163",
@@ -1149,8 +1269,8 @@
       "localNasc": "26",
       "dataMorte": "cerca de 362",
       "urlPost": "https://f1descatholica.blogspot.com/2025/06/26-junho-ss-joao-e-paulo-martires.html",
-      "x": -526,
-      "y": 2287.5
+      "x": 966,
+      "y": 2362.5
     },
     {
       "id": "239",
@@ -1184,8 +1304,8 @@
       "localNasc": "500",
       "dataMorte": "cerca de 367",
       "urlPost": "https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-14-jan-santo-hilario.html",
-      "x": 921,
-      "y": 2287.5
+      "x": 2413,
+      "y": 2362.5
     },
     {
       "id": "402",
@@ -1207,8 +1327,8 @@
       "localNasc": "26",
       "dataMorte": "cerca de 309",
       "urlPost": "https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-16-jan-sao-marcelo-i.html",
-      "x": -526,
-      "y": 2137.5
+      "x": 973,
+      "y": 2212.5
     },
     {
       "id": "405",
@@ -1290,8 +1410,8 @@
       "localNasc": "503",
       "dataMorte": "22 de janeiro de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-22-jan-ss-vicente-e.html",
-      "x": 176,
-      "y": 1912.5
+      "x": 1305,
+      "y": 1837.5
     },
     {
       "id": "411",
@@ -1301,8 +1421,8 @@
       "ano": 304,
       "localNasc": "26",
       "dataMorte": "cerca de 304",
-      "x": 536,
-      "y": 1837.5
+      "x": 1665,
+      "y": 1912.5
     },
     {
       "id": "413",
@@ -1325,8 +1445,8 @@
       "localNasc": "138",
       "dataMorte": "14 de setembro de 407",
       "urlPost": "https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-27-jan-sao-joao.html",
-      "x": 194,
-      "y": 2437.5
+      "x": 1784,
+      "y": 2512.5
     },
     {
       "id": "416",
@@ -1349,8 +1469,8 @@
       "localNasc": "1068",
       "dataMorte": "cerca de 311",
       "urlPost": "https://f1descatholica.blogspot.com/2026/02/6-fev-s-doroteia-virgem-e-martir.html",
-      "x": -37,
-      "y": 2137.5
+      "x": 1462,
+      "y": 2212.5
     },
     {
       "id": "422",
@@ -1361,8 +1481,8 @@
       "localNasc": "510",
       "dataMorte": "27 de junho de 444",
       "urlPost": "https://f1descatholica.blogspot.com/2026/02/9-fev-s-cirilo-de-alexandria.html",
-      "x": 1721,
-      "y": 2512.5
+      "x": -138,
+      "y": 2587.5
     },
     {
       "id": "423",
@@ -1456,8 +1576,8 @@
       "localNasc": "139",
       "dataMorte": "cerca de 320",
       "urlPost": "https://f1descatholica.blogspot.com/2025/03/liturgia-diaria-10-mar-segunda-feira-da.html",
-      "x": 1686,
-      "y": 2212.5
+      "x": -1931,
+      "y": 2287.5
     },
     {
       "id": "437",
@@ -1468,8 +1588,8 @@
       "paisNasc": "GB",
       "dataMorte": "cerca de 461",
       "urlPost": "https://f1descatholica.blogspot.com/2025/03/17-marco-s-patricio-bispo-e-confessor-o.html",
-      "x": 2427,
-      "y": 2512.5
+      "x": 568,
+      "y": 2587.5
     },
     {
       "id": "438",
@@ -1480,8 +1600,8 @@
       "localNasc": "133",
       "dataMorte": "18 de março de 386",
       "urlPost": "https://f1descatholica.blogspot.com/2025/03/18-mar-s-cirilo-de-jerusalem.html",
-      "x": -1742,
-      "y": 2437.5
+      "x": -152,
+      "y": 2512.5
     },
     {
       "id": "445",
@@ -1492,8 +1612,8 @@
       "paisNasc": "IT",
       "dataMorte": "10 de novembro de 461",
       "urlPost": "https://f1descatholica.blogspot.com/2025/11/11abr-s-leao-i-magno-papa-confessor-e.html",
-      "x": 0,
-      "y": 2587.5
+      "x": 844,
+      "y": 2662.5
     },
     {
       "id": "447",
@@ -1588,8 +1708,8 @@
       "localNasc": "26",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2026/04/26-abril-ss-cleto-e-marcelino-papas-e.html",
-      "x": 875,
-      "y": 1912.5
+      "x": 2004,
+      "y": 1837.5
     },
     {
       "id": "457",
@@ -1612,8 +1732,8 @@
       "localNasc": "510",
       "dataMorte": "2 de maio de 373",
       "urlPost": "https://f1descatholica.blogspot.com/2025/05/02-maio-s-atanasio-bispo-confessor-e.html",
-      "x": 1938,
-      "y": 2362.5
+      "x": -1651,
+      "y": 2437.5
     },
     {
       "id": "604",
@@ -1624,8 +1744,8 @@
       "localNasc": "1075",
       "dataMorte": "25 de janeiro de 390",
       "urlPost": "https://f1descatholica.blogspot.com/2025/05/09-maio-sao-gregorio-nazianzeno-bispo.html",
-      "x": -1092,
-      "y": 2437.5
+      "x": 498,
+      "y": 2512.5
     },
     {
       "id": "606",
@@ -1636,8 +1756,8 @@
       "localNasc": "26",
       "dataMorte": "cerca de 362",
       "urlPost": "https://f1descatholica.blogspot.com/2026/05/10-maio-s-gordiano-e-s-epimaco-martires.html",
-      "x": -1330,
-      "y": 2287.5
+      "x": 162,
+      "y": 2362.5
     },
     {
       "id": "1169",
@@ -1696,8 +1816,8 @@
       "localNasc": "1140",
       "dataMorte": "12 de maio de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2025/05/12-maio-ss-nereu-aquileu-domitila-e.html",
-      "x": 1200,
-      "y": 1837.5
+      "x": 2329,
+      "y": 1912.5
     },
     {
       "id": "613",
@@ -1776,7 +1896,7 @@
       "localNasc": "26",
       "dataMorte": "cerca de 303",
       "urlPost": "https://f1descatholica.blogspot.com/2025/08/08-ago-ss-ciriaco-largo-e-esmaragdo.html",
-      "x": -2308,
+      "x": -2343,
       "y": 1837.5
     },
     {
@@ -1787,7 +1907,7 @@
       "ano": 303,
       "localNasc": "26",
       "dataMorte": "cerca de 303",
-      "x": -2074,
+      "x": -2109,
       "y": 1912.5
     },
     {
@@ -1798,7 +1918,7 @@
       "ano": 303,
       "localNasc": "26",
       "dataMorte": "cerca de 303",
-      "x": -1826,
+      "x": -1861,
       "y": 1837.5
     },
     {
@@ -1858,8 +1978,8 @@
       "localNasc": "1084",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2025/08/13-ago-ss-hipolito-e-cassiano-martires.html",
-      "x": -96,
-      "y": 2062.5
+      "x": 809,
+      "y": 1987.5
     },
     {
       "id": "641",
@@ -1894,7 +2014,7 @@
       "paisNasc": "IT",
       "dataMorte": "cerca de 303",
       "urlPost": "https://f1descatholica.blogspot.com/2026/08/1-setembro-os-doze-santos-irmaos.html",
-      "x": -879,
+      "x": -914,
       "y": 1912.5
     },
     {
@@ -1906,8 +2026,8 @@
       "localNasc": "308",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2026/09/9-setembro-sao-gorgonio-martir.html",
-      "x": 229,
-      "y": 1987.5
+      "x": 1134,
+      "y": 2062.5
     },
     {
       "id": "657",
@@ -1966,8 +2086,8 @@
       "localNasc": "145",
       "dataMorte": "cerca de 305",
       "urlPost": "https://f1descatholica.blogspot.com/2025/09/19-set-s-januario-bispo-e-seus.html",
-      "x": 2553,
-      "y": 2062.5
+      "x": -1176,
+      "y": 2137.5
     },
     {
       "id": "661",
@@ -2014,8 +2134,8 @@
       "localNasc": "138",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2026/09/santos-cipriano-e-justina-martires.html",
-      "x": 1012,
-      "y": 1987.5
+      "x": 1917,
+      "y": 2062.5
     },
     {
       "id": "1177",
@@ -2026,8 +2146,8 @@
       "localNasc": "138",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2026/09/santos-cipriano-e-justina-martires.html",
-      "x": 575,
-      "y": 2062.5
+      "x": 1480,
+      "y": 1987.5
     },
     {
       "id": "666",
@@ -2062,8 +2182,8 @@
       "localNasc": "812",
       "dataMorte": "30 de setembro de 420",
       "urlPost": "https://f1descatholica.blogspot.com/2026/09/30-set-s-jeronimo-presbitero-confessor.html",
-      "x": 739,
-      "y": 2437.5
+      "x": 2329,
+      "y": 2512.5
     },
     {
       "id": "674",
@@ -2122,8 +2242,8 @@
       "localNasc": "1081",
       "dataMorte": "cerca de 371",
       "urlPost": "https://f1descatholica.blogspot.com/2026/10/21-out-s-hilario-abade.html",
-      "x": 1260,
-      "y": 2362.5
+      "x": -2329,
+      "y": 2437.5
     },
     {
       "id": "684",
@@ -2133,8 +2253,8 @@
       "ano": 383,
       "paisNasc": "GB",
       "dataMorte": "cerca de 383",
-      "x": -2385,
-      "y": 2437.5
+      "x": -795,
+      "y": 2512.5
     },
     {
       "id": "686",
@@ -2181,8 +2301,8 @@
       "localNasc": "26",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2026/11/08-nov-ss-quatro-coroados-martires.html",
-      "x": 1414,
-      "y": 2062.5
+      "x": -2315,
+      "y": 2137.5
     },
     {
       "id": "691",
@@ -2193,8 +2313,8 @@
       "paisNasc": "TR",
       "dataMorte": "cerca de 306",
       "urlPost": "https://f1descatholica.blogspot.com/2026/11/sao-teodoro-martir-9-de-novembro.html",
-      "x": -1438,
-      "y": 2212.5
+      "x": 61,
+      "y": 2137.5
     },
     {
       "id": "693",
@@ -2205,8 +2325,8 @@
       "localNasc": "1082",
       "dataMorte": "8 de novembro de 397",
       "urlPost": "https://f1descatholica.blogspot.com/2026/11/11-nov-s-martinho-de-tours-bispo-e.html",
-      "x": -442,
-      "y": 2437.5
+      "x": 1148,
+      "y": 2512.5
     },
     {
       "id": "699",
@@ -2265,8 +2385,8 @@
       "paisNasc": "IT",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2026/11/chrysogono-mart-24-nov.html",
-      "x": 1732,
-      "y": 1987.5
+      "x": -1997,
+      "y": 2212.5
     },
     {
       "id": "705",
@@ -2277,8 +2397,8 @@
       "localNasc": "510",
       "dataMorte": "cerca de 305",
       "urlPost": "https://f1descatholica.blogspot.com/2026/11/25-nov-s-catarina-de-alexandria-virgem.html",
-      "x": -2039,
-      "y": 2212.5
+      "x": -540,
+      "y": 2137.5
     },
     {
       "id": "707",
@@ -2289,8 +2409,8 @@
       "localNasc": "510",
       "dataMorte": "25 de novembro de 311",
       "urlPost": "https://f1descatholica.blogspot.com/2026/11/pedro-de-alexandria-bispo-e-marter-26.html",
-      "x": 788,
-      "y": 2137.5
+      "x": 2287,
+      "y": 2212.5
     },
     {
       "id": "708",
@@ -2313,8 +2433,8 @@
       "localNasc": "26",
       "dataMorte": "cerca de 363",
       "urlPost": "https://f1descatholica.blogspot.com/2026/12/02-dez-s-bibiana-virgem-e-martir.html",
-      "x": 201,
-      "y": 2287.5
+      "x": 1693,
+      "y": 2362.5
     },
     {
       "id": "710",
@@ -2325,8 +2445,8 @@
       "localNasc": "1084",
       "dataMorte": "cerca de 450",
       "urlPost": "https://f1descatholica.blogspot.com/2024/12/liturgia-diaria-04-dez-s-pedro.html",
-      "x": 2116,
-      "y": 2437.5
+      "x": 257,
+      "y": 2662.5
     },
     {
       "id": "712",
@@ -2337,8 +2457,8 @@
       "localNasc": "1085",
       "dataMorte": "cerca de 343",
       "urlPost": "https://f1descatholica.blogspot.com/2024/12/liturgia-diaria-06-dez-s-nicolau-bispo.html",
-      "x": -2165,
-      "y": 2362.5
+      "x": -673,
+      "y": 2287.5
     },
     {
       "id": "713",
@@ -2349,8 +2469,8 @@
       "localNasc": "1086",
       "dataMorte": "4 de abril de 397",
       "urlPost": "https://f1descatholica.blogspot.com/2024/12/liturgia-diaria-07-dez-s-ambrosio-bispo.html",
-      "x": -117,
-      "y": 2512.5
+      "x": 1473,
+      "y": 2437.5
     },
     {
       "id": "714",
@@ -2361,8 +2481,8 @@
       "paisNasc": "TN",
       "dataMorte": "10 de janeiro de 314",
       "urlPost": "https://f1descatholica.blogspot.com/2024/12/liturgia-diaria-10-dez-s-melquiades.html",
-      "x": 1141,
-      "y": 2212.5
+      "x": -2476,
+      "y": 2287.5
     },
     {
       "id": "715",
@@ -2373,8 +2493,8 @@
       "paisNasc": "ES",
       "dataMorte": "11 de dezembro de 384",
       "urlPost": "https://f1descatholica.blogspot.com/2024/12/liturgia-diaria-11-dez-s-damaso-i-papa.html",
-      "x": -2081,
-      "y": 2512.5
+      "x": -491,
+      "y": 2437.5
     },
     {
       "id": "716",
@@ -2385,8 +2505,8 @@
       "localNasc": "1087",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2024/12/liturgia-diaria-13-dezembro-santa-luzia.html",
-      "x": 1980,
-      "y": 2062.5
+      "x": -1749,
+      "y": 2137.5
     },
     {
       "id": "717",
@@ -2397,8 +2517,8 @@
       "localNasc": "1088",
       "dataMorte": "1 de agosto de 371",
       "urlPost": "https://f1descatholica.blogspot.com/2024/12/liturgia-diaria-16122024-comemoracao-de.html",
-      "x": 1599,
-      "y": 2287.5
+      "x": -1990,
+      "y": 2512.5
     },
     {
       "id": "720",
@@ -2409,8 +2529,8 @@
       "localNasc": "26",
       "dataMorte": "31 de dezembro de 335",
       "urlPost": "https://f1descatholica.blogspot.com/2024/12/liturgia-diaria-31-dez-vii-dia-da.html",
-      "x": 2032,
-      "y": 2137.5
+      "x": -1585,
+      "y": 2362.5
     },
     {
       "id": "721",
@@ -2421,8 +2541,8 @@
       "paisNasc": "FR",
       "dataMorte": "cerca de 397",
       "urlPost": "https://f1descatholica.blogspot.com/2025/07/23-julho-sao-liborio-bispo-e-confessor.html",
-      "x": -760,
-      "y": 2512.5
+      "x": 830,
+      "y": 2437.5
     },
     {
       "id": "1054",
@@ -2445,8 +2565,8 @@
       "localNasc": "26",
       "dataMorte": "7 de outubro de 336",
       "urlPost": "https://f1descatholica.blogspot.com/2026/10/7-out-sao-marcos-i-papa-e-confessor.html",
-      "x": 2336,
-      "y": 2212.5
+      "x": -1281,
+      "y": 2287.5
     },
     {
       "id": "1056",
@@ -2457,8 +2577,8 @@
       "paisNasc": "SY",
       "dataMorte": "cerca de 303",
       "urlPost": "https://f1descatholica.blogspot.com/2026/10/santos-sergio-baco-marcelo-e-apuleio.html",
-      "x": -561,
-      "y": 1837.5
+      "x": 568,
+      "y": 1912.5
     },
     {
       "id": "1057",
@@ -2469,8 +2589,8 @@
       "paisNasc": "SY",
       "dataMorte": "cerca de 303",
       "urlPost": "https://f1descatholica.blogspot.com/2026/10/santos-sergio-baco-marcelo-e-apuleio.html",
-      "x": -341,
-      "y": 1912.5
+      "x": 788,
+      "y": 1837.5
     },
     {
       "id": "1058",
@@ -3985,8 +4105,8 @@
       "categoria": "fundadora",
       "label": "Ordem Franciscana",
       "grupo": "instituicao",
-      "x": 1910,
-      "y": 4312.5
+      "x": 2298,
+      "y": 4237.5
     },
     {
       "id": "24",
@@ -3994,8 +4114,8 @@
       "categoria": "fundadora",
       "label": "Ordem Dominicana",
       "grupo": "instituicao",
-      "x": 379,
-      "y": 4312.5
+      "x": 767,
+      "y": 4237.5
     },
     {
       "id": "25",
@@ -4003,8 +4123,8 @@
       "categoria": "fundadora",
       "label": "Companhia de Jesus",
       "grupo": "instituicao",
-      "x": 767,
-      "y": 4237.5
+      "x": 1155,
+      "y": 4312.5
     },
     {
       "id": "62",
@@ -4039,7 +4159,7 @@
       "categoria": "fundadora",
       "label": "Ordem Agostiniana",
       "grupo": "instituicao",
-      "x": 2298,
+      "x": 82,
       "y": 4237.5
     },
     {
@@ -4066,8 +4186,8 @@
       "categoria": "fundadora",
       "label": "Ordem Trinitária",
       "grupo": "instituicao",
-      "x": 1155,
-      "y": 4312.5
+      "x": 1543,
+      "y": 4237.5
     },
     {
       "id": "854",
@@ -4075,8 +4195,8 @@
       "categoria": "fundadora",
       "label": "Ordem Mercedária",
       "grupo": "instituicao",
-      "x": 1529,
-      "y": 4237.5
+      "x": 1917,
+      "y": 4312.5
     },
     {
       "id": "855",
@@ -4120,8 +4240,8 @@
       "categoria": "fundadora",
       "label": "Lassalistas",
       "grupo": "instituicao",
-      "x": 40,
-      "y": 4237.5
+      "x": 428,
+      "y": 4312.5
     },
     {
       "id": "860",
@@ -4138,7 +4258,7 @@
       "categoria": "fundadora",
       "label": "Camilianos",
       "grupo": "instituicao",
-      "x": 407,
+      "x": 1323,
       "y": 4462.5
     },
     {
@@ -4147,7 +4267,7 @@
       "categoria": "fundadora",
       "label": "Hospitaleiros",
       "grupo": "instituicao",
-      "x": -652,
+      "x": 264,
       "y": 4387.5
     },
     {
@@ -4156,8 +4276,8 @@
       "categoria": "fundadora",
       "label": "Barnabitas",
       "grupo": "instituicao",
-      "x": -1767,
-      "y": 4462.5
+      "x": -1281,
+      "y": 4387.5
     },
     {
       "id": "864",
@@ -4165,8 +4285,8 @@
       "categoria": "fundadora",
       "label": "Escolápios",
       "grupo": "instituicao",
-      "x": -2389,
-      "y": 4462.5
+      "x": -1903,
+      "y": 4387.5
     },
     {
       "id": "865",
@@ -4174,7 +4294,7 @@
       "categoria": "fundadora",
       "label": "Visitandinas",
       "grupo": "instituicao",
-      "x": 1515,
+      "x": 2431,
       "y": 4387.5
     },
     {
@@ -4183,8 +4303,8 @@
       "categoria": "fundadora",
       "label": "Ordem Cartuxa",
       "grupo": "instituicao",
-      "x": -2078,
-      "y": 4387.5
+      "x": -1592,
+      "y": 4462.5
     },
     {
       "id": "867",
@@ -4192,8 +4312,8 @@
       "categoria": "fundadora",
       "label": "Premonstratenses",
       "grupo": "instituicao",
-      "x": -1435,
-      "y": 4387.5
+      "x": -949,
+      "y": 4462.5
     },
     {
       "id": "32",
@@ -4201,7 +4321,7 @@
       "categoria": "fundadora",
       "label": "Suma Teológica",
       "grupo": "documento",
-      "x": 725,
+      "x": 1641,
       "y": 4387.5
     },
     {
@@ -4210,7 +4330,7 @@
       "categoria": "fundadora",
       "label": "Exercícios Espirituais",
       "grupo": "documento",
-      "x": 1127,
+      "x": 2043,
       "y": 4462.5
     },
     {
@@ -4219,7 +4339,7 @@
       "categoria": "fundadora",
       "label": "Mística Cristã",
       "grupo": "ideia",
-      "x": 89,
+      "x": 1005,
       "y": 4387.5
     },
     {
@@ -4228,7 +4348,7 @@
       "categoria": "fundadora",
       "label": "Regra de São Bento",
       "grupo": "documento",
-      "x": -285,
+      "x": 631,
       "y": 4462.5
     },
     {
@@ -4237,8 +4357,8 @@
       "categoria": "fundadora",
       "label": "Regra de Santo Agostinho",
       "grupo": "documento",
-      "x": 1917,
-      "y": 4462.5
+      "x": -2721,
+      "y": 4387.5
     },
     {
       "id": "902",
@@ -4246,8 +4366,8 @@
       "categoria": "fundadora",
       "label": "Regra de São Basílio",
       "grupo": "documento",
-      "x": 2749,
-      "y": 4462.5
+      "x": -547,
+      "y": 4387.5
     },
     {
       "id": "903",
@@ -4255,8 +4375,8 @@
       "categoria": "fundadora",
       "label": "Castelo Interior",
       "grupo": "documento",
-      "x": 2347,
-      "y": 4387.5
+      "x": 2777,
+      "y": 4462.5
     },
     {
       "id": "904",
@@ -4264,8 +4384,8 @@
       "categoria": "fundadora",
       "label": "Noite Escura da Alma",
       "grupo": "documento",
-      "x": -2749,
-      "y": 4387.5
+      "x": -2263,
+      "y": 4462.5
     },
     {
       "id": "905",
@@ -4273,7 +4393,7 @@
       "categoria": "fundadora",
       "label": "História de uma Alma",
       "grupo": "documento",
-      "x": -1033,
+      "x": -117,
       "y": 4462.5
     },
     {
@@ -4282,8 +4402,8 @@
       "categoria": "fundadora",
       "label": "Introdução à Vida Devota",
       "grupo": "documento",
-      "x": 1984,
-      "y": 4537.5
+      "x": 2372,
+      "y": 4612.5
     },
     {
       "id": "907",
@@ -4291,7 +4411,7 @@
       "categoria": "fundadora",
       "label": "O Diálogo",
       "grupo": "documento",
-      "x": -1103,
+      "x": -439,
       "y": 4612.5
     },
     {
@@ -4300,7 +4420,7 @@
       "categoria": "fundadora",
       "label": "As Glórias de Maria",
       "grupo": "documento",
-      "x": 355,
+      "x": 1019,
       "y": 4537.5
     },
     {
@@ -4309,8 +4429,8 @@
       "categoria": "fundadora",
       "label": "Cântico das Criaturas",
       "grupo": "documento",
-      "x": 2449,
-      "y": 4612.5
+      "x": 2837,
+      "y": 4537.5
     },
     {
       "id": "910",
@@ -4318,7 +4438,7 @@
       "categoria": "fundadora",
       "label": "Confissões",
       "grupo": "documento",
-      "x": 2816,
+      "x": -3190,
       "y": 4537.5
     },
     {
@@ -4327,7 +4447,7 @@
       "categoria": "fundadora",
       "label": "A Cidade de Deus",
       "grupo": "documento",
-      "x": 3148,
+      "x": -2858,
       "y": 4612.5
     },
     {
@@ -4336,8 +4456,8 @@
       "categoria": "fundadora",
       "label": "A Vulgata",
       "grupo": "documento",
-      "x": 1257,
-      "y": 4537.5
+      "x": 3197,
+      "y": 4612.5
     },
     {
       "id": "913",
@@ -4345,7 +4465,7 @@
       "categoria": "fundadora",
       "label": "Contra as Heresias",
       "grupo": "documento",
-      "x": -54,
+      "x": 610,
       "y": 4612.5
     },
     {
@@ -4354,7 +4474,7 @@
       "categoria": "fundadora",
       "label": "Itinerário da Mente para Deus",
       "grupo": "documento",
-      "x": 841,
+      "x": 1505,
       "y": 4612.5
     },
     {
@@ -4363,7 +4483,7 @@
       "categoria": "fundadora",
       "label": "Proslogion",
       "grupo": "documento",
-      "x": -2358,
+      "x": -1694,
       "y": 4537.5
     },
     {
@@ -4372,8 +4492,8 @@
       "categoria": "fundadora",
       "label": "Regra Pastoral",
       "grupo": "documento",
-      "x": 1568,
-      "y": 4612.5
+      "x": 1956,
+      "y": 4537.5
     },
     {
       "id": "917",
@@ -4381,7 +4501,7 @@
       "categoria": "fundadora",
       "label": "História Eclesiástica",
       "grupo": "documento",
-      "x": -2725,
+      "x": -2061,
       "y": 4612.5
     },
     {
@@ -4394,8 +4514,8 @@
       "iso": "IT",
       "lat": 41.9028,
       "lng": 12.4964,
-      "x": -596,
-      "y": 4837.5
+      "x": -998,
+      "y": 6862.5
     },
     {
       "id": "130",
@@ -4407,8 +4527,8 @@
       "iso": "IL",
       "lat": 32.7019,
       "lng": 35.3033,
-      "x": 229,
-      "y": 5137.5
+      "x": 977,
+      "y": 4837.5
     },
     {
       "id": "131",
@@ -4418,8 +4538,8 @@
       "grupo": "localizacao",
       "pais": "Jordânia",
       "iso": "JO",
-      "x": 935,
-      "y": 5137.5
+      "x": 1711,
+      "y": 4837.5
     },
     {
       "id": "132",
@@ -4429,8 +4549,8 @@
       "grupo": "localizacao",
       "pais": "Turquia",
       "iso": "TR",
-      "x": -2085,
-      "y": 5137.5
+      "x": -1627,
+      "y": 4912.5
     },
     {
       "id": "133",
@@ -4442,8 +4562,8 @@
       "iso": "IL",
       "lat": 31.7683,
       "lng": 35.2137,
-      "x": -963,
-      "y": 4912.5
+      "x": -215,
+      "y": 6862.5
     },
     {
       "id": "134",
@@ -4454,7 +4574,7 @@
       "pais": "Israel",
       "iso": "IL",
       "x": 1323,
-      "y": 5212.5
+      "y": 4912.5
     },
     {
       "id": "135",
@@ -4464,8 +4584,8 @@
       "grupo": "localizacao",
       "pais": "Egito",
       "iso": "EG",
-      "x": -2445,
-      "y": 5212.5
+      "x": 313,
+      "y": 4837.5
     },
     {
       "id": "136",
@@ -4475,8 +4595,8 @@
       "grupo": "localizacao",
       "pais": "Itália",
       "iso": "IT",
-      "x": -2127,
-      "y": 4837.5
+      "x": 159,
+      "y": 6787.5
     },
     {
       "id": "137",
@@ -4486,8 +4606,8 @@
       "grupo": "localizacao",
       "pais": "Argélia",
       "iso": "DZ",
-      "x": 1676,
-      "y": 5137.5
+      "x": -2826,
+      "y": 4837.5
     },
     {
       "id": "138",
@@ -4499,8 +4619,8 @@
       "iso": "TR",
       "lat": 36.2021,
       "lng": 36.1606,
-      "x": -159,
-      "y": 5212.5
+      "x": -893,
+      "y": 4912.5
     },
     {
       "id": "139",
@@ -4512,8 +4632,8 @@
       "iso": "TR",
       "lat": 39.7505,
       "lng": 37.015,
-      "x": 2228,
-      "y": 4837.5
+      "x": -2106,
+      "y": 6787.5
     },
     {
       "id": "140",
@@ -4525,8 +4645,8 @@
       "iso": "IT",
       "lat": 37.5079,
       "lng": 15.0873,
-      "x": 1127,
-      "y": 4912.5
+      "x": -1351,
+      "y": 6787.5
     },
     {
       "id": "141",
@@ -4536,8 +4656,8 @@
       "grupo": "localizacao",
       "pais": "Itália",
       "iso": "IT",
-      "x": -1330,
-      "y": 5137.5
+      "x": -2036,
+      "y": 4837.5
     },
     {
       "id": "142",
@@ -4547,8 +4667,8 @@
       "grupo": "localizacao",
       "pais": "França",
       "iso": "FR",
-      "x": -561,
-      "y": 5137.5
+      "x": -491,
+      "y": 4837.5
     },
     {
       "id": "143",
@@ -4560,8 +4680,8 @@
       "iso": "IT",
       "lat": 43.0707,
       "lng": 12.6196,
-      "x": -928,
-      "y": 5212.5
+      "x": -1274,
+      "y": 4837.5
     },
     {
       "id": "144",
@@ -4571,8 +4691,8 @@
       "grupo": "localizacao",
       "pais": "Itália",
       "iso": "IT",
-      "x": 1501,
-      "y": 4837.5
+      "x": 2235,
+      "y": 6787.5
     },
     {
       "id": "145",
@@ -4584,8 +4704,8 @@
       "iso": "IT",
       "lat": 40.8518,
       "lng": 14.2681,
-      "x": -243,
-      "y": 4912.5
+      "x": -1725,
+      "y": 6862.5
     },
     {
       "id": "146",
@@ -4595,8 +4715,8 @@
       "grupo": "localizacao",
       "pais": "Itália",
       "iso": "IT",
-      "x": 1861,
-      "y": 4912.5
+      "x": 1875,
+      "y": 6862.5
     },
     {
       "id": "147",
@@ -4608,8 +4728,8 @@
       "iso": "IT",
       "lat": 42.7186,
       "lng": 13.0131,
-      "x": 2403,
-      "y": 5137.5
+      "x": 2473,
+      "y": 4837.5
     },
     {
       "id": "148",
@@ -4619,8 +4739,8 @@
       "grupo": "localizacao",
       "pais": "Índia",
       "iso": "IN",
-      "x": 561,
-      "y": 5212.5
+      "x": 645,
+      "y": 4912.5
     },
     {
       "id": "149",
@@ -4632,8 +4752,8 @@
       "iso": "ES",
       "lat": 40.6565,
       "lng": -4.6818,
-      "x": 2043,
-      "y": 5212.5
+      "x": 2113,
+      "y": 4912.5
     },
     {
       "id": "150",
@@ -4644,7 +4764,7 @@
       "pais": "Espanha",
       "iso": "ES",
       "x": -2840,
-      "y": 4837.5
+      "y": 6787.5
     },
     {
       "id": "151",
@@ -4654,8 +4774,8 @@
       "grupo": "localizacao",
       "pais": "Suíça",
       "iso": "CH",
-      "x": 2763,
-      "y": 5212.5
+      "x": 2833,
+      "y": 4912.5
     },
     {
       "id": "152",
@@ -4665,8 +4785,8 @@
       "grupo": "localizacao",
       "pais": "França",
       "iso": "FR",
-      "x": -2784,
-      "y": 5137.5
+      "x": -2777,
+      "y": 4987.5
     },
     {
       "id": "153",
@@ -4676,8 +4796,8 @@
       "grupo": "localizacao",
       "pais": "Itália",
       "iso": "IT",
-      "x": -1732,
-      "y": 5212.5
+      "x": -1599,
+      "y": 5062.5
     },
     {
       "id": "154",
@@ -4687,8 +4807,8 @@
       "grupo": "localizacao",
       "pais": "França",
       "iso": "FR",
-      "x": -1578,
-      "y": 5362.5
+      "x": -1239,
+      "y": 4987.5
     },
     {
       "id": "155",
@@ -4699,7 +4819,7 @@
       "pais": "Grécia",
       "iso": "GR",
       "x": -2480,
-      "y": 4912.5
+      "y": 6862.5
     },
     {
       "id": "156",
@@ -4710,7 +4830,7 @@
       "pais": "Espanha",
       "iso": "ES",
       "x": 2721,
-      "y": 4912.5
+      "y": 6862.5
     },
     {
       "id": "157",
@@ -4720,8 +4840,8 @@
       "grupo": "localizacao",
       "pais": "Turquia",
       "iso": "TR",
-      "x": 159,
-      "y": 4837.5
+      "x": 1487,
+      "y": 6787.5
     },
     {
       "id": "158",
@@ -4731,8 +4851,8 @@
       "grupo": "localizacao",
       "pais": "Armênia",
       "iso": "AM",
-      "x": 816,
-      "y": 4837.5
+      "x": 1148,
+      "y": 6862.5
     },
     {
       "id": "159",
@@ -4742,8 +4862,8 @@
       "grupo": "localizacao",
       "pais": "Índia",
       "iso": "IN",
-      "x": 701,
-      "y": 5362.5
+      "x": 1414,
+      "y": 5062.5
     },
     {
       "id": "160",
@@ -4753,8 +4873,8 @@
       "grupo": "localizacao",
       "pais": "Etiópia",
       "iso": "ET",
-      "x": 1005,
-      "y": 5287.5
+      "x": 1966,
+      "y": 5062.5
     },
     {
       "id": "161",
@@ -4764,8 +4884,8 @@
       "grupo": "localizacao",
       "pais": "Irã",
       "iso": "IR",
-      "x": 533,
-      "y": 4912.5
+      "x": 491,
+      "y": 6862.5
     },
     {
       "id": "300",
@@ -4777,8 +4897,8 @@
       "iso": "IT",
       "lat": 45.4642,
       "lng": 9.19,
-      "x": -816,
-      "y": 5362.5
+      "x": 285,
+      "y": 4987.5
     },
     {
       "id": "301",
@@ -4788,8 +4908,8 @@
       "grupo": "localizacao",
       "pais": "Chéquia",
       "iso": "CZ",
-      "x": -449,
-      "y": 5287.5
+      "x": -82,
+      "y": 5062.5
     },
     {
       "id": "302",
@@ -4799,8 +4919,8 @@
       "grupo": "localizacao",
       "pais": "Hungria",
       "iso": "HU",
-      "x": 1253,
-      "y": 5362.5
+      "x": 1718,
+      "y": 4987.5
     },
     {
       "id": "303",
@@ -4810,8 +4930,8 @@
       "grupo": "localizacao",
       "pais": "Itália",
       "iso": "IT",
-      "x": 1592,
-      "y": 5287.5
+      "x": 2305,
+      "y": 4987.5
     },
     {
       "id": "304",
@@ -4821,8 +4941,8 @@
       "grupo": "localizacao",
       "pais": "França",
       "iso": "FR",
-      "x": -89,
-      "y": 5362.5
+      "x": 624,
+      "y": 5062.5
     },
     {
       "id": "305",
@@ -4832,8 +4952,8 @@
       "grupo": "localizacao",
       "pais": "Alemanha",
       "iso": "DE",
-      "x": -1190,
-      "y": 5287.5
+      "x": -477,
+      "y": 4987.5
     },
     {
       "id": "306",
@@ -4843,8 +4963,8 @@
       "grupo": "localizacao",
       "pais": "Itália",
       "iso": "IT",
-      "x": -2326,
-      "y": 5362.5
+      "x": -1959,
+      "y": 4987.5
     },
     {
       "id": "307",
@@ -4856,8 +4976,8 @@
       "iso": "IT",
       "lat": 42.645,
       "lng": 11.9861,
-      "x": -1767,
-      "y": 4912.5
+      "x": 837,
+      "y": 6787.5
     },
     {
       "id": "308",
@@ -4869,8 +4989,8 @@
       "iso": "TR",
       "lat": 40.7654,
       "lng": 29.9406,
-      "x": -1372,
-      "y": 4837.5
+      "x": -624,
+      "y": 6787.5
     },
     {
       "id": "309",
@@ -4882,8 +5002,8 @@
       "iso": "PS",
       "lat": 31.7708,
       "lng": 35.2608,
-      "x": 2015,
-      "y": 5362.5
+      "x": 2728,
+      "y": 5062.5
     },
     {
       "id": "310",
@@ -4895,8 +5015,8 @@
       "iso": "IT",
       "lat": 44.4184,
       "lng": 12.2035,
-      "x": 26,
-      "y": 5062.5
+      "x": -1732,
+      "y": 6937.5
     },
     {
       "id": "311",
@@ -4906,8 +5026,8 @@
       "grupo": "localizacao",
       "pais": "Alemanha",
       "iso": "DE",
-      "x": -1952,
-      "y": 5287.5
+      "x": -865,
+      "y": 5062.5
     },
     {
       "id": "312",
@@ -4917,8 +5037,8 @@
       "grupo": "localizacao",
       "pais": "Alemanha",
       "iso": "DE",
-      "x": 299,
-      "y": 5287.5
+      "x": 1012,
+      "y": 4987.5
     },
     {
       "id": "313",
@@ -4928,8 +5048,8 @@
       "grupo": "localizacao",
       "pais": "Reino Unido",
       "iso": "GB",
-      "x": -2749,
-      "y": 5287.5
+      "x": -2382,
+      "y": 5062.5
     },
     {
       "id": "314",
@@ -4940,7 +5060,7 @@
       "pais": "Chipre",
       "iso": "CY",
       "x": -2029,
-      "y": 5062.5
+      "y": 7012.5
     },
     {
       "id": "315",
@@ -4950,8 +5070,8 @@
       "grupo": "localizacao",
       "pais": "Israel",
       "iso": "IL",
-      "x": 2417,
-      "y": 5287.5
+      "x": -2973,
+      "y": 5137.5
     },
     {
       "id": "316",
@@ -4961,8 +5081,8 @@
       "grupo": "localizacao",
       "pais": "Turquia",
       "iso": "TR",
-      "x": 2798,
-      "y": 5362.5
+      "x": -2260,
+      "y": 5137.5
     },
     {
       "id": "317",
@@ -4974,8 +5094,8 @@
       "iso": "IT",
       "lat": 43.7696,
       "lng": 11.2558,
-      "x": -568,
-      "y": 5437.5
+      "x": -313,
+      "y": 5212.5
     },
     {
       "id": "318",
@@ -4987,8 +5107,8 @@
       "iso": "IT",
       "lat": 40.9256,
       "lng": 14.5283,
-      "x": -208,
-      "y": 5512.5
+      "x": -2613,
+      "y": 5212.5
     },
     {
       "id": "319",
@@ -4998,8 +5118,8 @@
       "grupo": "localizacao",
       "pais": "Itália",
       "iso": "IT",
-      "x": -2218,
-      "y": 5437.5
+      "x": -1505,
+      "y": 5137.5
     },
     {
       "id": "320",
@@ -5009,8 +5129,8 @@
       "grupo": "localizacao",
       "pais": "França",
       "iso": "FR",
-      "x": -327,
-      "y": 4987.5
+      "x": -299,
+      "y": 6937.5
     },
     {
       "id": "500",
@@ -5022,8 +5142,8 @@
       "iso": "FR",
       "lat": 46.5802,
       "lng": 0.3404,
-      "x": 1774,
-      "y": 5437.5
+      "x": 2571,
+      "y": 5137.5
     },
     {
       "id": "501",
@@ -5033,8 +5153,8 @@
       "grupo": "localizacao",
       "pais": "França",
       "iso": "FR",
-      "x": 159,
-      "y": 5437.5
+      "x": 82,
+      "y": 5137.5
     },
     {
       "id": "502",
@@ -5044,8 +5164,8 @@
       "grupo": "localizacao",
       "pais": "Dinamarca",
       "iso": "DK",
-      "x": 2959,
-      "y": 5512.5
+      "x": 2966,
+      "y": 5212.5
     },
     {
       "id": "503",
@@ -5057,8 +5177,8 @@
       "iso": "ES",
       "lat": 41.6488,
       "lng": -0.8891,
-      "x": 2557,
-      "y": 5437.5
+      "x": 2176,
+      "y": 5212.5
     },
     {
       "id": "504",
@@ -5070,8 +5190,8 @@
       "iso": "ES",
       "lat": 41.3879,
       "lng": 2.1699,
-      "x": 1372,
-      "y": 5512.5
+      "x": 893,
+      "y": 5137.5
     },
     {
       "id": "505",
@@ -5083,8 +5203,8 @@
       "iso": "TR",
       "lat": 38.4237,
       "lng": 27.1428,
-      "x": 2162,
-      "y": 5512.5
+      "x": 1295,
+      "y": 5212.5
     },
     {
       "id": "506",
@@ -5094,8 +5214,8 @@
       "grupo": "localizacao",
       "pais": "Turquia",
       "iso": "TR",
-      "x": -1005,
-      "y": 5512.5
+      "x": 1732,
+      "y": 5137.5
     },
     {
       "id": "507",
@@ -5105,8 +5225,8 @@
       "grupo": "localizacao",
       "pais": "Itália",
       "iso": "IT",
-      "x": -1809,
-      "y": 5512.5
+      "x": -1096,
+      "y": 5212.5
     },
     {
       "id": "508",
@@ -5116,8 +5236,8 @@
       "grupo": "localizacao",
       "pais": "Grécia",
       "iso": "GR",
-      "x": -2987,
-      "y": 5437.5
+      "x": -1900,
+      "y": 5212.5
     },
     {
       "id": "509",
@@ -5127,8 +5247,8 @@
       "grupo": "localizacao",
       "pais": "Itália",
       "iso": "IT",
-      "x": 561,
-      "y": 5512.5
+      "x": 484,
+      "y": 5212.5
     },
     {
       "id": "510",
@@ -5140,8 +5260,8 @@
       "iso": "EG",
       "lat": 31.2001,
       "lng": 29.9187,
-      "x": 963,
-      "y": 5437.5
+      "x": -708,
+      "y": 5137.5
     },
     {
       "id": "511",
@@ -5151,8 +5271,8 @@
       "grupo": "localizacao",
       "pais": "França",
       "iso": "FR",
-      "x": -1435,
-      "y": 5437.5
+      "x": -250,
+      "y": 5362.5
     },
     {
       "id": "512",
@@ -5164,8 +5284,8 @@
       "iso": "IT",
       "lat": 45.5416,
       "lng": 10.2118,
-      "x": -2627,
-      "y": 5512.5
+      "x": -1662,
+      "y": 5362.5
     },
     {
       "id": "513",
@@ -5175,8 +5295,8 @@
       "grupo": "localizacao",
       "pais": "Itália",
       "iso": "IT",
-      "x": 1928,
-      "y": 5587.5
+      "x": 2557,
+      "y": 5287.5
     },
     {
       "id": "514",
@@ -5186,8 +5306,8 @@
       "grupo": "localizacao",
       "pais": "Itália",
       "iso": "IT",
-      "x": -2868,
-      "y": 5587.5
+      "x": -2861,
+      "y": 5287.5
     },
     {
       "id": "515",
@@ -5199,8 +5319,8 @@
       "iso": "PL",
       "lat": 50.0647,
       "lng": 19.945,
-      "x": 1491,
-      "y": 5662.5
+      "x": 1760,
+      "y": 5287.5
     },
     {
       "id": "516",
@@ -5212,8 +5332,8 @@
       "iso": "TN",
       "lat": 36.8531,
       "lng": 10.3231,
-      "x": 802,
-      "y": 5062.5
+      "x": 400,
+      "y": 6937.5
     },
     {
       "id": "517",
@@ -5223,8 +5343,8 @@
       "grupo": "localizacao",
       "pais": "Espanha",
       "iso": "ES",
-      "x": -1662,
-      "y": 5662.5
+      "x": -1033,
+      "y": 5362.5
     },
     {
       "id": "518",
@@ -5234,8 +5354,8 @@
       "grupo": "localizacao",
       "pais": "Irlanda",
       "iso": "IE",
-      "x": 3022,
-      "y": 5662.5
+      "x": -1351,
+      "y": 5287.5
     },
     {
       "id": "519",
@@ -5247,8 +5367,8 @@
       "iso": "SY",
       "lat": 33.5138,
       "lng": 36.2765,
-      "x": -2410,
-      "y": 5662.5
+      "x": -2403,
+      "y": 5362.5
     },
     {
       "id": "520",
@@ -5258,8 +5378,8 @@
       "grupo": "localizacao",
       "pais": "Espanha",
       "iso": "ES",
-      "x": -498,
-      "y": 5587.5
+      "x": 131,
+      "y": 5287.5
     },
     {
       "id": "521",
@@ -5271,8 +5391,8 @@
       "iso": "ES",
       "lat": 39.4699,
       "lng": -0.3763,
-      "x": -893,
-      "y": 5662.5
+      "x": -638,
+      "y": 5287.5
     },
     {
       "id": "522",
@@ -5282,8 +5402,8 @@
       "grupo": "localizacao",
       "pais": "Espanha",
       "iso": "ES",
-      "x": 722,
-      "y": 5662.5
+      "x": 1351,
+      "y": 5362.5
     },
     {
       "id": "523",
@@ -5293,8 +5413,8 @@
       "grupo": "localizacao",
       "pais": "Reino Unido",
       "iso": "GB",
-      "x": 278,
-      "y": 5587.5
+      "x": 907,
+      "y": 5287.5
     },
     {
       "id": "524",
@@ -5304,8 +5424,8 @@
       "grupo": "localizacao",
       "pais": "Suíça",
       "iso": "CH",
-      "x": 2725,
-      "y": 5587.5
+      "x": 2966,
+      "y": 5362.5
     },
     {
       "id": "525",
@@ -5317,8 +5437,8 @@
       "iso": "IT",
       "lat": 45.4408,
       "lng": 12.3155,
-      "x": 1110,
-      "y": 5587.5
+      "x": 2141,
+      "y": 5362.5
     },
     {
       "id": "526",
@@ -5328,8 +5448,8 @@
       "grupo": "localizacao",
       "pais": "Suíça",
       "iso": "CH",
-      "x": -2043,
-      "y": 5587.5
+      "x": -2036,
+      "y": 5287.5
     },
     {
       "id": "527",
@@ -5341,8 +5461,8 @@
       "iso": "IT",
       "lat": 43.3188,
       "lng": 11.3308,
-      "x": -131,
-      "y": 5662.5
+      "x": 498,
+      "y": 5362.5
     },
     {
       "id": "800",
@@ -5352,8 +5472,8 @@
       "grupo": "localizacao",
       "pais": "França",
       "iso": "FR",
-      "x": -1739,
-      "y": 4987.5
+      "x": -645,
+      "y": 7012.5
     },
     {
       "id": "801",
@@ -5363,8 +5483,8 @@
       "grupo": "localizacao",
       "pais": "Portugal",
       "iso": "PT",
-      "x": 2358,
-      "y": 5662.5
+      "x": -2225,
+      "y": 5437.5
     },
     {
       "id": "802",
@@ -5374,8 +5494,8 @@
       "grupo": "localizacao",
       "pais": "França",
       "iso": "FR",
-      "x": -1281,
-      "y": 5587.5
+      "x": 886,
+      "y": 5437.5
     },
     {
       "id": "804",
@@ -5385,8 +5505,8 @@
       "grupo": "localizacao",
       "pais": "Portugal",
       "iso": "PT",
-      "x": -2529,
-      "y": 5812.5
+      "x": -2550,
+      "y": 5512.5
     },
     {
       "id": "805",
@@ -5409,8 +5529,8 @@
       "iso": "PE",
       "lat": -12.0464,
       "lng": -77.0428,
-      "x": -236,
-      "y": 5812.5
+      "x": -991,
+      "y": 5512.5
     },
     {
       "id": "807",
@@ -5420,8 +5540,8 @@
       "grupo": "localizacao",
       "pais": "Portugal",
       "iso": "PT",
-      "x": 2501,
-      "y": 5737.5
+      "x": 2078,
+      "y": 5512.5
     },
     {
       "id": "810",
@@ -5433,8 +5553,8 @@
       "iso": "PT",
       "lat": 38.7223,
       "lng": -9.1393,
-      "x": 2896,
-      "y": 5812.5
+      "x": 2473,
+      "y": 5437.5
     },
     {
       "id": "811",
@@ -5446,8 +5566,8 @@
       "iso": "DZ",
       "lat": 36.2864,
       "lng": 7.9511,
-      "x": 2106,
-      "y": 5812.5
+      "x": -2875,
+      "y": 5437.5
     },
     {
       "id": "812",
@@ -5459,8 +5579,8 @@
       "iso": "HR",
       "lat": 45.3833,
       "lng": 13.8167,
-      "x": 907,
-      "y": 5737.5
+      "x": 2868,
+      "y": 5512.5
     },
     {
       "id": "813",
@@ -5472,8 +5592,8 @@
       "iso": "TR",
       "lat": 36.9165,
       "lng": 34.8953,
-      "x": -1690,
-      "y": 5812.5
+      "x": -659,
+      "y": 5437.5
     },
     {
       "id": "814",
@@ -5485,8 +5605,8 @@
       "iso": "IL",
       "lat": 32.9089,
       "lng": 35.6322,
-      "x": -582,
-      "y": 5737.5
+      "x": 505,
+      "y": 5512.5
     },
     {
       "id": "815",
@@ -5498,8 +5618,8 @@
       "iso": "PS",
       "lat": 31.7054,
       "lng": 35.2024,
-      "x": 1718,
-      "y": 5737.5
+      "x": 1683,
+      "y": 5437.5
     },
     {
       "id": "816",
@@ -5511,8 +5631,8 @@
       "iso": "IT",
       "lat": 42.7936,
       "lng": 13.0933,
-      "x": -1330,
-      "y": 5737.5
+      "x": -1323,
+      "y": 5437.5
     },
     {
       "id": "817",
@@ -5524,8 +5644,8 @@
       "iso": "FR",
       "lat": 47.3444,
       "lng": 5.0222,
-      "x": -2134,
-      "y": 5737.5
+      "x": -1767,
+      "y": 5512.5
     },
     {
       "id": "818",
@@ -5537,8 +5657,8 @@
       "iso": "ES",
       "lat": 41.8258,
       "lng": -3.4878,
-      "x": 1316,
-      "y": 5812.5
+      "x": 1281,
+      "y": 5512.5
     },
     {
       "id": "819",
@@ -5550,8 +5670,8 @@
       "iso": "IT",
       "lat": 41.5539,
       "lng": 13.6669,
-      "x": 124,
-      "y": 5737.5
+      "x": -271,
+      "y": 5512.5
     },
     {
       "id": "820",
@@ -5563,8 +5683,8 @@
       "iso": "ES",
       "lat": 43.1744,
       "lng": -2.2825,
-      "x": 519,
-      "y": 5812.5
+      "x": 124,
+      "y": 5437.5
     },
     {
       "id": "821",
@@ -5576,8 +5696,8 @@
       "iso": "ES",
       "lat": 42.5925,
       "lng": -1.2158,
-      "x": -963,
-      "y": 5812.5
+      "x": 110,
+      "y": 5587.5
     },
     {
       "id": "822",
@@ -5589,8 +5709,8 @@
       "iso": "ES",
       "lat": 40.9839,
       "lng": -4.9619,
-      "x": -2875,
-      "y": 5737.5
+      "x": -3330,
+      "y": 5587.5
     },
     {
       "id": "823",
@@ -5603,7 +5723,7 @@
       "lat": 45.9975,
       "lng": 6.2472,
       "x": 1746,
-      "y": 5887.5
+      "y": 5587.5
     },
     {
       "id": "824",
@@ -5615,8 +5735,8 @@
       "iso": "FR",
       "lat": 45.8058,
       "lng": 4.7508,
-      "x": -3351,
-      "y": 5887.5
+      "x": -2921,
+      "y": 5662.5
     },
     {
       "id": "825",
@@ -5628,8 +5748,8 @@
       "iso": "IT",
       "lat": 45.0411,
       "lng": 7.9644,
-      "x": -2040,
-      "y": 5962.5
+      "x": -2068,
+      "y": 5662.5
     },
     {
       "id": "826",
@@ -5641,8 +5761,8 @@
       "iso": "FR",
       "lat": 48.4329,
       "lng": 0.0913,
-      "x": -750,
-      "y": 5887.5
+      "x": -778,
+      "y": 5587.5
     },
     {
       "id": "827",
@@ -5654,8 +5774,8 @@
       "iso": "IT",
       "lat": 45.7289,
       "lng": 11.9214,
-      "x": 166,
-      "y": 5887.5
+      "x": 512,
+      "y": 5662.5
     },
     {
       "id": "828",
@@ -5667,8 +5787,8 @@
       "iso": "PT",
       "lat": 38.6444,
       "lng": -8.2178,
-      "x": -306,
-      "y": 5962.5
+      "x": -334,
+      "y": 5662.5
     },
     {
       "id": "829",
@@ -5680,8 +5800,8 @@
       "iso": "IT",
       "lat": 45.1336,
       "lng": 10.0247,
-      "x": -2512,
-      "y": 5887.5
+      "x": -2540,
+      "y": 5587.5
     },
     {
       "id": "830",
@@ -5694,7 +5814,7 @@
       "lat": 42.3131,
       "lng": 14.1808,
       "x": 942,
-      "y": 5887.5
+      "y": 5587.5
     },
     {
       "id": "831",
@@ -5706,8 +5826,8 @@
       "iso": "FR",
       "lat": 43.7469,
       "lng": -0.9997,
-      "x": -1589,
-      "y": 5887.5
+      "x": -1617,
+      "y": 5587.5
     },
     {
       "id": "832",
@@ -5720,7 +5840,7 @@
       "lat": 45.3939,
       "lng": 10.4958,
       "x": 3225,
-      "y": 5962.5
+      "y": 5662.5
     },
     {
       "id": "833",
@@ -5733,7 +5853,7 @@
       "lat": 48.0869,
       "lng": 9.2175,
       "x": 2676,
-      "y": 5887.5
+      "y": 5587.5
     },
     {
       "id": "834",
@@ -5745,8 +5865,8 @@
       "iso": "NL",
       "lat": 51.8426,
       "lng": 5.8528,
-      "x": -1180,
-      "y": 5962.5
+      "x": -1208,
+      "y": 5662.5
     },
     {
       "id": "835",
@@ -5759,7 +5879,7 @@
       "lat": 44.6381,
       "lng": 8.6456,
       "x": 1330,
-      "y": 5962.5
+      "y": 5662.5
     },
     {
       "id": "836",
@@ -5772,7 +5892,7 @@
       "lat": 44.8256,
       "lng": 8.6781,
       "x": 2218,
-      "y": 5962.5
+      "y": 5662.5
     },
     {
       "id": "837",
@@ -5784,8 +5904,8 @@
       "iso": "IT",
       "lat": 43.0928,
       "lng": 11.7878,
-      "x": -2928,
-      "y": 5962.5
+      "x": -2952,
+      "y": 5737.5
     },
     {
       "id": "838",
@@ -5797,8 +5917,8 @@
       "iso": "FR",
       "lat": 49.2583,
       "lng": 4.0317,
-      "x": 554,
-      "y": 5962.5
+      "x": 638,
+      "y": 5812.5
     },
     {
       "id": "839",
@@ -5810,8 +5930,8 @@
       "iso": "ES",
       "lat": 41.2389,
       "lng": -2.0628,
-      "x": -3036,
-      "y": 6037.5
+      "x": -2494,
+      "y": 5812.5
     },
     {
       "id": "840",
@@ -5823,8 +5943,8 @@
       "iso": "IT",
       "lat": 40.8872,
       "lng": 14.2344,
-      "x": 851,
-      "y": 6037.5
+      "x": 1337,
+      "y": 5812.5
     },
     {
       "id": "841",
@@ -5836,8 +5956,8 @@
       "iso": "IT",
       "lat": 45.5455,
       "lng": 11.5353,
-      "x": -652,
-      "y": 6037.5
+      "x": -1176,
+      "y": 5737.5
     },
     {
       "id": "842",
@@ -5849,8 +5969,8 @@
       "iso": "FR",
       "lat": 48.7906,
       "lng": -0.1381,
-      "x": 89,
-      "y": 6037.5
+      "x": 313,
+      "y": 5737.5
     },
     {
       "id": "843",
@@ -5862,8 +5982,8 @@
       "iso": "FR",
       "lat": 47.322,
       "lng": 5.0415,
-      "x": 3092,
-      "y": 6112.5
+      "x": 3008,
+      "y": 5812.5
     },
     {
       "id": "844",
@@ -5875,8 +5995,8 @@
       "iso": "ES",
       "lat": 41.9939,
       "lng": 0.3922,
-      "x": -2543,
-      "y": 6112.5
+      "x": -2001,
+      "y": 5737.5
     },
     {
       "id": "845",
@@ -5888,8 +6008,8 @@
       "iso": "IT",
       "lat": 40.2747,
       "lng": 18.0469,
-      "x": -264,
-      "y": 6112.5
+      "x": -788,
+      "y": 5812.5
     },
     {
       "id": "1061",
@@ -5901,8 +6021,8 @@
       "iso": "IL",
       "lat": 31.7676,
       "lng": 35.1628,
-      "x": 442,
-      "y": 6112.5
+      "x": 1746,
+      "y": 5737.5
     },
     {
       "id": "1062",
@@ -5914,8 +6034,8 @@
       "iso": "IL",
       "lat": 32.7469,
       "lng": 35.3392,
-      "x": 1309,
-      "y": 6112.5
+      "x": 2197,
+      "y": 5812.5
     },
     {
       "id": "1063",
@@ -5927,8 +6047,8 @@
       "iso": "IL",
       "lat": 32.8286,
       "lng": 35.5172,
-      "x": -1026,
-      "y": 6112.5
+      "x": -400,
+      "y": 5737.5
     },
     {
       "id": "1064",
@@ -5940,8 +6060,8 @@
       "iso": "TR",
       "lat": 37.575,
       "lng": 32.3569,
-      "x": -2092,
-      "y": 6037.5
+      "x": -26,
+      "y": 5812.5
     },
     {
       "id": "1065",
@@ -5953,8 +6073,8 @@
       "iso": "FR",
       "lat": 43.1836,
       "lng": 3.0042,
-      "x": -1718,
-      "y": 6112.5
+      "x": -1550,
+      "y": 5812.5
     },
     {
       "id": "1066",
@@ -5966,8 +6086,8 @@
       "iso": "EG",
       "lat": 29.1833,
       "lng": 31.1167,
-      "x": -1372,
-      "y": 6037.5
+      "x": 970,
+      "y": 5737.5
     },
     {
       "id": "1067",
@@ -5979,8 +6099,8 @@
       "iso": "IT",
       "lat": 45.7697,
       "lng": 13.3708,
-      "x": 1753,
-      "y": 6037.5
+      "x": 2641,
+      "y": 5737.5
     },
     {
       "id": "1068",
@@ -5992,8 +6112,8 @@
       "iso": "TR",
       "lat": 38.7312,
       "lng": 35.4787,
-      "x": 2239,
-      "y": 6112.5
+      "x": 89,
+      "y": 5887.5
     },
     {
       "id": "1069",
@@ -6005,8 +6125,8 @@
       "iso": "TR",
       "lat": 37.0753,
       "lng": 41.2181,
-      "x": 2725,
-      "y": 6037.5
+      "x": -2281,
+      "y": 5887.5
     },
     {
       "id": "1070",
@@ -6018,8 +6138,8 @@
       "iso": "FR",
       "lat": 44.8378,
       "lng": -0.5792,
-      "x": 1704,
-      "y": 6187.5
+      "x": -2662,
+      "y": 5962.5
     },
     {
       "id": "1071",
@@ -6031,8 +6151,8 @@
       "iso": "GR",
       "lat": 37.9838,
       "lng": 23.7275,
-      "x": -1505,
-      "y": 6187.5
+      "x": -1229,
+      "y": 5962.5
     },
     {
       "id": "1072",
@@ -6044,8 +6164,8 @@
       "iso": "PS",
       "lat": 32.2211,
       "lng": 35.2544,
-      "x": 2155,
-      "y": 6262.5
+      "x": 2281,
+      "y": 5962.5
     },
     {
       "id": "1073",
@@ -6057,8 +6177,8 @@
       "iso": "SY",
       "lat": 34.7324,
       "lng": 36.7137,
-      "x": -2585,
-      "y": 6262.5
+      "x": -1921,
+      "y": 5962.5
     },
     {
       "id": "1074",
@@ -6070,8 +6190,8 @@
       "iso": "IT",
       "lat": 41.3583,
       "lng": 13.4283,
-      "x": -2246,
-      "y": 6187.5
+      "x": -1582,
+      "y": 5887.5
     },
     {
       "id": "1075",
@@ -6083,8 +6203,8 @@
       "iso": "TR",
       "lat": 38.2833,
       "lng": 34.3333,
-      "x": -1879,
-      "y": 6262.5
+      "x": 575,
+      "y": 5962.5
     },
     {
       "id": "1076",
@@ -6096,8 +6216,8 @@
       "iso": "IT",
       "lat": 43.1361,
       "lng": 13.0683,
-      "x": 159,
-      "y": 6187.5
+      "x": 963,
+      "y": 5887.5
     },
     {
       "id": "1077",
@@ -6109,8 +6229,8 @@
       "iso": "GR",
       "lat": 39.0094,
       "lng": 20.7336,
-      "x": -1124,
-      "y": 6262.5
+      "x": -848,
+      "y": 5887.5
     },
     {
       "id": "1078",
@@ -6122,8 +6242,8 @@
       "iso": "ES",
       "lat": 42.1401,
       "lng": -0.4089,
-      "x": 2606,
-      "y": 6187.5
+      "x": 2732,
+      "y": 5887.5
     },
     {
       "id": "1079",
@@ -6135,8 +6255,8 @@
       "iso": "IT",
       "lat": 41.8392,
       "lng": 12.8919,
-      "x": 561,
-      "y": 6262.5
+      "x": 1365,
+      "y": 5962.5
     },
     {
       "id": "1080",
@@ -6148,8 +6268,8 @@
       "iso": "EG",
       "lat": 25.6872,
       "lng": 32.6396,
-      "x": 2959,
-      "y": 6262.5
+      "x": 3085,
+      "y": 5962.5
     },
     {
       "id": "1081",
@@ -6161,8 +6281,8 @@
       "iso": "PS",
       "lat": 31.4333,
       "lng": 34.4167,
-      "x": 1316,
-      "y": 6262.5
+      "x": -3050,
+      "y": 5887.5
     },
     {
       "id": "1082",
@@ -6174,8 +6294,8 @@
       "iso": "HU",
       "lat": 47.2307,
       "lng": 16.6218,
-      "x": -701,
-      "y": 6187.5
+      "x": 1795,
+      "y": 5887.5
     },
     {
       "id": "1083",
@@ -6187,8 +6307,8 @@
       "iso": "TR",
       "lat": 40.5917,
       "lng": 36.9517,
-      "x": -257,
-      "y": 6262.5
+      "x": -425,
+      "y": 5962.5
     },
     {
       "id": "1084",
@@ -6200,8 +6320,8 @@
       "iso": "IT",
       "lat": 44.3536,
       "lng": 11.7142,
-      "x": 942,
-      "y": 6187.5
+      "x": 956,
+      "y": 6037.5
     },
     {
       "id": "1085",
@@ -6213,8 +6333,8 @@
       "iso": "TR",
       "lat": 36.2608,
       "lng": 29.3144,
-      "x": -2938,
-      "y": 6187.5
+      "x": 596,
+      "y": 6112.5
     },
     {
       "id": "1086",
@@ -6226,8 +6346,8 @@
       "iso": "DE",
       "lat": 49.7596,
       "lng": 6.6439,
-      "x": -582,
-      "y": 6337.5
+      "x": 2795,
+      "y": 6037.5
     },
     {
       "id": "1087",
@@ -6239,8 +6359,8 @@
       "iso": "IT",
       "lat": 37.0755,
       "lng": 15.2866,
-      "x": 2428,
-      "y": 6412.5
+      "x": -2393,
+      "y": 6037.5
     },
     {
       "id": "1088",
@@ -6252,8 +6372,8 @@
       "iso": "IT",
       "lat": 39.2238,
       "lng": 9.1217,
-      "x": 2040,
-      "y": 6337.5
+      "x": -2781,
+      "y": 6112.5
     },
     {
       "id": "1089",
@@ -6265,8 +6385,8 @@
       "iso": "GR",
       "lat": 40.6401,
       "lng": 22.9444,
-      "x": -1005,
-      "y": 6412.5
+      "x": 194,
+      "y": 6037.5
     },
     {
       "id": "1090",
@@ -6278,8 +6398,8 @@
       "iso": "HU",
       "lat": 48.3189,
       "lng": 21.5653,
-      "x": 2837,
-      "y": 6337.5
+      "x": 3218,
+      "y": 6112.5
     },
     {
       "id": "1091",
@@ -6291,8 +6411,8 @@
       "iso": "IT",
       "lat": 42.6297,
       "lng": 12.0897,
-      "x": 666,
-      "y": 6412.5
+      "x": 1781,
+      "y": 6037.5
     },
     {
       "id": "1092",
@@ -6304,8 +6424,8 @@
       "iso": "DE",
       "lat": 48.9367,
       "lng": 12.0439,
-      "x": -152,
-      "y": 6412.5
+      "x": 1351,
+      "y": 6112.5
     },
     {
       "id": "1093",
@@ -6317,8 +6437,8 @@
       "iso": "GB",
       "lat": 50.7906,
       "lng": -3.6558,
-      "x": -2781,
-      "y": 6412.5
+      "x": -1582,
+      "y": 6037.5
     },
     {
       "id": "1094",
@@ -6330,8 +6450,8 @@
       "iso": "DE",
       "lat": 51.6622,
       "lng": 6.4539,
-      "x": -2358,
-      "y": 6337.5
+      "x": -1159,
+      "y": 6112.5
     },
     {
       "id": "1095",
@@ -6343,8 +6463,8 @@
       "iso": "HU",
       "lat": 46.2244,
       "lng": 18.4631,
-      "x": -3239,
-      "y": 6337.5
+      "x": -3204,
+      "y": 6037.5
     },
     {
       "id": "1096",
@@ -6356,8 +6476,8 @@
       "iso": "IT",
       "lat": 41.6401,
       "lng": 13.3511,
-      "x": -1963,
-      "y": 6412.5
+      "x": -764,
+      "y": 6037.5
     },
     {
       "id": "1097",
@@ -6369,8 +6489,8 @@
       "iso": "IT",
       "lat": 45.3253,
       "lng": 8.4231,
-      "x": 264,
-      "y": 6337.5
+      "x": -2005,
+      "y": 6112.5
     },
     {
       "id": "1098",
@@ -6382,8 +6502,8 @@
       "iso": "FR",
       "lat": 43.3133,
       "lng": 1.8764,
-      "x": -1491,
-      "y": 6337.5
+      "x": -292,
+      "y": 6112.5
     },
     {
       "id": "1099",
@@ -6395,8 +6515,8 @@
       "iso": "FR",
       "lat": 44.3936,
       "lng": 6.6783,
-      "x": 1173,
-      "y": 6337.5
+      "x": 2288,
+      "y": 6112.5
     },
     {
       "id": "1100",
@@ -6408,8 +6528,8 @@
       "iso": "ES",
       "lat": 37.6057,
       "lng": -0.9913,
-      "x": 3260,
-      "y": 6412.5
+      "x": 1379,
+      "y": 6262.5
     },
     {
       "id": "1101",
@@ -6421,8 +6541,8 @@
       "iso": "ES",
       "lat": 39.8628,
       "lng": -4.0273,
-      "x": 1659,
-      "y": 6412.5
+      "x": 82,
+      "y": 6187.5
     },
     {
       "id": "1102",
@@ -6434,8 +6554,8 @@
       "iso": "IT",
       "lat": 45.7372,
       "lng": 7.3172,
-      "x": -2054,
-      "y": 6562.5
+      "x": -1998,
+      "y": 6262.5
     },
     {
       "id": "1103",
@@ -6447,8 +6567,8 @@
       "iso": "IT",
       "lat": 45.4384,
       "lng": 10.9916,
-      "x": -3351,
-      "y": 6487.5
+      "x": -3295,
+      "y": 6187.5
     },
     {
       "id": "1104",
@@ -6460,8 +6580,8 @@
       "iso": "IT",
       "lat": 43.3519,
       "lng": 12.5772,
-      "x": -715,
-      "y": 6487.5
+      "x": -1173,
+      "y": 6262.5
     },
     {
       "id": "1105",
@@ -6473,8 +6593,8 @@
       "iso": "IT",
       "lat": 41.6931,
       "lng": 14.6022,
-      "x": 1921,
-      "y": 6487.5
+      "x": 1865,
+      "y": 6187.5
     },
     {
       "id": "1106",
@@ -6486,8 +6606,8 @@
       "iso": "IT",
       "lat": 43.05,
       "lng": 10.8886,
-      "x": 984,
-      "y": 6487.5
+      "x": 512,
+      "y": 6262.5
     },
     {
       "id": "1107",
@@ -6499,8 +6619,8 @@
       "iso": "IT",
       "lat": 42.6581,
       "lng": 11.6442,
-      "x": 2379,
-      "y": 6562.5
+      "x": 2323,
+      "y": 6262.5
     },
     {
       "id": "1108",
@@ -6512,8 +6632,8 @@
       "iso": "GB",
       "lat": 54.9806,
       "lng": -1.4906,
-      "x": -2956,
-      "y": 6562.5
+      "x": -2900,
+      "y": 6262.5
     },
     {
       "id": "1109",
@@ -6525,8 +6645,8 @@
       "iso": "FR",
       "lat": 48.4425,
       "lng": 5.675,
-      "x": 117,
-      "y": 6487.5
+      "x": -729,
+      "y": 6187.5
     },
     {
       "id": "1110",
@@ -6538,8 +6658,8 @@
       "iso": "ES",
       "lat": 41.3214,
       "lng": -5.6611,
-      "x": -2484,
-      "y": 6487.5
+      "x": -2428,
+      "y": 6187.5
     },
     {
       "id": "1111",
@@ -6551,8 +6671,8 @@
       "iso": "PL",
       "lat": 50.5317,
       "lng": 18.0819,
-      "x": -1131,
-      "y": 6562.5
+      "x": -1589,
+      "y": 6187.5
     },
     {
       "id": "1112",
@@ -6564,8 +6684,8 @@
       "iso": "FR",
       "lat": 48.9289,
       "lng": 2.0444,
-      "x": 561,
-      "y": 6562.5
+      "x": -285,
+      "y": 6262.5
     },
     {
       "id": "1113",
@@ -6577,8 +6697,8 @@
       "iso": "ES",
       "lat": 41.7411,
       "lng": 1.3842,
-      "x": 2753,
-      "y": 6487.5
+      "x": 2697,
+      "y": 6187.5
     },
     {
       "id": "1114",
@@ -6590,8 +6710,8 @@
       "iso": "HU",
       "lat": 47.7928,
       "lng": 18.7414,
-      "x": 1435,
-      "y": 6562.5
+      "x": 963,
+      "y": 6187.5
     },
     {
       "id": "1115",
@@ -6603,8 +6723,8 @@
       "iso": "IT",
       "lat": 43.0989,
       "lng": 13.3958,
-      "x": 3239,
-      "y": 6562.5
+      "x": 3183,
+      "y": 6262.5
     },
     {
       "id": "1116",
@@ -6616,8 +6736,8 @@
       "iso": "CZ",
       "lat": 50.1453,
       "lng": 13.9631,
-      "x": -341,
-      "y": 6562.5
+      "x": -1414,
+      "y": 6337.5
     },
     {
       "id": "1117",
@@ -6629,8 +6749,8 @@
       "iso": "FR",
       "lat": 49.4422,
       "lng": 3.6664,
-      "x": -1624,
-      "y": 6487.5
+      "x": -2225,
+      "y": 6337.5
     },
     {
       "id": "1118",
@@ -6642,8 +6762,8 @@
       "iso": "DE",
       "lat": 50.9375,
       "lng": 6.9603,
-      "x": -3001,
-      "y": 6637.5
+      "x": -3043,
+      "y": 6337.5
     },
     {
       "id": "1119",
@@ -6655,8 +6775,8 @@
       "iso": "SE",
       "lat": 59.7356,
       "lng": 18.435,
-      "x": -2260,
-      "y": 6637.5
+      "x": -1788,
+      "y": 6412.5
     },
     {
       "id": "1120",
@@ -6668,8 +6788,8 @@
       "iso": "GB",
       "lat": 51.8256,
       "lng": -1.2367,
-      "x": 526,
-      "y": 6712.5
+      "x": 568,
+      "y": 6412.5
     },
     {
       "id": "1121",
@@ -6681,8 +6801,8 @@
       "iso": "DE",
       "lat": 47.9756,
       "lng": 11.1825,
-      "x": 2655,
-      "y": 6637.5
+      "x": 2697,
+      "y": 6337.5
     },
     {
       "id": "1122",
@@ -6694,8 +6814,8 @@
       "iso": "PL",
       "lat": 49.8825,
       "lng": 19.2225,
-      "x": 3029,
-      "y": 6712.5
+      "x": 3071,
+      "y": 6412.5
     },
     {
       "id": "1123",
@@ -6707,8 +6827,8 @@
       "iso": "IT",
       "lat": 42.7822,
       "lng": 12.4069,
-      "x": 1690,
-      "y": 6637.5
+      "x": 1732,
+      "y": 6337.5
     },
     {
       "id": "1124",
@@ -6720,8 +6840,8 @@
       "iso": "ES",
       "lat": 37.9936,
       "lng": -5.6531,
-      "x": 2155,
-      "y": 6712.5
+      "x": 2197,
+      "y": 6412.5
     },
     {
       "id": "1125",
@@ -6733,8 +6853,8 @@
       "iso": "DE",
       "lat": 48.5708,
       "lng": 10.4314,
-      "x": 942,
-      "y": 6637.5
+      "x": 984,
+      "y": 6337.5
     },
     {
       "id": "1126",
@@ -6746,8 +6866,8 @@
       "iso": "IT",
       "lat": 43.4864,
       "lng": 13.4822,
-      "x": -1907,
-      "y": 6712.5
+      "x": -1047,
+      "y": 6412.5
     },
     {
       "id": "1127",
@@ -6759,8 +6879,8 @@
       "iso": "TR",
       "lat": 38.6889,
       "lng": 35.5536,
-      "x": -2620,
-      "y": 6712.5
+      "x": -2662,
+      "y": 6412.5
     },
     {
       "id": "1128",
@@ -6772,8 +6892,8 @@
       "iso": "GB",
       "lat": 51.5074,
       "lng": -0.1278,
-      "x": -1110,
-      "y": 6712.5
+      "x": -652,
+      "y": 6337.5
     },
     {
       "id": "1129",
@@ -6785,8 +6905,8 @@
       "iso": "ES",
       "lat": 38.7536,
       "lng": -2.9597,
-      "x": -680,
-      "y": 6637.5
+      "x": -222,
+      "y": 6412.5
     },
     {
       "id": "1130",
@@ -6798,8 +6918,8 @@
       "iso": "IT",
       "lat": 43.9564,
       "lng": 10.5256,
-      "x": -285,
-      "y": 6712.5
+      "x": 173,
+      "y": 6337.5
     },
     {
       "id": "1131",
@@ -6811,8 +6931,8 @@
       "iso": "ES",
       "lat": 38.9675,
       "lng": -0.1803,
-      "x": 1337,
-      "y": 6712.5
+      "x": 1379,
+      "y": 6412.5
     },
     {
       "id": "1132",
@@ -6824,8 +6944,8 @@
       "iso": "FR",
       "lat": 46.4006,
       "lng": 4.4433,
-      "x": -1533,
-      "y": 6637.5
+      "x": -942,
+      "y": 6562.5
     },
     {
       "id": "1133",
@@ -6837,8 +6957,8 @@
       "iso": "ES",
       "lat": 39.7192,
       "lng": -6.885,
-      "x": 110,
-      "y": 6637.5
+      "x": 453,
+      "y": 6487.5
     },
     {
       "id": "1134",
@@ -6850,8 +6970,8 @@
       "iso": "IT",
       "lat": 45.7586,
       "lng": 8.5597,
-      "x": 2697,
-      "y": 6787.5
+      "x": 2676,
+      "y": 6487.5
     },
     {
       "id": "1135",
@@ -6863,8 +6983,8 @@
       "iso": "IT",
       "lat": 40.1892,
       "lng": 16.1856,
-      "x": 376,
-      "y": 6787.5
+      "x": -421,
+      "y": 6487.5
     },
     {
       "id": "1136",
@@ -6876,8 +6996,8 @@
       "iso": "UA",
       "lat": 50.8481,
       "lng": 24.3222,
-      "x": 2316,
-      "y": 6862.5
+      "x": 1893,
+      "y": 6487.5
     },
     {
       "id": "1137",
@@ -6889,8 +7009,8 @@
       "iso": "ES",
       "lat": 38.5528,
       "lng": -6.2408,
-      "x": -3008,
-      "y": 6787.5
+      "x": -2973,
+      "y": 6487.5
     },
     {
       "id": "1138",
@@ -6902,8 +7022,8 @@
       "iso": "FR",
       "lat": 43.7102,
       "lng": 7.262,
-      "x": -110,
-      "y": 6862.5
+      "x": -1683,
+      "y": 6562.5
     },
     {
       "id": "1139",
@@ -6915,8 +7035,8 @@
       "iso": "IR",
       "lat": 35.5956,
       "lng": 51.4344,
-      "x": 1582,
-      "y": 6862.5
+      "x": 1215,
+      "y": 6487.5
     },
     {
       "id": "1140",
@@ -6928,8 +7048,8 @@
       "iso": "TR",
       "lat": 38.5317,
       "lng": 30.5439,
-      "x": 1914,
-      "y": 6787.5
+      "x": 3043,
+      "y": 6562.5
     },
     {
       "id": "1141",
@@ -6941,8 +7061,8 @@
       "iso": "TR",
       "lat": 36.2597,
       "lng": 29.9853,
-      "x": -1851,
-      "y": 6862.5
+      "x": 72,
+      "y": 6562.5
     },
     {
       "id": "1004",
@@ -7058,8 +7178,8 @@
       "categoria": "reliquia",
       "label": "Sangue Liquefeito",
       "grupo": "reliquia",
-      "x": 949,
-      "y": 7612.5
+      "x": -949,
+      "y": 7537.5
     },
     {
       "id": "1011",
@@ -7067,7 +7187,7 @@
       "categoria": "reliquia",
       "label": "Coração Incorrupto",
       "grupo": "reliquia",
-      "x": 208,
+      "x": 222,
       "y": 7612.5
     },
     {
@@ -7076,8 +7196,8 @@
       "categoria": "reliquia",
       "label": "Língua Intacta",
       "grupo": "reliquia",
-      "x": 582,
-      "y": 7537.5
+      "x": 970,
+      "y": 7612.5
     },
     {
       "id": "1013",
@@ -7085,8 +7205,8 @@
       "categoria": "reliquia",
       "label": "Cabeça / Crânio",
       "grupo": "reliquia",
-      "x": -173,
-      "y": 7537.5
+      "x": -575,
+      "y": 7612.5
     },
     {
       "id": "1014",
@@ -7094,8 +7214,8 @@
       "categoria": "reliquia",
       "label": "Manto Partilhado",
       "grupo": "reliquia",
-      "x": -540,
-      "y": 7612.5
+      "x": 610,
+      "y": 7537.5
     },
     {
       "id": "1015",
@@ -7103,7 +7223,7 @@
       "categoria": "reliquia",
       "label": "Correntes da Prisão",
       "grupo": "reliquia",
-      "x": -935,
+      "x": -187,
       "y": 7537.5
     },
     {
@@ -7112,8 +7232,8 @@
       "categoria": "simbolo",
       "label": "As Chaves do Reino",
       "grupo": "iconografia",
-      "x": -1176,
-      "y": 7687.5
+      "x": 610,
+      "y": 7762.5
     },
     {
       "id": "1031",
@@ -7121,8 +7241,8 @@
       "categoria": "simbolo",
       "label": "A Espada",
       "grupo": "iconografia",
-      "x": -208,
-      "y": 7762.5
+      "x": -470,
+      "y": 7687.5
     },
     {
       "id": "1032",
@@ -7130,7 +7250,7 @@
       "categoria": "simbolo",
       "label": "O Lírio (Pureza)",
       "grupo": "iconografia",
-      "x": 1952,
+      "x": 2120,
       "y": 7762.5
     },
     {
@@ -7139,7 +7259,7 @@
       "categoria": "simbolo",
       "label": "Chuva de Rosas",
       "grupo": "iconografia",
-      "x": 96,
+      "x": 984,
       "y": 7687.5
     },
     {
@@ -7148,7 +7268,7 @@
       "categoria": "simbolo",
       "label": "A Caveira (Memento Mori)",
       "grupo": "iconografia",
-      "x": 802,
+      "x": 1690,
       "y": 7687.5
     },
     {
@@ -7157,8 +7277,8 @@
       "categoria": "simbolo",
       "label": "Livro (Doutor/Evangelho)",
       "grupo": "iconografia",
-      "x": 1522,
-      "y": 7687.5
+      "x": -96,
+      "y": 7762.5
     },
     {
       "id": "1036",
@@ -7166,8 +7286,8 @@
       "categoria": "simbolo",
       "label": "O Dragão",
       "grupo": "iconografia",
-      "x": -844,
-      "y": 7762.5
+      "x": 278,
+      "y": 7687.5
     },
     {
       "id": "1037",
@@ -7175,8 +7295,8 @@
       "categoria": "simbolo",
       "label": "Flechas do Martírio",
       "grupo": "iconografia",
-      "x": -2193,
-      "y": 7762.5
+      "x": -1791,
+      "y": 7687.5
     },
     {
       "id": "1038",
@@ -7184,8 +7304,8 @@
       "categoria": "simbolo",
       "label": "A Grelha",
       "grupo": "iconografia",
-      "x": 2270,
-      "y": 7687.5
+      "x": 2672,
+      "y": 7762.5
     },
     {
       "id": "1039",
@@ -7193,7 +7313,7 @@
       "categoria": "simbolo",
       "label": "O Cordeiro",
       "grupo": "iconografia",
-      "x": 414,
+      "x": 1302,
       "y": 7762.5
     },
     {
@@ -7202,7 +7322,7 @@
       "categoria": "simbolo",
       "label": "Olhos numa bandeja",
       "grupo": "iconografia",
-      "x": 2602,
+      "x": -2200,
       "y": 7762.5
     },
     {
@@ -7220,7 +7340,7 @@
       "categoria": "simbolo",
       "label": "Alicate e Dentes",
       "grupo": "iconografia",
-      "x": -526,
+      "x": -1148,
       "y": 7687.5
     },
     {
@@ -7229,8 +7349,8 @@
       "categoria": "simbolo",
       "label": "A Roda Quebrada",
       "grupo": "iconografia",
-      "x": -1805,
-      "y": 7687.5
+      "x": -781,
+      "y": 7762.5
     },
     {
       "id": "1044",
@@ -7238,8 +7358,8 @@
       "categoria": "simbolo",
       "label": "O Leão",
       "grupo": "iconografia",
-      "x": 1162,
-      "y": 7762.5
+      "x": 2424,
+      "y": 7687.5
     },
     {
       "id": "1045",
@@ -7247,7 +7367,7 @@
       "categoria": "simbolo",
       "label": "A Águia",
       "grupo": "iconografia",
-      "x": -1501,
+      "x": -1459,
       "y": 7762.5
     },
     {
@@ -7256,7 +7376,7 @@
       "categoria": "simbolo",
       "label": "O Touro",
       "grupo": "iconografia",
-      "x": 1136,
+      "x": -1136,
       "y": 7837.5
     },
     {
@@ -7265,7 +7385,7 @@
       "categoria": "simbolo",
       "label": "O Pavão",
       "grupo": "iconografia",
-      "x": -678,
+      "x": -112,
       "y": 7912.5
     },
     {
@@ -7274,7 +7394,7 @@
       "categoria": "simbolo",
       "label": "Pedras sobre um livro",
       "grupo": "iconografia",
-      "x": -332,
+      "x": 234,
       "y": 7837.5
     },
     {
@@ -7283,8 +7403,8 @@
       "categoria": "simbolo",
       "label": "Cão com Tocha na boca",
       "grupo": "iconografia",
-      "x": 430,
-      "y": 7837.5
+      "x": 678,
+      "y": 7912.5
     },
     {
       "id": "1050",
@@ -7292,8 +7412,8 @@
       "categoria": "simbolo",
       "label": "O Santo Rosário",
       "grupo": "iconografia",
-      "x": 832,
-      "y": 7912.5
+      "x": 1080,
+      "y": 7837.5
     },
     {
       "id": "1051",
@@ -7301,8 +7421,8 @@
       "categoria": "simbolo",
       "label": "Faca cravada na cabeça",
       "grupo": "iconografia",
-      "x": -1031,
-      "y": 7837.5
+      "x": -783,
+      "y": 7912.5
     },
     {
       "id": "1052",
@@ -7310,8 +7430,8 @@
       "categoria": "simbolo",
       "label": "Sol no peito",
       "grupo": "iconografia",
-      "x": 49,
-      "y": 7912.5
+      "x": -395,
+      "y": 7837.5
     },
     {
       "id": "1209",
@@ -7322,7 +7442,7 @@
       "paisNasc": "IL",
       "dataMorte": "cerca de 167 a.C.",
       "urlPost": "https://f1descatholica.blogspot.com/2026/08/01-ago-os-sete-irmaos-macabeus.html",
-      "x": -2644,
+      "x": -2630,
       "y": 337.5
     },
     {
@@ -7334,8 +7454,8 @@
       "localNasc": "1230",
       "dataMorte": "cerca de 309",
       "urlPost": "https://f1descatholica.blogspot.com/2026/11/11-nov-sao-menas-martir.html",
-      "x": -278,
-      "y": 2212.5
+      "x": 1221,
+      "y": 2137.5
     },
     {
       "id": "1179",
@@ -7370,8 +7490,8 @@
       "localNasc": "1234",
       "dataMorte": "século IV ou VI",
       "urlPost": "https://f1descatholica.blogspot.com/2026/11/sao-trifonio-e-companheiros-martires-10.html",
-      "x": -2378,
-      "y": 2137.5
+      "x": -879,
+      "y": 2212.5
     },
     {
       "id": "1183",
@@ -7393,8 +7513,8 @@
       "localNasc": "26",
       "dataMorte": "cerca de 307",
       "urlPost": "https://f1descatholica.blogspot.com/2025/05/14-maio-missa-da-feria.html",
-      "x": -865,
-      "y": 2212.5
+      "x": 634,
+      "y": 2137.5
     },
     {
       "id": "1190",
@@ -7405,8 +7525,8 @@
       "paisNasc": "IT",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2025/06/12-junho-ss-basilides-e-companheiros.html",
-      "x": 2294,
-      "y": 1912.5
+      "x": -1379,
+      "y": 1987.5
     },
     {
       "id": "1191",
@@ -7417,7 +7537,7 @@
       "paisNasc": "IT",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2025/06/12-junho-ss-basilides-e-companheiros.html",
-      "x": -1875,
+      "x": -1994,
       "y": 1987.5
     },
     {
@@ -7429,8 +7549,8 @@
       "paisNasc": "IT",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2025/06/12-junho-ss-basilides-e-companheiros.html",
-      "x": -2560,
-      "y": 1987.5
+      "x": -1697,
+      "y": 2062.5
     },
     {
       "id": "1193",
@@ -7441,7 +7561,7 @@
       "paisNasc": "IT",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2025/06/12-junho-ss-basilides-e-companheiros.html",
-      "x": -2186,
+      "x": -1047,
       "y": 2062.5
     },
     {
@@ -7500,8 +7620,8 @@
       "paisNasc": "DZ",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2025/07/ss-nabor-e-felix-martires-sl-33.html",
-      "x": -1571,
-      "y": 2062.5
+      "x": -666,
+      "y": 1987.5
     },
     {
       "id": "1200",
@@ -7512,8 +7632,8 @@
       "paisNasc": "DZ",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2025/07/ss-nabor-e-felix-martires-sl-33.html",
-      "x": -1197,
-      "y": 1987.5
+      "x": -292,
+      "y": 2062.5
     },
     {
       "id": "1202",
@@ -7536,8 +7656,8 @@
       "localNasc": "138",
       "dataMorte": "cerca de 304",
       "urlPost": "https://f1descatholica.blogspot.com/2026/07/20-julho-s-margarida-virgem-e-martir.html",
-      "x": -781,
-      "y": 2062.5
+      "x": 124,
+      "y": 1987.5
     },
     {
       "id": "1204",
@@ -7560,8 +7680,8 @@
       "localNasc": "26",
       "dataMorte": "século IV",
       "urlPost": "https://f1descatholica.blogspot.com/2026/07/29-julho-santos-felix-ii-simplicio.html",
-      "x": 519,
-      "y": 2362.5
+      "x": 2011,
+      "y": 2287.5
     },
     {
       "id": "1206",
@@ -7572,8 +7692,8 @@
       "localNasc": "26",
       "dataMorte": "cerca de 303",
       "urlPost": "https://f1descatholica.blogspot.com/2026/07/29-julho-santos-felix-ii-simplicio.html",
-      "x": 1591,
-      "y": 1687.5
+      "x": 1993,
+      "y": 1762.5
     },
     {
       "id": "1207",
@@ -7584,8 +7704,8 @@
       "localNasc": "26",
       "dataMorte": "cerca de 303",
       "urlPost": "https://f1descatholica.blogspot.com/2026/07/29-julho-santos-felix-ii-simplicio.html",
-      "x": 1930,
-      "y": 1762.5
+      "x": 1654,
+      "y": 1687.5
     },
     {
       "id": "1208",
@@ -7656,8 +7776,8 @@
       "paisNasc": "IT",
       "dataMorte": "cerca de 362",
       "urlPost": "https://f1descatholica.blogspot.com/2025/08/07-ago-s-donato-bispo-e-martir.html",
-      "x": -110,
-      "y": 2362.5
+      "x": 1382,
+      "y": 2287.5
     },
     {
       "id": "1215",
@@ -7680,8 +7800,8 @@
       "paisNasc": "IT",
       "dataMorte": "cerca de 357",
       "urlPost": "https://f1descatholica.blogspot.com/2026/08/14-ago-sao-eusebio-confessor-coragem.html",
-      "x": -1641,
-      "y": 2362.5
+      "x": -149,
+      "y": 2287.5
     },
     {
       "id": "1217",
@@ -7692,8 +7812,8 @@
       "paisNasc": "IT",
       "dataMorte": "cerca de 311",
       "urlPost": "https://f1descatholica.blogspot.com/2025/08/22-agosto-ss-timoteo-hipolito-e.html",
-      "x": 337,
-      "y": 2212.5
+      "x": 1836,
+      "y": 2137.5
     },
     {
       "id": "1218",
@@ -7752,7 +7872,7 @@
       "localNasc": "26",
       "dataMorte": "cerca de 303",
       "urlPost": "https://f1descatholica.blogspot.com/2026/08/30-agosto-santos-felix-e-adaucto.html",
-      "x": -1508,
+      "x": -1543,
       "y": 1912.5
     },
     {
@@ -7764,7 +7884,7 @@
       "localNasc": "26",
       "dataMorte": "cerca de 303",
       "urlPost": "https://f1descatholica.blogspot.com/2026/08/30-agosto-santos-felix-e-adaucto.html",
-      "x": -1204,
+      "x": -1239,
       "y": 1837.5
     },
     {
@@ -7776,8 +7896,8 @@
       "localNasc": "308",
       "dataMorte": "cerca de 306",
       "urlPost": "https://f1descatholica.blogspot.com/2026/09/8-setembro-sao-adriano-martir.html",
-      "x": -1686,
-      "y": 2137.5
+      "x": -187,
+      "y": 2212.5
     },
     {
       "id": "1184",
@@ -7891,7 +8011,7 @@
       "categoria": "fundadora",
       "label": "Ordem dos Mínimos",
       "grupo": "instituicao",
-      "x": -3141,
+      "x": -2477,
       "y": 4537.5
     },
     {
@@ -7900,7 +8020,7 @@
       "categoria": "fundadora",
       "label": "Companhia de Santa Úrsula (Ursulinas)",
       "grupo": "instituicao",
-      "x": -1575,
+      "x": -911,
       "y": 4537.5
     },
     {
@@ -7909,7 +8029,7 @@
       "categoria": "fundadora",
       "label": "Clérigos Regulares Menores (Caracciolinos)",
       "grupo": "instituicao",
-      "x": -610,
+      "x": 54,
       "y": 4537.5
     },
     {
@@ -7918,7 +8038,7 @@
       "categoria": "fundadora",
       "label": "Claretianos",
       "grupo": "instituicao",
-      "x": -2061,
+      "x": -1397,
       "y": 4612.5
     },
     {
@@ -7931,8 +8051,8 @@
       "iso": "EG",
       "lat": 30.4833,
       "lng": 30.8667,
-      "x": 862,
-      "y": 6862.5
+      "x": 1519,
+      "y": 6562.5
     },
     {
       "id": "1231",
@@ -7944,8 +8064,8 @@
       "iso": "TR",
       "lat": 39.4167,
       "lng": 29.9833,
-      "x": 407,
-      "y": 4987.5
+      "x": 1987,
+      "y": 6937.5
     },
     {
       "id": "1232",
@@ -7957,8 +8077,8 @@
       "iso": "TR",
       "lat": 38.0667,
       "lng": 30.1667,
-      "x": 3071,
-      "y": 6862.5
+      "x": 2302,
+      "y": 6562.5
     },
     {
       "id": "1233",
@@ -7971,7 +8091,7 @@
       "lat": 40.4286,
       "lng": 29.7211,
       "x": 2375,
-      "y": 5062.5
+      "y": 7012.5
     },
     {
       "id": "1234",
@@ -7983,8 +8103,8 @@
       "iso": "IT",
       "lat": 38.1157,
       "lng": 13.3615,
-      "x": -2557,
-      "y": 6862.5
+      "x": -1330,
+      "y": 6487.5
     },
     {
       "id": "1235",
@@ -7996,8 +8116,8 @@
       "iso": "ES",
       "lat": 41.8256,
       "lng": 1.8947,
-      "x": -1484,
-      "y": 6787.5
+      "x": -2515,
+      "y": 6562.5
     },
     {
       "id": "1236",
@@ -8009,8 +8129,8 @@
       "iso": "CU",
       "lat": 20.0247,
       "lng": -75.8219,
-      "x": -1054,
-      "y": 6862.5
+      "x": -2085,
+      "y": 6487.5
     },
     {
       "id": "1237",
@@ -8022,8 +8142,8 @@
       "iso": "IT",
       "lat": 42.2683,
       "lng": 13.7681,
-      "x": 1236,
-      "y": 6787.5
+      "x": 869,
+      "y": 6562.5
     },
     {
       "id": "1238",
@@ -8035,8 +8155,8 @@
       "iso": "HR",
       "lat": 45.2219,
       "lng": 19.3736,
-      "x": 1169,
-      "y": 4987.5
+      "x": 767,
+      "y": 7012.5
     },
     {
       "id": "1239",
@@ -8048,8 +8168,8 @@
       "iso": "IT",
       "lat": 39.3611,
       "lng": 16.0358,
-      "x": -2197,
-      "y": 6787.5
+      "x": -2115,
+      "y": 6637.5
     },
     {
       "id": "1240",
@@ -8061,8 +8181,8 @@
       "iso": "IT",
       "lat": 45.4694,
       "lng": 10.5389,
-      "x": -547,
-      "y": 6787.5
+      "x": -339,
+      "y": 6637.5
     },
     {
       "id": "1241",
@@ -8074,8 +8194,8 @@
       "iso": "IT",
       "lat": 41.9486,
       "lng": 14.3497,
-      "x": -255,
-      "y": 7012.5
+      "x": 189,
+      "y": 6712.5
     },
     {
       "id": "1242",
@@ -8087,8 +8207,8 @@
       "iso": "IT",
       "lat": 41.8097,
       "lng": 14.3786,
-      "x": -1054,
-      "y": 4987.5
+      "x": -1372,
+      "y": 7012.5
     },
     {
       "id": "1243",
@@ -8100,8 +8220,8 @@
       "iso": "ES",
       "lat": 42.3711,
       "lng": -5.0294,
-      "x": -1650,
-      "y": 6937.5
+      "x": -1748,
+      "y": 6712.5
     },
     {
       "id": "1244",
@@ -8114,7 +8234,7 @@
       "lat": 40.9701,
       "lng": -5.6635,
       "x": -2354,
-      "y": 4987.5
+      "y": 6937.5
     },
     {
       "id": "1245",
@@ -8126,8 +8246,8 @@
       "iso": "IT",
       "lat": 43.6494,
       "lng": 13.0478,
-      "x": 203,
-      "y": 6937.5
+      "x": 647,
+      "y": 6637.5
     },
     {
       "id": "1246",
@@ -8139,8 +8259,8 @@
       "iso": "IT",
       "lat": 41.4581,
       "lng": 12.6606,
-      "x": -687,
-      "y": 5062.5
+      "x": -1005,
+      "y": 6937.5
     },
     {
       "id": "1247",
@@ -8152,8 +8272,8 @@
       "iso": "IT",
       "lat": 45.3142,
       "lng": 9.5037,
-      "x": -1400,
-      "y": 5062.5
+      "x": 40,
+      "y": 7012.5
     },
     {
       "id": "1248",
@@ -8165,8 +8285,8 @@
       "iso": "PT",
       "lat": 41.1579,
       "lng": -8.6291,
-      "x": 1657,
-      "y": 6937.5
+      "x": 1741,
+      "y": 6712.5
     },
     {
       "id": "1249",
@@ -8178,8 +8298,8 @@
       "iso": "ES",
       "lat": 28.2916,
       "lng": -16.6291,
-      "x": 1585,
-      "y": 5062.5
+      "x": 1183,
+      "y": 6937.5
     },
     {
       "id": "1250",
@@ -8191,8 +8311,8 @@
       "iso": "IT",
       "lat": 41.9636,
       "lng": 12.7967,
-      "x": 1290,
-      "y": 7012.5
+      "x": 1374,
+      "y": 6637.5
     },
     {
       "id": "1251",
@@ -8204,8 +8324,8 @@
       "iso": "TR",
       "lat": 36.7,
       "lng": 29.6,
-      "x": 2008,
-      "y": 4987.5
+      "x": 1606,
+      "y": 7012.5
     },
     {
       "id": "1252",
@@ -8217,8 +8337,8 @@
       "iso": "IT",
       "lat": 43.4633,
       "lng": 11.8796,
-      "x": 930,
-      "y": 6937.5
+      "x": 2108,
+      "y": 6637.5
     },
     {
       "id": "1253",
@@ -8230,8 +8350,8 @@
       "iso": "FR",
       "lat": 46.9511,
       "lng": 4.2994,
-      "x": 577,
-      "y": 7012.5
+      "x": 1021,
+      "y": 6712.5
     },
     {
       "id": "1254",
@@ -8243,8 +8363,8 @@
       "iso": "ES",
       "lat": 41.6133,
       "lng": 1.1444,
-      "x": -1276,
-      "y": 7012.5
+      "x": -1374,
+      "y": 6637.5
     },
     {
       "id": "1255",
@@ -8256,8 +8376,8 @@
       "iso": "CO",
       "lat": 10.391,
       "lng": -75.4794,
-      "x": -804,
-      "y": 6937.5
+      "x": -902,
+      "y": 6712.5
     }
   ],
   "edges": [
@@ -16592,6 +16712,143 @@
     {
       "from": "1256",
       "to": "308",
+      "texto": "nasceu em"
+    },
+    {
+      "from": "50",
+      "to": "1257",
+      "texto": "é"
+    },
+    {
+      "from": "98",
+      "to": "1257",
+      "texto": "Dia 4"
+    },
+    {
+      "from": "1257",
+      "to": "144",
+      "texto": "nasceu em"
+    },
+    {
+      "from": "50",
+      "to": "1258",
+      "texto": "é"
+    },
+    {
+      "from": "98",
+      "to": "1258",
+      "texto": "Dia 4"
+    },
+    {
+      "from": "1258",
+      "to": "144",
+      "texto": "nasceu em"
+    },
+    {
+      "from": "1258",
+      "to": "1257",
+      "texto": "companheiros",
+      "dashes": true
+    },
+    {
+      "from": "97",
+      "to": "1259",
+      "texto": "Dia 2"
+    },
+    {
+      "from": "50",
+      "to": "1260",
+      "texto": "é"
+    },
+    {
+      "from": "52",
+      "to": "1260",
+      "texto": "é"
+    },
+    {
+      "from": "96",
+      "to": "1260",
+      "texto": "Dia 23"
+    },
+    {
+      "from": "1260",
+      "to": "1261",
+      "texto": "nasceu em"
+    },
+    {
+      "from": "50",
+      "to": "1262",
+      "texto": "é"
+    },
+    {
+      "from": "52",
+      "to": "1262",
+      "texto": "é"
+    },
+    {
+      "from": "96",
+      "to": "1262",
+      "texto": "Dia 16"
+    },
+    {
+      "from": "1262",
+      "to": "1263",
+      "texto": "nasceu em"
+    },
+    {
+      "from": "50",
+      "to": "1264",
+      "texto": "é"
+    },
+    {
+      "from": "60",
+      "to": "1264",
+      "texto": "é"
+    },
+    {
+      "from": "96",
+      "to": "1264",
+      "texto": "Dia 16"
+    },
+    {
+      "from": "1264",
+      "to": "26",
+      "texto": "nasceu em"
+    },
+    {
+      "from": "50",
+      "to": "1265",
+      "texto": "é"
+    },
+    {
+      "from": "96",
+      "to": "1265",
+      "texto": "Dia 16"
+    },
+    {
+      "from": "1265",
+      "to": "26",
+      "texto": "nasceu em"
+    },
+    {
+      "from": "1265",
+      "to": "1264",
+      "texto": "companheiros",
+      "dashes": true
+    },
+    {
+      "from": "50",
+      "to": "1266",
+      "texto": "é"
+    },
+    {
+      "from": "96",
+      "to": "1266",
+      "texto": "Dia 15"
+    },
+    {
+      "from": "1266",
+      "to": "26",
       "texto": "nasceu em"
     }
   ],

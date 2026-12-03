@@ -1,6 +1,116 @@
 {
   "santos": [
     {
+      "id": "1257",
+      "nome": "Vital de Bolonha",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "4 de novembro",
+      "cidade": "Bolonha",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 304",
+      "cidadeId": "144",
+      "idGrafo": "1257",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/10/4-nov-santos-vital-e-agricola-martires.html",
+      "relacoes": [
+        "Companheiros Agrícola de Bolonha."
+      ]
+    },
+    {
+      "id": "1258",
+      "nome": "Agrícola de Bolonha",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "4 de novembro",
+      "cidade": "Bolonha",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 304",
+      "cidadeId": "144",
+      "idGrafo": "1258",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/10/4-nov-santos-vital-e-agricola-martires.html",
+      "relacoes": [
+        "Companheiros Vital de Bolonha."
+      ]
+    },
+    {
+      "id": "1260",
+      "nome": "Tecla de Icônio",
+      "atributoLiturgico": "Mártir e Virgem",
+      "diaFesta": "23 de setembro",
+      "cidade": "Icônio",
+      "pais": "Turquia",
+      "iso": "TR",
+      "dataMorte": "século I",
+      "cidadeId": "1261",
+      "idGrafo": "1260",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/09/23-set-s-tecla-virgem-e-martir.html"
+    },
+    {
+      "id": "1262",
+      "nome": "Eufêmia de Calcedônia",
+      "atributoLiturgico": "Mártir e Virgem",
+      "diaFesta": "16 de setembro",
+      "cidade": "Calcedônia",
+      "pais": "Turquia",
+      "iso": "TR",
+      "dataMorte": "16 de setembro de 303",
+      "cidadeId": "1263",
+      "idGrafo": "1262",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/09/16-set-sta-eufemia-lucia-e-geminiano.html"
+    },
+    {
+      "id": "1264",
+      "nome": "Lúcia de Roma",
+      "atributoLiturgico": "Mártir e Viúva",
+      "diaFesta": "16 de setembro",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 303",
+      "cidadeId": "26",
+      "idGrafo": "1264",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/09/16-set-sta-eufemia-lucia-e-geminiano.html",
+      "relacoes": [
+        "Companheiros Geminiano de Roma."
+      ]
+    },
+    {
+      "id": "1265",
+      "nome": "Geminiano de Roma",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "16 de setembro",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 303",
+      "cidadeId": "26",
+      "idGrafo": "1265",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/09/16-set-sta-eufemia-lucia-e-geminiano.html",
+      "relacoes": [
+        "Companheiros Lúcia de Roma."
+      ]
+    },
+    {
+      "id": "1266",
+      "nome": "Nicomedes",
+      "atributoLiturgico": "Mártir",
+      "diaFesta": "15 de setembro",
+      "cidade": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "cerca de 90",
+      "cidadeId": "26",
+      "idGrafo": "1266",
+      "temGrafo": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/09/15-set-sao-nicomedes-martir.html"
+    },
+    {
       "id": "1256",
       "nome": "Bárbara",
       "atributoLiturgico": "Mártir e Virgem",
@@ -10314,9 +10424,79 @@
       "temGrafo": false,
       "urlPost": null,
       "resumo": "Médico caridoso, pai de doze filhos e líder leigo na região de Hué, no Vietnã, onde acolhia missionários clandestinos durante as perseguições de Minh Mang. Torturado para que pisasse no crucifixo, preferiu morrer decapitado em testemunho da fé."
+    },
+    {
+      "id": "x_274",
+      "nome": "Catarina Labouré",
+      "atributoLiturgico": "Virgem",
+      "diaFesta": "28 de novembro",
+      "cidade": "Fain-lès-Moutiers",
+      "pais": "França",
+      "iso": "FR",
+      "dataMorte": "31 de dezembro de 1876",
+      "cidadeId": "cid_fain_les_moutiers_FR",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Filha da Caridade de São Vicente de Paulo que recebeu as aparições da Virgem Maria na capela da Rue du Bac, em Paris, França. Por meio dela difundiu-se mundialmente a Medalha Milagrosa, enquanto serviu discretamente os idosos no hospício de Enghien por décadas."
+    },
+    {
+      "id": "x_275",
+      "nome": "Florêncio de Estrasburgo",
+      "atributoLiturgico": "Bispo e Confessor",
+      "diaFesta": "7 de novembro",
+      "cidade": "",
+      "pais": "Irlanda",
+      "iso": "IE",
+      "dataMorte": "cerca de 693",
+      "cidadeId": null,
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Monge peregrino irlandês que se estabeleceu como eremita na Alsácia, leste da França, antes de suceder a Santo Arbogasto no episcopado de Estrasburgo. Fundou o mosteiro de Haslach e foi celebrado pela caridade aos necessitados e pelos prodígios operados na região."
     }
   ],
   "cidades": [
+    {
+      "id": "144",
+      "nome": "Bolonha",
+      "pais": "Itália",
+      "iso": "IT",
+      "lat": 44.4949,
+      "lng": 11.3426,
+      "qtd": 3,
+      "qtdGrafo": 2
+    },
+    {
+      "id": "1261",
+      "nome": "Icônio",
+      "pais": "Turquia",
+      "iso": "TR",
+      "lat": 37.8746,
+      "lng": 32.4932,
+      "qtd": 1,
+      "qtdGrafo": 1
+    },
+    {
+      "id": "1263",
+      "nome": "Calcedônia",
+      "pais": "Turquia",
+      "iso": "TR",
+      "lat": 40.9906,
+      "lng": 29.0292,
+      "qtd": 1,
+      "qtdGrafo": 1
+    },
+    {
+      "id": "26",
+      "nome": "Roma",
+      "pais": "Itália",
+      "iso": "IT",
+      "lat": 41.9028,
+      "lng": 12.4964,
+      "qtd": 81,
+      "qtdGrafo": 74
+    },
     {
       "id": "308",
       "nome": "Nicomédia",
@@ -10436,16 +10616,6 @@
       "lng": 36.1606,
       "qtd": 6,
       "qtdGrafo": 6
-    },
-    {
-      "id": "26",
-      "nome": "Roma",
-      "pais": "Itália",
-      "iso": "IT",
-      "lat": 41.9028,
-      "lng": 12.4964,
-      "qtd": 78,
-      "qtdGrafo": 71
     },
     {
       "id": "1065",
@@ -13168,16 +13338,6 @@
       "qtdGrafo": 0
     },
     {
-      "id": "144",
-      "nome": "Bolonha",
-      "pais": "Itália",
-      "iso": "IT",
-      "lat": 44.4949,
-      "lng": 11.3426,
-      "qtd": 1,
-      "qtdGrafo": 0
-    },
-    {
       "id": "cid_bourges_FR",
       "nome": "Bourges",
       "pais": "França",
@@ -13566,16 +13726,34 @@
       "lng": 107.77,
       "qtd": 1,
       "qtdGrafo": 0
+    },
+    {
+      "id": "cid_fain_les_moutiers_FR",
+      "nome": "Fain-lès-Moutiers",
+      "pais": "França",
+      "iso": "FR",
+      "lat": 47.5819,
+      "lng": 4.2108,
+      "qtd": 1,
+      "qtdGrafo": 0
     }
   ],
   "paises": [
+    {
+      "iso": "IT",
+      "nome": "Itália",
+      "lat": 41.8719,
+      "lng": 12.5674,
+      "qtd": 219,
+      "qtdGrafo": 172
+    },
     {
       "iso": "TR",
       "nome": "Turquia",
       "lat": 38.9637,
       "lng": 35.2433,
-      "qtd": 48,
-      "qtdGrafo": 28
+      "qtd": 50,
+      "qtdGrafo": 30
     },
     {
       "iso": "IL",
@@ -13610,19 +13788,11 @@
       "qtdGrafo": 10
     },
     {
-      "iso": "IT",
-      "nome": "Itália",
-      "lat": 41.8719,
-      "lng": 12.5674,
-      "qtd": 214,
-      "qtdGrafo": 167
-    },
-    {
       "iso": "FR",
       "nome": "França",
       "lat": 46.2276,
       "lng": 2.2137,
-      "qtd": 58,
+      "qtd": 59,
       "qtdGrafo": 24
     },
     {
@@ -13870,7 +14040,7 @@
       "nome": "Irlanda",
       "lat": 53.4129,
       "lng": -8.2439,
-      "qtd": 5,
+      "qtd": 6,
       "qtdGrafo": 0
     },
     {

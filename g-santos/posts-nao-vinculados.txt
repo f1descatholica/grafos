@@ -1,28 +1,15 @@
 ============================================================
 RELATÓRIO: POSTS DO BLOG SEM VÍNCULO NO GRAFO
 ============================================================
-Gerado em: 2026-12-03 13:39:44
-Posts analisados: 553 | Vinculados: 271 | Sem vínculo: 22
+Gerado em: 2026-12-03 14:10:25
+Posts analisados: 553 | Vinculados: 276 | Sem vínculo: 9
 ------------------------------------------------------------
 - [nenhum santo no grafo em 28 de novembro] Santa Catarina Labouré, virgem: Confidente da Imaculada - 28 de Novembro | https://f1descatholica.blogspot.com/2026/11/28-nov-s-catarina-laboure-virgem.html
-- [data só em festa ignorada em 18 de novembro: 2 - Pedro, 3 - Paulo] Dedicação das Basílicas de São Pedro e São Paulo, Apóstolos: Colunas da Fé - 18 de Novembro | https://f1descatholica.blogspot.com/2026/11/18-nov-dedicacao-das-basilicas-de-s.html
-- [nome não casou em 4 de novembro (post: [VITAL, AGRICOLA] | grafo: 688 - Carlos Borromeu)] Santos Vital e Agrícola, Mártires: Patrão e Escravo Unidos - 04 de Novembro | https://f1descatholica.blogspot.com/2026/10/4-nov-santos-vital-e-agricola-martires.html
-- [nome não casou em 7 de outubro (post: [ROSARIO] | grafo: 1055 - Marcos Papa, 1056 - Sérgio, 1057 - Baco, 1058 - Marcelo, 1059 - Apuleio)] Nossa Senhora do Santo Rosário: Triunfo e Arma - 07 de Outubro | https://f1descatholica.blogspot.com/2026/10/07-out-nossa-senhora-do-santo-rosario.html
-- [nenhum santo no grafo em 2 de outubro] Santos Anjos da Guarda: Protetores e Guias - 02 de Outubro | https://f1descatholica.blogspot.com/2026/10/02-out-os-santos-anjos-da-guarda.html
 - [santo já ligado a outro post (1059 - Apuleio)] Santos Sérgio, Baco, Marcelo e Apuleio, Mártires 7 out | https://f1descatholica.blogspot.com/2026/10/7-out-ss-sergio-e-companheiros-martires.html
-- [nome não casou em 16 de setembro (post: [EUFEMIA, LUCIA, GEMINIANO] | grafo: 658 - Cornélio, 1156 - Cipriano de Cartago)] 16 de Setembro - Santas Eufêmia, Lúcia e São Geminiano, Mártires - a coroa de glória e a ilusão do palco do mundo | https://f1descatholica.blogspot.com/2026/09/16-set-sta-eufemia-lucia-e-geminiano.html
-- [data só em festa ignorada em 15 de setembro: 441 - N. Sra. das Sete Dores] 15 Setembro ✧ São Nicomedes, Mártir ✧ a espada da verdade e a coroa do sacrifício | https://f1descatholica.blogspot.com/2026/09/15-set-sao-nicomedes-martir.html
 - [nome não casou em 8 de março (post: [FRANCISCA, ROMANA] | grafo: 433 - João de Deus)] † 8 MARS. FRANCISCA ROMANA, VIÚVA | https://f1descatholica.blogspot.com/2026/03/8-mar-francisca-romana-viuva.html
 - [sem data no título] 🗓️Dec 10St. Melchiades, Pope and Martyr | https://f1descatholica.blogspot.com/2025/12/dec-10-st-melchiades-pope-and-martyr.html
 - [sem data no título] 🗓️03 DecSt. Francis Xavier, confessor | https://f1descatholica.blogspot.com/2025/12/03-dec-st-francis-xavier-confessor.html
 - [nenhum santo no grafo em 28 de novembro] 28 nov - S. Catarina Labouré, virgem | https://f1descatholica.blogspot.com/2025/11/28-nov-feria-s-catarina-laboure-virgem.html
-- [data só em festa ignorada em 18 de novembro: 2 - Pedro, 3 - Paulo] 18 novDedicação das basílicas de S. Pedro e S. Paulo | https://f1descatholica.blogspot.com/2025/11/18-nov-dedicacao-das-basilicas-de-s.html
 - [nenhum santo no grafo em 7 de novembro] 07 nov - S. Florêncio, bispo e confessor | https://f1descatholica.blogspot.com/2025/11/07-out-s-florencio-bispo-e-confessor.html
-- [nome não casou em 7 de outubro (post: [ROSARIO] | grafo: 1055 - Marcos Papa, 1056 - Sérgio, 1057 - Baco, 1058 - Marcelo, 1059 - Apuleio)] 07 outNossa Senhora do Santo Rosário | https://f1descatholica.blogspot.com/2025/10/07-out-nossa-senhora-do-santo-rosario.html
-- [nenhum santo no grafo em 2 de outubro] 02 outOs Santos Anjos da Guarda | https://f1descatholica.blogspot.com/2025/10/02-out-os-santos-anjos-da-guarda.html
-- [nome não casou em 23 de setembro (post: [TECLA] | grafo: 664 - Lino)] Santa Tecla: Protomártir das Mulheres - 23 de Setembro | https://f1descatholica.blogspot.com/2025/09/23-set-s-tecla-virgem-e-martir.html
-- [nome não casou em 1 de agosto (post: [PEDRO, CORRENTES] | grafo: 1209 - Santos Macabeus)] 01 AGO ✧ S. PEDRO APÓSTOLO ÀS CORRENTES ✧ o poder das chaves que despedaça as prisões do mundo | https://f1descatholica.blogspot.com/2025/08/01-ago-s-pedro-apostolo-as-correntes.html
 - [sem data no título] S. PEDRO E S. PAULO, APÓSTOLOS ✧ as colunas inabaláveis da verdade e o fundamento da santa igreja | https://f1descatholica.blogspot.com/2025/06/29junho-sao-pedro-e-sao-paulo-apostolos.html
-- [data só em festa ignorada em 30 de junho: 2 - Pedro, 3 - Paulo] 30 Junho ✧ Comemoração de São Paulo, Apóstolo ✧ o vaso de eleição e a glória do martírio | https://f1descatholica.blogspot.com/2025/06/30-junho-comemoracao-de-s-paulo-apostolo.html
-- [data só em festa ignorada em 6 de maio: 55 - João] † 06 Maio • S. João, Apóstolo e Evangelista, perante a Porta Latina • O cálice do sacrifício e a proteção divina | https://f1descatholica.blogspot.com/2025/05/6-maio-s-joao-apostolo-e-evangelista.html
 - [nome não casou em 4 de fevereiro (post: [JOAO, BRITO] | grafo: 417 - André Corsini)] 04 fevS. João de Brito, bispo | https://f1descatholica.blogspot.com/2025/02/liturgia-diaria-04-fev-sao-joao-de-brito.html
