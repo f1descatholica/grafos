@@ -697,7 +697,7 @@ function santosNomesCompativeis(toksA, toksB) {
 
 var RE_POST_NAO_SANTO = /\b(VIGILIA|OITAVA|DOMINGO|DOMINICA|MISSA|QUARESMA|ADVENTO|TEMPORAS|CINZAS|PENTECOSTES|EPIFANIA|PASCOA|ASCENSAO|CORPUS\s+CHRISTI|SANTISSIMA\s+TRINDADE|ROGACOES|(?:IN\s+ALBIS|SEMANA\s+DA\s+PAIXAO)O?|SEXAGESIMA|QUINQUAGESIMA|SEPTUAGESIMA|SEMANA\s+SANTA|SEGUNDA-FEIRA|TERCA-FEIRA|QUARTA-FEIRA|QUINTA-FEIRA|SEXTA-FEIRA|\d+[AªOº]?-?FEIRA|SABADO\s+(?:DE\s+NOSSA|SANTO|IN\s+ALBIS|DA\s+\d)|TODOS\s+OS\s+SANTOS|FIEIS\s+DEFUNTOS|DIA\s+DE\s+FINADOS|CRISTO\s+REI|SAGRADO\s+CORACAO|PRECIOSISSIMO\s+SANGUE|SANTISSIMO\s+NOME\s+DE\s+JESUS|SAGRADA\s+FAMILIA|CIRCUNCISAO|FUGA\s+DE\s+NOSSO\s+SENHOR|NATIVIDADE\s+DE\s+NOSSO\s+SENHOR|EXALTACAO\s+DA\s+SANTA\s+CRUZ|INVENCAO\s+DA\s+SANTA\s+CRUZ|INVENCAO\s+DAS\s+RELIQUIAS|SANTAS\s+RELIQUIAS|IMPRESSAO\s+DOS\s+ESTIGMAS|DECAPITACAO\s+DE|DEDICACAO\s+DA(?:S)?\s+(?:ARQUI)?BASILICA|FERIA|SEGUNDA\s+VEZ|PATROCINIO\s+DE)\b/;
 var RE_POST_MARIANO = /\b(NOSSA\s+SENHORA|VIRGEM\s+MARIA|IMACULADA\s+CONCEICAO|RAINHA\s+DA\s+PAZ|SANTISSIMO\s+NOME\s+DE\s+MARIA|MEDALHA\s+MILAGROSA|N\s+SENHORA)\b/;
-var RE_INICIO_SANTO_PESSOAL = /\b(S|SAO|SANTO|SANTA|SS)\s+(?!MARIA\b|CRUZ\b|FAMILIA\b|IGREJA\b)[A-Z]{2,}/;
+var RE_INICIO_SANTO_PESSOAL = /\b(S|SAO|SANTO|SANTA|SS)\s+(?!MARIA\b|CRUZ\b|FAMILIA\b|IGREJA\b|ROSARIO\b)[A-Z]{2,}/;
 
 function ehPostLiturgicoIgnorado(tituloBruto, cfgMapa) {
   var norm = normalizarSemAcentoMaiuscula(tituloBruto).replace(/[.,]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -1686,6 +1686,14 @@ function vincularPostsAosSantos(todosNos, regrasCarregadas, todosSetas, posts, p
       return;
     }
     if (perdeuParaMaisNovo) return;
+
+    var ehFestaIgnoradaDoSanto = (santosTodasPorMD[chaveMD] || []).some(function(idSanto) {
+      if (idsNaData.indexOf(idSanto) !== -1) return false;
+      var santo = nosPorId[idSanto];
+      if (!santo || !niveisSet.has(santo.level)) return false;
+      return santosNomesCompativeis(extrairTokensIdentidadeSanto(santo.label), toksPost);
+    });
+    if (ehFestaIgnoradaDoSanto) return;
 
     var candidatosValidos = listarNomesPorChave(santosValidosPorMD, chaveMD);
     var candidatosTodos = listarNomesPorChave(santosTodasPorMD, chaveMD);
