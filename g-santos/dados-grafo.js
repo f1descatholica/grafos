@@ -130,6 +130,20 @@ var todosNos = [
     // ==========================================
     // diversos
 	
+	
+{ id: '1257', level: 3, label: 'Vital de Bolonha', grupo: 'pessoa', ano: 304, localNasc: '144', dataMorte: 'cerca de 304' },
+{ id: '1258', level: 3, label: 'Agrícola de Bolonha', grupo: 'pessoa', ano: 304, localNasc: '144', dataMorte: 'cerca de 304' },
+{ id: '1259', level: 2, label: 'Anjos da Guarda', grupo: 'pessoa', ano: 1 },
+{ id: '1260', level: 2, label: 'Tecla de Icônio', grupo: 'pessoa', ano: 90, localNasc: '1261', dataMorte: 'século I' },
+{ id: '1262', level: 3, label: 'Eufêmia de Calcedônia', grupo: 'pessoa', ano: 303, localNasc: '1263', dataMorte: '16 de setembro de 303' },
+{ id: '1264', level: 3, label: 'Lúcia de Roma', grupo: 'pessoa', ano: 303, localNasc: '26', dataMorte: 'cerca de 303' },
+{ id: '1265', level: 3, label: 'Geminiano de Roma', grupo: 'pessoa', ano: 303, localNasc: '26', dataMorte: 'cerca de 303' },
+{ id: '1266', level: 2, label: 'Nicomedes', grupo: 'pessoa', ano: 90, localNasc: '26', dataMorte: 'cerca de 90' },
+
+
+{ id: '1261', level: 8, categoria: 'atuacao', label: 'Icônio (Turquia)', grupo: 'localizacao', pais: 'Turquia', iso: 'TR', lat: 37.8746, lng: 32.4932 },
+{ id: '1263', level: 8, categoria: 'atuacao', label: 'Calcedônia (Turquia)', grupo: 'localizacao', pais: 'Turquia', iso: 'TR', lat: 40.9906, lng: 29.0292 },
+
 { id: '1256', level: 3, label: 'Bárbara', grupo: 'pessoa', ano: 306, localNasc: '308', dataMorte: 'cerca de 306' },
 
     // ==========================================
@@ -2768,7 +2782,44 @@ var todosSetas = [
 { from: '50', to: '1256', texto: 'é' },
 { from: '52', to: '1256', texto: 'é' },
 { from: '99', to: '1256', texto: 'Dia 4' },
-{ from: '1256', to: '308', texto: 'nasceu em' }
+{ from: '1256', to: '308', texto: 'nasceu em' },
+
+
+
+{ from: '50', to: '1257', texto: 'é' },
+{ from: '98', to: '1257', texto: 'Dia 4' },
+{ from: '1257', to: '144', texto: 'nasceu em' },
+
+{ from: '50', to: '1258', texto: 'é' },
+{ from: '98', to: '1258', texto: 'Dia 4' },
+{ from: '1258', to: '144', texto: 'nasceu em' },
+{ from: '1258', to: '1257', texto: 'companheiros', dashes: true },
+
+{ from: '97', to: '1259', texto: 'Dia 2' },
+
+{ from: '50', to: '1260', texto: 'é' },
+{ from: '52', to: '1260', texto: 'é' },
+{ from: '96', to: '1260', texto: 'Dia 23' },
+{ from: '1260', to: '1261', texto: 'nasceu em' },
+
+{ from: '50', to: '1262', texto: 'é' },
+{ from: '52', to: '1262', texto: 'é' },
+{ from: '96', to: '1262', texto: 'Dia 16' },
+{ from: '1262', to: '1263', texto: 'nasceu em' },
+
+{ from: '50', to: '1264', texto: 'é' },
+{ from: '60', to: '1264', texto: 'é' },
+{ from: '96', to: '1264', texto: 'Dia 16' },
+{ from: '1264', to: '26', texto: 'nasceu em' },
+
+{ from: '50', to: '1265', texto: 'é' },
+{ from: '96', to: '1265', texto: 'Dia 16' },
+{ from: '1265', to: '26', texto: 'nasceu em' },
+{ from: '1265', to: '1264', texto: 'companheiros', dashes: true },
+
+{ from: '50', to: '1266', texto: 'é' },
+{ from: '96', to: '1266', texto: 'Dia 15' },
+{ from: '1266', to: '26', texto: 'nasceu em' }
 
 ];
 
