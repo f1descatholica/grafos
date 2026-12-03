@@ -1,8 +1,8 @@
 ============================================================
 RELATÓRIO: POSTS DO BLOG SEM VÍNCULO NO GRAFO
 ============================================================
-Gerado em: 2026-12-02 23:41:43
-Posts analisados: 551 | Vinculados: 233 | Sem vínculo: 318
+Gerado em: 2026-12-03 00:03:29
+Posts analisados: 551 | Vinculados: 262 | Sem vínculo: 289
 ------------------------------------------------------------
 - [sem data no título] Primeiro Domingo do Advento: Vigília, Luz, Esperança | https://f1descatholica.blogspot.com/2026/11/i-domingo-do-advento.html
 - [nenhum santo no grafo em 28 de novembro] Vigília de Santo André, Apóstolo: O Primeiro Chamado - 28 de Novembro | https://f1descatholica.blogspot.com/2026/11/29-nov-vigilia-de-s-andre.html
@@ -19,7 +19,7 @@ Posts analisados: 551 | Vinculados: 233 | Sem vínculo: 318
 - [nenhum santo no grafo em 1 de novembro] Festa de Todos os Santos: A multidão gloriosa - 01 de Novembro | https://f1descatholica.blogspot.com/2026/11/01-nov-festa-de-todos-os-santos.html
 - [sem data no título] Vigésimo Terceiro Domingo depois de Pentecostes | https://f1descatholica.blogspot.com/2026/11/xxiii-domingo-depois-de-pentecostes.html
 - [nenhum santo no grafo em 31 de outubro] Vigília de Todos os Santos: A Purificação para a Glória Celestial - 31 de Outubro | https://f1descatholica.blogspot.com/2026/10/31-out-vigilia-de-todos-os-santos.html
-- [nome não casou em 4 de novembro (post: [SANTOS, VITAL, AGRICOLA, MARTIRES] | grafo: 688 - Carlos Borromeu)] Santos Vital e Agrícola, Mártires: Patrão e Escravo Unidos - 04 de Novembro | https://f1descatholica.blogspot.com/2026/10/4-nov-santos-vital-e-agricola-martires.html
+- [nome não casou em 4 de novembro (post: [VITAL, AGRICOLA] | grafo: 688 - Carlos Borromeu)] Santos Vital e Agrícola, Mártires: Patrão e Escravo Unidos - 04 de Novembro | https://f1descatholica.blogspot.com/2026/10/4-nov-santos-vital-e-agricola-martires.html
 - [nenhum santo no grafo em 27 de outubro] Vigília de São Simão e São Judas Tadeu, Apóstolos - 27 de Outubro | https://f1descatholica.blogspot.com/2026/10/27-octobris-in-vigilia-s-simao-e-s.html
 - [sem data no título] Vigésimo Segundo Domingo depois de Pentecostes | https://f1descatholica.blogspot.com/2026/10/xxii-domingo-depois-de-pentecostes.html
 - [nome não casou em 25 de outubro (post: [NOSSO, SENHOR, JESUS, CRISTO] | grafo: 686 - Crisanto, 1160 - Daria)] Festa de Nosso Senhor Jesus Cristo Rei: O Soberano Universal - 25 de Outubro | https://f1descatholica.blogspot.com/2026/10/26-out-festa-de-cristo-rei.html
@@ -35,19 +35,15 @@ Posts analisados: 551 | Vinculados: 233 | Sem vínculo: 318
 - [sem data no título] 19º Domingo depois de Pentecostes | https://f1descatholica.blogspot.com/2026/10/xix-domingo-depois-de-pentecostes.html
 - [nenhum santo no grafo em 2 de outubro] Santos Anjos da Guarda: Protetores e Guias - 02 de Outubro | https://f1descatholica.blogspot.com/2026/10/02-out-os-santos-anjos-da-guarda.html
 - [nome não casou em 1 de outubro (post: [MEDIANEIRA, TODAS, GRACAS] | grafo: 669 - Remígio)] Nossa Senhora Medianeira de Todas as Graças: Canal da Salvação - 1 de Outubro | https://f1descatholica.blogspot.com/2026/10/nossa-senhora-medianeira-de-todas-as.html
-- [sem data no título] São Remígio, confessor: Apóstolo dos Francos - 1º de outubro | https://f1descatholica.blogspot.com/2026/10/01-out-s-remigio-bispo-e-confessor.html
 - [sem data no título] 18º Domingo depois de Pentecostes | https://f1descatholica.blogspot.com/2026/09/27-de-setembro-xviii-domingo-depois-de.html
-- [nome não casou em 26 de setembro (post: [SANTOS, CIPRIANO, JUSTINA] | grafo: 665 - Cipriano de Antioquia, 1177 - Justina de Antioquia)] Santos Cipriano e Justina: a virgem e o converso - 26 de Setembro | https://f1descatholica.blogspot.com/2026/09/santos-cipriano-e-justina-martires.html
+- [nome não casou em 26 de setembro (post: [CIPRIANO, JUSTINA] | grafo: 665 - Cipriano de Antioquia, 1177 - Justina de Antioquia)] Santos Cipriano e Justina: a virgem e o converso - 26 de Setembro | https://f1descatholica.blogspot.com/2026/09/santos-cipriano-e-justina-martires.html
 - [nenhum santo no grafo em 24 de setembro] Nossa Senhora das Mercês: A Libertadora dos Cativos - 24 de Setembro | https://f1descatholica.blogspot.com/2026/09/nossa-senhora-das-merces-libertadora_0503426170.html
 - [nome não casou em 23 de setembro (post: [TECLA] | grafo: 664 - Lino)] Santa Tecla: Protomártir das Mulheres - 23 de Setembro | https://f1descatholica.blogspot.com/2025/09/23-set-s-tecla-virgem-e-martir.html
-- [nome não casou em 22 de setembro (post: [MAURICIO, COMPANHEIROS, MARTIRES] | grafo: 662 - Tomás de Vilanova, 663 - Maurício e Comp.)] São Maurício e companheiros, Mártires - 22 de Setembro | https://f1descatholica.blogspot.com/2025/09/22-set-s-mauricio-e-companheiros.html
 - [sem data no título] 17º Domingo depois de Pentecostes - o duplo mandamento do amor e a verdadeira unidade | https://f1descatholica.blogspot.com/2025/10/05-out-xvii-domingo-depois-de.html
-- [nome não casou em 20 de setembro (post: [EUSTAQUIO, COMPANHEIROS, MARTIRES] | grafo: 661 - Eustáquio e Comp.)] 20 de Setembro - São Eustáquio e Companheiros, Mártires - a glória do sacrifício contra as ilusões do mundo | https://f1descatholica.blogspot.com/2025/09/20-set-s-eustaquio-e-companheiros.html
 - [nome não casou em 20 de setembro (post: [VIGILIA, MATEUS] | grafo: 661 - Eustáquio e Comp.)] 20 de Setembro - Vigília de São Mateus, Apóstolo e Evangelista - o chamado da graça e a renúncia ao mundo | https://f1descatholica.blogspot.com/2025/09/20-set-vigilia-s-mateus.html
-- [nome não casou em 19 de setembro (post: [JANUARIO, COMPANHEIROS, MARTIRES] | grafo: 660 - Januário e Comp.)] 19 de Setembro - São Januário e companheiros, mártires - o sangue que clama pela eternidade | https://f1descatholica.blogspot.com/2025/09/19-set-s-januario-bispo-e-seus.html
 - [nome não casou em 19 de setembro (post: [SALETTE] | grafo: 660 - Januário e Comp.)] 19 de Setembro - Nossa Senhora de La Salette - as lágrimas da mãe e o pranto da eternidade | https://f1descatholica.blogspot.com/2025/09/19-set-nossa-senhora-de-la-salette.html
 - [data só em festa ignorada em 17 de setembro: 8 - Francisco] 17 de Setembro - Impressão dos Estigmas de São Francisco de Assis - o selo da paixão na carne do pobrezinho | https://f1descatholica.blogspot.com/2025/09/17-set-impressao-dos-estigmas-de-s.html
-- [nome não casou em 16 de setembro (post: [SANTAS, EUFEMIA, LUCIA, GEMINIANO, MARTIRES] | grafo: 658 - Cornélio, 1156 - Cipriano de Cartago)] 16 de Setembro - Santas Eufêmia, Lúcia e São Geminiano, Mártires - a coroa de glória e a ilusão do palco do mundo | https://f1descatholica.blogspot.com/2026/09/16-set-sta-eufemia-lucia-e-geminiano.html
+- [nome não casou em 16 de setembro (post: [EUFEMIA, LUCIA, GEMINIANO] | grafo: 658 - Cornélio, 1156 - Cipriano de Cartago)] 16 de Setembro - Santas Eufêmia, Lúcia e São Geminiano, Mártires - a coroa de glória e a ilusão do palco do mundo | https://f1descatholica.blogspot.com/2026/09/16-set-sta-eufemia-lucia-e-geminiano.html
 - [sem data no título] As Sete Dores de Nossa Senhora - a co-redenção e o amor maternal ao pé da cruz | https://f1descatholica.blogspot.com/2025/09/15-set-as-sete-dores-de-nossa-senhora.html
 - [data só em festa ignorada em 15 de setembro: 441 - N. Sra. das Sete Dores] 15 Setembro ✧ São Nicomedes, Mártir ✧ a espada da verdade e a coroa do sacrifício | https://f1descatholica.blogspot.com/2026/09/15-set-sao-nicomedes-martir.html
 - [nenhum santo no grafo em 14 de setembro] 14 de Setembro - Exaltação da Santa Cruz - o triunfo do madeiro sobre a vaidade do mundo | https://f1descatholica.blogspot.com/2025/09/14-set-exaltacao-da-santa-cruz.html
@@ -69,16 +65,14 @@ Posts analisados: 551 | Vinculados: 233 | Sem vínculo: 318
 - [data só em festa ignorada em 3 de agosto: 630 - Estêvão, Protomártir] 03 AGO ✧ INVENÇÃO DAS RELÍQUIAS DE SANTO ESTÊVÃO ✧ a rocha do testemunho que esmaga os ídolos de carne | https://f1descatholica.blogspot.com/2026/07/03-ago-invencao-das-reliquias-de-santo.html
 - [sem data no título] X DOMINGO DEPOIS DE PENTECOSTES ✧ o abismo da soberba e o triunfo do coração contrito | https://f1descatholica.blogspot.com/2025/08/17-ago-x-domingo-de-pentecostes.html
 - [nome não casou em 1 de agosto (post: [PEDRO, CORRENTES] | grafo: 1209 - Santos Macabeus)] 01 AGO ✧ S. PEDRO APÓSTOLO ÀS CORRENTES ✧ o poder das chaves que despedaça as prisões do mundo | https://f1descatholica.blogspot.com/2025/08/01-ago-s-pedro-apostolo-as-correntes.html
-- [nome não casou em 1 de agosto (post: [SETE, IRMAOS, MACABEUS, MARTIRES] | grafo: 1209 - Santos Macabeus)] 01 AGO ✧ OS SETE IRMÃOS MACABEUS, Mártires ✧ a luz do testemunho que dissipa as sombras da hipocrisia | https://f1descatholica.blogspot.com/2026/08/01-ago-os-sete-irmaos-macabeus.html
 - [nome não casou em 31 de julho (post: [INACIO, LOIOLA] | grafo: 14 - Inácio de Loyola)] 31 Julho ✧ Santo Inácio de Loiola, Confessor ✧ o soldado de cristo contra as ilusões do mundo | https://f1descatholica.blogspot.com/2025/07/31-julho-s-inacio-de-loiola-confessor.html
-- [nome não casou em 30 de julho (post: [SANTOS, ABDAO, SENEN, MARTIRES] | grafo: 222 - Abdon, 1145 - Sennen)] 30 Julho ✧ Santos Abdão e Sénen, Mártires ✧ a glória do martírio contra as ilusões do mundo | https://f1descatholica.blogspot.com/2025/07/30-julho-ss-abdao-e-senen-martires.html
+- [nome não casou em 30 de julho (post: [ABDAO, SENEN] | grafo: 222 - Abdon, 1145 - Sennen)] 30 Julho ✧ Santos Abdão e Sénen, Mártires ✧ a glória do martírio contra as ilusões do mundo | https://f1descatholica.blogspot.com/2025/07/30-julho-ss-abdao-e-senen-martires.html
 - [sem data no título] IX Domingo depois de Pentecostes ✧ as lágrimas do salvador e a purificação do templo | https://f1descatholica.blogspot.com/2026/07/ix-domingo-depois-de-pentecostes.html
 - [nome não casou em 24 de julho (post: [VIGILIA, TIAGO, MAIOR] | grafo: 217 - Cristina)] 24 JULHO ✧ VIGÍLIA DE S. TIAGO MAIOR, APÓSTOLO ✧ o cálice do sacrifício e a coroa da amizade divina | https://f1descatholica.blogspot.com/2025/07/24-julho-vigilia-de-s-tiago-apostolo.html
 - [sem data no título] VIII Domingo depois de Pentecostes ✧ a prudência dos filhos da luz | https://f1descatholica.blogspot.com/2025/08/03-ago-viii-domingo-depoiis-de.html
 - [nenhum santo no grafo em 16 de julho] 16 Julho ✧ Nossa Senhora do Carmo ✧ o sagrado escapulário como escudo contra as lisonjas do mundo | https://f1descatholica.blogspot.com/2025/07/16-julho-festa-de-nossa-senhora-do-carmo.html
-- [nome não casou em 15 de julho (post: [INACIO, AZEVEDO, COMPANHEIROS, MARTIRES] | grafo: 209 - Henrique, 1201 - Inácio de Azevedo e Comp.)] 15 Julho ✧ S. Inácio de Azevedo e Companheiros, Mártires ✧ o martírio como semente de vida eterna contra o ódio do mundo | https://f1descatholica.blogspot.com/2025/07/15-julho-bem-aventurados-inacio-de.html
 - [sem data no título] VII Domingo depois de Pentecostes ✧ os frutos da árvore e a astúcia dos falsos profetas | https://f1descatholica.blogspot.com/2025/07/27-julho-vii-domingo-depois-de.html
-- [nome não casou em 12 de julho (post: [NABOR, FELIX, MARTIRES] | grafo: 206 - João Gualberto, 1199 - Nabor (de Milão), 1200 - Félix (de Milão))] 12 Julho ✧ Ss. Nabor e Félix, Mártires ✧ o sangue dos fortes contra a fumaça dos ídolos | https://f1descatholica.blogspot.com/2025/07/ss-nabor-e-felix-martires-sl-33.html
+- [nome não casou em 12 de julho (post: [NABOR, FELIX] | grafo: 206 - João Gualberto, 1199 - Nabor (de Milão), 1200 - Félix (de Milão))] 12 Julho ✧ Ss. Nabor e Félix, Mártires ✧ o sangue dos fortes contra a fumaça dos ídolos | https://f1descatholica.blogspot.com/2025/07/ss-nabor-e-felix-martires-sl-33.html
 - [nome não casou em 9 de julho (post: [PAZ] | grafo: 1198 - Maria Goretti)] 09 JULHO ✧ Nossa Senhora, Rainha da Paz ✧ A verdadeira paz no combate pelo reino de Deus | https://f1descatholica.blogspot.com/2025/07/09-julho-nossa-senhora-rainha-da-paz.html
 - [sem data no título] S. PEDRO E S. PAULO, APÓSTOLOS ✧ as colunas inabaláveis da verdade e o fundamento da santa igreja | https://f1descatholica.blogspot.com/2025/06/29junho-sao-pedro-e-sao-paulo-apostolos.html
 - [sem data no título] VI DOMINGO DEPOIS DE PENTECOSTES ✧ a multidão no deserto e o pão da vida eterna | https://f1descatholica.blogspot.com/2025/07/20-julho-vi-domingo-depois-de.html
@@ -89,7 +83,7 @@ Posts analisados: 551 | Vinculados: 233 | Sem vínculo: 318
 - [sem data no título] Quinto Domingo Depois de Pentecostes ✧ a verdadeira justiça e a purificação do altar interior | https://f1descatholica.blogspot.com/2025/07/13-julho-v-domingo-depois-de-pentecostes.html
 - [nenhum santo no grafo em 27 de junho] 27 Jun ✧ Nossa Senhora do Perpétuo Socorro ✧ o amparo celestial contra o naufrágio da fé | https://f1descatholica.blogspot.com/2026/06/27-jun-nossa-senhora-do-perpetuo.html
 - [sem data no título] Vigília de S. Pedro e S. Paulo, Apóstolos ✧ a suprema confissão de amor no patíbulo da cruz | https://f1descatholica.blogspot.com/2025/06/28-junho-vigilia-dos-ss-pedro-e-paulo.html
-- [nome não casou em 26 de junho (post: [JOAO, PAULO, MARTIRES] | grafo: 237 - João (Mártir de Roma), 1163 - Paulo (Mártir de Roma))] 26 Jun ✧ Ss. João e Paulo, Mártires ✧ o triunfo sobre o respeito humano e a coroa do martírio | https://f1descatholica.blogspot.com/2025/06/26-junho-ss-joao-e-paulo-martires.html
+- [nome não casou em 26 de junho (post: [JOAO, PAULO] | grafo: 237 - João (Mártir de Roma), 1163 - Paulo (Mártir de Roma))] 26 Jun ✧ Ss. João e Paulo, Mártires ✧ o triunfo sobre o respeito humano e a coroa do martírio | https://f1descatholica.blogspot.com/2025/06/26-junho-ss-joao-e-paulo-martires.html
 - [nenhum santo no grafo em 23 de junho] 23 Junho ✧ Vigília da Natividade de São João Batista ✧ voz que clama preparando os corações para o salvador | https://f1descatholica.blogspot.com/2025/06/23-junho-vigilia-da-natividade-de-s.html
 - [sem data no título] Quarto domingo depois de Pentecostes ✧ a barca de pedro em meio aos gemidos da criação | https://f1descatholica.blogspot.com/2025/07/06-julho-iv-domingo-depois-de.html
 - [sem data no título] Sábado de Nossa Senhora ✧ a morada santa da sabedoria eterna | https://f1descatholica.blogspot.com/2024/09/missa-salve-commune-festorum-b-mari.html
@@ -98,7 +92,7 @@ Posts analisados: 551 | Vinculados: 233 | Sem vínculo: 318
 - [sem data no título] Corpus Christi ✧ Solenidade do Santíssimo Corpo de Cristo ✧ o pão vivo descido do céu | https://f1descatholica.blogspot.com/2025/06/19-junho-festa-de-corpus-christi.html
 - [sem data no título] Segundo Domingo Depois de Pentecostes ✧ a ceia do senhor e o amor fraterno | https://f1descatholica.blogspot.com/2025/06/22-junho-ii-domingo-de-pentecostes.html
 - [sem data no título] ✧ Primeiro Domingo depois de Pentecostes ✧ Sede misericordiosos como vosso Pai | https://f1descatholica.blogspot.com/2025/06/15-junho-i-domingo-depois-de-pentecostes.html
-- [sem nome identificável | 1 de junho] ✧ 01 junho ✧ Nossa Senhora Rainha ✧ A verdadeira realeza forjada na humildade | https://f1descatholica.blogspot.com/2025/05/31-maio-nossa-senhora-rainha.html
+- [nenhum santo no grafo em 1 de junho] ✧ 01 junho ✧ Nossa Senhora Rainha ✧ A verdadeira realeza forjada na humildade | https://f1descatholica.blogspot.com/2025/05/31-maio-nossa-senhora-rainha.html
 - [sem data no título] ✧ Domingo da Santíssima Trindade ✧ A preservação do depósito sagrado | https://f1descatholica.blogspot.com/2025/06/15-junho-festa-da-santissima-trindade.html
 - [sem data no título] ✧ Sábado das Têmporas de Pentecostes ✧ O amor de Deus derramado em nossos corações | https://f1descatholica.blogspot.com/2025/06/14-junho-sabado-das-temporas-de.html
 - [sem data no título] ✧ Sexta-feira das Têmporas de Pentecostes ✧ O mestre da justiça e o perdão dos pecados | https://f1descatholica.blogspot.com/2025/06/13junho-6a-feira-das-temporas-de.html
@@ -115,43 +109,24 @@ Posts analisados: 551 | Vinculados: 233 | Sem vínculo: 318
 - [sem data no título] Vigília da Ascensão de Nosso Senhor - A espera militante e a voz de júbilo da Igreja | https://f1descatholica.blogspot.com/2025/05/28-maio-vigilia-da-ascensao-de-nosso.html
 - [sem data no título] Litânias Menores (Dias de Rogações) • A oração perseverante e a confiança na misericórdia de Deus | https://f1descatholica.blogspot.com/2026/05/litanias-menores-dias-de-rogacoes.html
 - [sem data no título] V Domingo depois da Páscoa • A alegria da redenção e a prática pura da fé contra as ilusões do mundo | https://f1descatholica.blogspot.com/2025/05/v-domindo-depois-da-pascoa.html
-- [sem nome identificável | 8 de maio] † 08 Maio • Aparição de S. Miguel Arcanjo • A espada celeste na defesa da fé e dos pequenos | https://f1descatholica.blogspot.com/2025/05/08-maio-aparicao-de-sao-miguel-arcanjo.html
-- [sem nome identificável | 7 de maio] † 7 Maio • S. Estanislau, bispo e mártir • Permanecer em Cristo e testemunhar a verdade | https://f1descatholica.blogspot.com/2025/05/6-maio-s-estanislau-bispo-e-martir.html
-- [sem nome identificável | 6 de maio] † 06 Maio • S. João, Apóstolo e Evangelista, perante a Porta Latina • O cálice do sacrifício e a proteção divina | https://f1descatholica.blogspot.com/2025/05/6-maio-s-joao-apostolo-e-evangelista.html
-- [sem nome identificável | 5 de maio] † 5 Maio • S. Pio V, Papa e Confessor • A rocha inabalável da fé e o pastoreio do rebanho | https://f1descatholica.blogspot.com/2025/05/05-maio-s-pio-v-papa-e-confessor.html
-- [sem nome identificável | 3 de maio] † 03 Maio • Invenção da Santa Cruz • A exaltação do amor no lenho da salvação | https://f1descatholica.blogspot.com/2025/05/03-maio-invencao-da-santa-cruz.html
+- [santo já ligado a outro post (603 - Miguel Arcanjo)] † 08 Maio • Aparição de S. Miguel Arcanjo • A espada celeste na defesa da fé e dos pequenos | https://f1descatholica.blogspot.com/2025/05/08-maio-aparicao-de-sao-miguel-arcanjo.html
+- [data só em festa ignorada em 6 de maio: 55 - João] † 06 Maio • S. João, Apóstolo e Evangelista, perante a Porta Latina • O cálice do sacrifício e a proteção divina | https://f1descatholica.blogspot.com/2025/05/6-maio-s-joao-apostolo-e-evangelista.html
+- [nenhum santo no grafo em 3 de maio] † 03 Maio • Invenção da Santa Cruz • A exaltação do amor no lenho da salvação | https://f1descatholica.blogspot.com/2025/05/03-maio-invencao-da-santa-cruz.html
 - [sem data no título] IV domingo depois da Páscoa • O Espírito da verdade e a dádiva perfeita | https://f1descatholica.blogspot.com/2025/05/iv-domingo-depois-da-pascoa.html
-- [sem nome identificável | 2 de maio] † 02 Maio • S. Atanásio, bispo, confessor e doutor • A confissão destemida da fé em meio às perseguições do mundo | https://f1descatholica.blogspot.com/2025/05/02-maio-s-atanasio-bispo-confessor-e.html
-- [sem nome identificável | 30 de abril] † 30 Abril • S. Catarina de Sena, virgem • O fogo do amor divino e a vigilância da alma | https://f1descatholica.blogspot.com/2025/04/30-abril-s-catarina-de-sena-virgem.html
 - [sem data no título] Patrocínio de S. José • A proteção universal do pai nutrício | https://f1descatholica.blogspot.com/2026/04/patrocinio-de-s-jose-protecao-universal.html
-- [sem nome identificável | 29 de abril] † 29 Abril • S. Pedro de Verona, mártir • O testemunho de sangue e a união com a verdadeira videira | https://f1descatholica.blogspot.com/2025/04/29-abril-sao-pedro-de-verona-martir.html
-- [sem nome identificável | 28 de abril] † 28 Abril • S. Paulo da Cruz, confessor • A loucura da cruz e a urgência da missão | https://f1descatholica.blogspot.com/2025/04/28-marco-s-paulo-da-cruz-confessor.html
-- [sem nome identificável | 28 de abril] † 28 Abril • S. Vital, mártir • A coragem do martírio e a união à Videira verdadeira | https://f1descatholica.blogspot.com/2026/04/28-abril-s-vital-martir-coragem-do.html
-- [sem nome identificável | 27 de abril] † 27 Abril • S. Pedro Canísio, confessor e doutor da Igreja • A defesa da sã doutrina e a luz do mundo | https://f1descatholica.blogspot.com/2026/04/27-abril-s-pedro-canisio-confessor-e.html
 - [sem data no título] III Domingo depois da Páscoa • A tristeza passageira e a alegria imperecível dos peregrinos | https://f1descatholica.blogspot.com/2025/05/iii-domingo-depois-da-pascoa.html
-- [sem nome identificável | 25 de abril] † 25 Abril • S. Marcos, Evangelista • O leão alado e a missão de pregar o Reino | https://f1descatholica.blogspot.com/2025/04/25-de-abril-sao-marcos-evangelista.html
-- [sem nome identificável | 24 de abril] † 24 Abril • S. Fiel de Sigmaringa, mártir • Fiel a Deus até o martírio | https://f1descatholica.blogspot.com/2026/04/s-fiel-de-sigmaringa.html
-- [sem nome identificável | 23 de abril] † 23 Abril • S. Jorge, mártir • O ramo frutífero e o bom combate da fé | https://f1descatholica.blogspot.com/2026/04/sao-jorge-martir.html
-- [sem nome identificável | 19 de março] † 19 MARÇO • S. JOSÉ, ESPOSO DA SSMA. VIRGEM MARIA • o justo e fiel guardião da Sagrada Família | https://f1descatholica.blogspot.com/2025/03/liturgia-diaria-19-mar-s-jose-esposo-da.html
-- [sem nome identificável | 22 de abril] † 22 Abril • S. Sotero e S. Caio, papas e mártires • A fidelidade pastoral e a coroa do martírio | https://f1descatholica.blogspot.com/2026/04/22-abril-ss-sotero-e-caio-papas-e.html
-- [sem nome identificável | 21 de abril] † 21 Abril • S. Anselmo, bispo, confessor e doutor • A firmeza da sã doutrina e o sal da terra | https://f1descatholica.blogspot.com/2026/04/21-abril-s-anselmo-bispo-confessor-e.html
+- [nome não casou em 24 de abril (post: [FIEL, SIGMARINGA] | grafo: 452 - Fidélis de Sigmaringa)] † 24 Abril • S. Fiel de Sigmaringa, mártir • Fiel a Deus até o martírio | https://f1descatholica.blogspot.com/2026/04/s-fiel-de-sigmaringa.html
 - [sem data no título] † 2º Domingo depois da PáscoaDomingo do Bom PastorO bom pastor que dá a vida por suas ovelhas | https://f1descatholica.blogspot.com/2025/05/ii-domingo-depois-da-pascoa.html
 - [sem data no título] † Sábado de Nossa Senhora (IV)Alegria da ressurreição e a maternidade divina | https://f1descatholica.blogspot.com/2025/07/missa-comum-das-festas-da-bem.html
-- [sem data no título] † 17 AbrilS. Aniceto, papa e mártirA firmeza da rocha de Pedro e a unidade da fé | https://f1descatholica.blogspot.com/2025/04/17-abril-s-aniceto-papa-e-martir.html
 - [sem data no título] † Domingo in albisA vitória da fé e a paz do Cristo ressuscitado | https://f1descatholica.blogspot.com/2025/04/domingo-in-albis.html
-- [sem data no título] † 14 AbrilSs. Tibúrcio, Valeriano e Máximo, mártiresA coroa de glória e a força do testemunho | https://f1descatholica.blogspot.com/2026/04/14-abril-ss-tiburcio-valeriano-e-maximo.html
-- [sem data no título] † 13 AbrilS. Hermenegildo, mártirA coroa imperecível da fé | https://f1descatholica.blogspot.com/2026/04/13-abril-s-hermenegildo-martir.html
 - [sem data no título] † Sábado in AlbisO despojamento do velho homem e a busca do Cristo ressuscitado | https://f1descatholica.blogspot.com/2025/04/sabado-in-albis.html
-- [sem data no título] † 11 AbrilS. Leão I (magno), Papa, Confessor e DoutorA fé inabalável sobre a rocha de Cristo | https://f1descatholica.blogspot.com/2025/11/11abr-s-leao-i-magno-papa-confessor-e.html
 - [sem data no título] † Sexta-feira da oitava da PáscoaA autoridade universal de Cristo e as águas do batismo | https://f1descatholica.blogspot.com/2025/04/6a-feira-de-pascoa.html
 - [sem data no título] † Quinta-feira da oitava da PáscoaA busca perseverante e a revelação do ressuscitado | https://f1descatholica.blogspot.com/2025/04/5a-feira-de-pascoa.html
 - [sem data no título] † Quarta-feira da oitava da PáscoaA rede da igreja e o alimento do ressuscitado | https://f1descatholica.blogspot.com/2025/04/4a-feira-de-pascoa.html
 - [sem data no título] † Terça-feira da oitava da PáscoaA paz do ressuscitado e a água da sabedoria | https://f1descatholica.blogspot.com/2025/04/3a-feira-de-pascoa.html
 - [sem data no título] † Segunda-feira da oitava da páscoaA jornada da fé e o reconhecimento do Cristo ressuscitado | https://f1descatholica.blogspot.com/2025/04/segunda-feira-de-pascoa.html
 - [sem data no título] † Domingo de PáscoaA vitória de Cristo sobre a morte e a nova vida | https://f1descatholica.blogspot.com/2025/04/domingo-de-pascoa.html
-- [sem data no título] † 5 AbrilS. Vicente Férrer, confessorA voz do julgamento e a vigilância constante | https://f1descatholica.blogspot.com/2025/04/5-abril-s-vicente-ferrer-confessor.html
 - [sem data no título] † Sábado Santo - Vigília PascalA espera gloriosa e a vida oculta com Cristo em Deus | https://f1descatholica.blogspot.com/2025/04/sabado-santo-vigilia-pascal.html
-- [sem data no título] † 4 AbrilS. Isidoro, confessor e doutorA sabedoria a serviço da verdade e da igreja | https://f1descatholica.blogspot.com/2025/04/4-abril-s-isidoro-confessor-e-doutor.html
 - [sem data no título] † Sexta-feira da Paixão e Morte do Senhor. O sacrifício infinito do amor divino | https://f1descatholica.blogspot.com/2025/04/sexta-feira-da-paixao-e-morte-do-senhor.html
 - [sem data no título] † Quinta-feira SantaNa ceia do Senhor: O mandamento do amor e o banquete nupcial do Cordeiro | https://f1descatholica.blogspot.com/2025/04/quinta-feira-santa-na-ceia-do-senhor.html
 - [sem data no título] † Quarta-feira da Semana SantaO preço da nossa redenção | https://f1descatholica.blogspot.com/2025/04/quarta-feira-santa.html
@@ -159,14 +134,11 @@ Posts analisados: 551 | Vinculados: 233 | Sem vínculo: 318
 - [sem data no título] † Segunda-feira SantaO perfume da caridade e a obediência do servo | https://f1descatholica.blogspot.com/2025/04/segunda-feira-santa.html
 - [sem data no título] † Segundo Domingo da Paixão - Domingo de RamosA glória da cruz e a obediência do servo sofredor | https://f1descatholica.blogspot.com/2025/04/ii-domingo-da-paixao-domingo-de-ramos.html
 - [sem data no título] † SÁBADO DA SEMANA DA PAIXÃOO grão de trigo e o fruto da redenção | https://f1descatholica.blogspot.com/2025/04/sabado-da-semana-da-paixao.html
-- [sem data no título] † 28 MarçoS. João de Capistrano, ConfessorO zelo apostólico e a vitória da fé | https://f1descatholica.blogspot.com/2026/03/ver-pagina-98-do-missal-sd.html
-- [sem data no título] † 27 MarçoS. João Damasceno, confessor e doutor. A restauração da mão e a defesa da verdadeira fé | https://f1descatholica.blogspot.com/2025/03/27-mar-s-joao-damasceno-confessor-e.html
 - [sem data no título] † Sexta-feira da semana da paixãoA conspiração contra a vida e o sumo sacerdócio de Cristo | https://f1descatholica.blogspot.com/2025/04/sexta-feira-da-semana-da-paixao.html
 - [sem data no título] † Quinta-feira da semana da paixãoO coração contrito e a abundância da divina misericórdia | https://f1descatholica.blogspot.com/2025/04/quinta-feira-da-semana-da-paixao.html
 - [sem data no título] † Quarta-feira da semana da paixãoA justiça divina e as obras da salvação | https://f1descatholica.blogspot.com/2025/04/quarta-feira-da-semana-da-paixao.html
-- [nome não casou em 25 de março (post: [COANUNCIACAO, SENHORAO, FIAT, ENCARNACAO, VERBO] | grafo: 440 - N. Sra. da Anunciação)] † 25 MARÇOANUNCIAÇÃO DE NOSSA SENHORAO fiat da Virgem e a encarnação do Verbo | https://f1descatholica.blogspot.com/2025/03/25-mar-anunciacao-de-nossa-senhora.html
+- [nome não casou em 25 de março (post: [ANUNCIACAO, SENHORAO, FIAT, ENCARNACAO, VERBO] | grafo: 440 - N. Sra. da Anunciação)] † 25 MARÇOANUNCIAÇÃO DE NOSSA SENHORAO fiat da Virgem e a encarnação do Verbo | https://f1descatholica.blogspot.com/2025/03/25-mar-anunciacao-de-nossa-senhora.html
 - [sem data no título] † TERÇA-FEIRA DA SEMANA DA PAIXÃOA espera confiante e a hora do Senhor | https://f1descatholica.blogspot.com/2025/04/terca-feira-da-semana-da-paixao.html
-- [sem nome identificável | 24 de março] † 24 DE MARÇO - SÃO GABRIEL ARCANJOO mensageiro da encarnação e da redenção | https://f1descatholica.blogspot.com/2025/03/24-de-marco-sao-gabriel-arcanjo-o.html
 - [sem data no título] † SEGUNDA-FEIRA DA SEMANA DA PAIXÃOA conversão do coração e a água viva do Espírito | https://f1descatholica.blogspot.com/2025/04/segunda-feira-da-semana-da-paixao.html
 - [sem data no título] † DOMINGO DA PAIXÃOO sacrifício perfeito e a revelação da eterna divindade | https://f1descatholica.blogspot.com/2025/04/i-domingo-da-paixao.html
 - [sem data no título] † SÁBADO DA 4ª SEMANA DA QUARESMAA luz do mundo e a fonte das águas vivas | https://f1descatholica.blogspot.com/2025/04/sabado-da-4-semana-da-quaresma.html
@@ -185,11 +157,9 @@ Posts analisados: 551 | Vinculados: 233 | Sem vínculo: 318
 - [nome não casou em 8 de março (post: [FRANCISCA, ROMANA] | grafo: 433 - João de Deus)] † 8 MARS. FRANCISCA ROMANA, VIÚVA | https://f1descatholica.blogspot.com/2026/03/8-mar-francisca-romana-viuva.html
 - [sem data no título] † III DOMINGO DA QUARESMA | https://f1descatholica.blogspot.com/2025/03/23-mar-ii-domingo-da-quaresma.html
 - [sem data no título] † SÁBADO DA 2ª SEMANA DA QUARESMA | https://f1descatholica.blogspot.com/2025/03/22-mar-sabado-da-2-semana-da-quaresma.html
-- [sem nome identificável | 7 de março] † 7 MAR - S. TOMÁS DE AQUINO, CONFESSOR E DOUTOR | https://f1descatholica.blogspot.com/2025/02/7-marco-s-tomas-de-aquino-confessor-e.html
 - [sem data no título] † SEXTA-FEIRA DA 2ª SEMANA DA QUARESMA | https://f1descatholica.blogspot.com/2025/03/21-mar-sexta-feira-da-2-semana-da.html
 - [sem data no título] † Quinta-feira da 2ª semana da quaresma | https://f1descatholica.blogspot.com/2025/03/20-mar-quinta-feira-da-2-semana-da.html
 - [sem data no título] † QUARTA-FEIRA DA 2ª SEMANA DA QUARESMA | https://f1descatholica.blogspot.com/2026/03/quarta-feira-da-2-semana-da-quaresma.html
-- [sem nome identificável | 4 de março] ♱ 04 mar - S. Casimiro, confessor | https://f1descatholica.blogspot.com/2025/03/liturgia-diaria-04-mar-s-casimiro.html
 - [sem data no título] ♱ Terça-feira da 2ª semana da quaresma | https://f1descatholica.blogspot.com/2025/03/liturgia-diaria-18-mar-terca-feira-da-2.html
 - [sem data no título] ♱ 2ª-feira da 2ª semana da Quaresma | https://f1descatholica.blogspot.com/2025/03/liturgia-diaria-17-mar-segunda-feira-da.html
 - [sem data no título] ♱ II domingo da Quaresma | https://f1descatholica.blogspot.com/2025/03/liturgia-diaria-16-ii-domingo-da.html
@@ -207,16 +177,16 @@ Posts analisados: 551 | Vinculados: 233 | Sem vínculo: 318
 - [nenhum santo no grafo em 17 de fevereiro] ♱17 fevFuga de Nosso Senhor Jesus Cristo para o Egito | https://f1descatholica.blogspot.com/2026/02/17-de-fev-fuga-de-nosso-senhor-jesus.html
 - [sem data no título] ♱ Domingo da Quinquagésima | https://f1descatholica.blogspot.com/2025/03/liturgia-diaria-02-mar-domingo-da.html
 - [sem data no título] Domingo da Sexagésima | https://f1descatholica.blogspot.com/2025/02/liturgia-diaria-23-fev-domingo-da.html
-- [nome não casou em 12 de fevereiro (post: [SETE, FUNDADORES, SERVOS, MARIA, CONFESSORES] | grafo: 425 - 7 Fundadores Servitas)] 12 fevOs Sete Fundadores Servos de Maria, confessores | https://f1descatholica.blogspot.com/2025/02/liturgia-diaria-12-fev-os-sete.html
+- [nome não casou em 12 de fevereiro (post: [SETE, FUNDADORES, SERVOS, MARIA] | grafo: 425 - 7 Fundadores Servitas)] 12 fevOs Sete Fundadores Servos de Maria, confessores | https://f1descatholica.blogspot.com/2025/02/liturgia-diaria-12-fev-os-sete.html
 - [nome não casou em 4 de fevereiro (post: [JOAO, BRITO] | grafo: 417 - André Corsini)] 04 fevS. João de Brito, bispo | https://f1descatholica.blogspot.com/2025/02/liturgia-diaria-04-fev-sao-joao-de-brito.html
 - [nenhum santo no grafo em 2 de fevereiro] 02 fevPurificação de Nossa Senhora | https://f1descatholica.blogspot.com/2025/02/liturgia-diaria-02-fev-purificacao-de.html
 - [sem data no título] Domingo da Septuagésima | https://f1descatholica.blogspot.com/2025/02/liturgia-diaria-16-fev-domingo-da.html
 - [sem data no título] IV Domingo depois da Epifania | https://f1descatholica.blogspot.com/2025/06/02-fev-iv-domingo-depois-da-epifania.html
 - [sem data no título] Quarto Domingo depois da Epifania | https://f1descatholica.blogspot.com/2026/01/iv-domingo-depois-da-epifania.html
-- [sem data no título] † 28 JaneiroS. Inês, virgem e mártir (segunda vez) O tesouro escondido e a virgindade consagrada ao rei | https://f1descatholica.blogspot.com/2026/01/28-janeiro-s-ines-virgem-e-martir.html
+- [nome não casou em 28 de janeiro (post: [INES, SEGUNDA, VEZ, TESOURO, ESCONDIDO, VIRGINDADE, CONSAGRADA] | grafo: 415 - Pedro Nolasco)] † 28 JaneiroS. Inês, virgem e mártir (segunda vez) O tesouro escondido e a virgindade consagrada ao rei | https://f1descatholica.blogspot.com/2026/01/28-janeiro-s-ines-virgem-e-martir.html
 - [sem data no título] III Domingo depois da Epifania | https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-26-jan-iii-domingo.html
 - [data só em festa ignorada em 25 de janeiro: 2 - Pedro, 3 - Paulo] 25 janConversão de S. Paulo, apóstolo | https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-25-jan-conversao-de-sao.html
-- [nome não casou em 22 de janeiro (post: [VICENTE, ANASTASIO, MARTIRES] | grafo: 409 - Vicente de Saragoça, 1164 - Anastácio da Pérsia)] 22 janSs. Vicente e Anastásio, mártires | https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-22-jan-ss-vicente-e.html
+- [nome não casou em 22 de janeiro (post: [VICENTE, ANASTASIO] | grafo: 409 - Vicente de Saragoça, 1164 - Anastácio da Pérsia)] 22 janSs. Vicente e Anastásio, mártires | https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-22-jan-ss-vicente-e.html
 - [sem data no título] II Domingo depois da Epifania | https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-19-jan-ii-domingo.html
 - [nome não casou em 18 de janeiro (post: [CATEDRA, PEDRO, ROMA] | grafo: 405 - Prisca)] 18 janCátedra de S. Pedro em Roma | https://f1descatholica.blogspot.com/2026/01/18-jan-catedra-de-s-pedro-em-roma.html
 - [sem data no título] Oitava da Epifania | https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-13-jan-batismo-de-nosso.html
@@ -308,6 +278,7 @@ Posts analisados: 551 | Vinculados: 233 | Sem vínculo: 318
 - [santo já ligado a outro post (8 - Francisco)] 4 outS. Francisco de Assis, Confessor | https://f1descatholica.blogspot.com/2025/10/4-out-s-francisco-de-assis-confessor.html
 - [santo já ligado a outro post (17 - Teresa do Menino Jesus)] Santa Teresa do Menino Jesus, virgem: A Pequena Via - 03 de Outubro | https://f1descatholica.blogspot.com/2025/10/03-out-s-teresa-do-menino-jesus-virgem.html
 - [nenhum santo no grafo em 2 de outubro] 02 outOs Santos Anjos da Guarda | https://f1descatholica.blogspot.com/2025/10/02-out-os-santos-anjos-da-guarda.html
+- [santo já ligado a outro post (669 - Remígio)] 01 outS. Remígio, Bispo e Confessor | https://f1descatholica.blogspot.com/2025/10/01-out-s-remigio-bispo-e-confessor.html
 - [santo já ligado a outro post (668 - Jerônimo)] 30 setS. Jerônimo, Presbítero, Confessor e Doutor | https://f1descatholica.blogspot.com/2025/09/30-set-s-jeronimo-presbitero-confessor.html
 - [santo já ligado a outro post (603 - Miguel Arcanjo)] 29 setDedicação de S. Miguel Arcanjo | https://f1descatholica.blogspot.com/2025/09/29-set-dedicacao-de-s-miguel-arcanjo.html
 - [santo já ligado a outro post (667 - Venceslau)] 28 setS. Venceslau, mártir | https://f1descatholica.blogspot.com/2025/09/28-set-s-venceslau-duque-e-martir.html
