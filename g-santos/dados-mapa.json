@@ -26,7 +26,7 @@
       "cidadeId": "130",
       "idGrafo": "4",
       "temGrafo": true,
-      "urlPost": "https://f1descatholica.blogspot.com/2025/03/liturgia-diaria-19-mar-s-jose-esposo-da.html",
+      "urlPost": null,
       "relacoes": [
         "Representado por O Lírio (Pureza)."
       ]
@@ -241,7 +241,7 @@
       "cidadeId": null,
       "idGrafo": "116",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/05/1-maio-ss-filipe-e-tiago-apostolos.html",
       "relacoes": [
         "Bispo de Jerusalém (Israel)."
       ]
@@ -898,7 +898,7 @@
       "cidadeId": null,
       "idGrafo": "222",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/07/30-julho-ss-abdao-e-senen-martires.html",
       "relacoes": [
         "Martirizado em Roma (Itália).",
         "Companheiros Sennen."
@@ -916,7 +916,7 @@
       "cidadeId": null,
       "idGrafo": "1145",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/07/30-julho-ss-abdao-e-senen-martires.html",
       "relacoes": [
         "Martirizado em Roma (Itália).",
         "Companheiros Abdon."
@@ -952,7 +952,7 @@
       "cidadeId": null,
       "idGrafo": "1146",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/06/2-junho-feria-ss-marcelino-pedro-e.html",
       "relacoes": [
         "Martirizado em Roma (Itália).",
         "Companheiros Marcelino (Presbítero)."
@@ -1166,7 +1166,7 @@
       "cidadeId": "26",
       "idGrafo": "237",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/06/26-junho-ss-joao-e-paulo-martires.html",
       "relacoes": [
         "Martirizado em Roma (Itália).",
         "Companheiros Paulo (Mártir de Roma)."
@@ -1184,7 +1184,7 @@
       "cidadeId": "26",
       "idGrafo": "1163",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/06/26-junho-ss-joao-e-paulo-martires.html",
       "relacoes": [
         "Martirizado em Roma (Itália).",
         "Companheiros João (Mártir de Roma)."
@@ -1395,7 +1395,7 @@
       "cidadeId": "503",
       "idGrafo": "409",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/01/liturgia-diaria-22-jan-ss-vicente-e.html",
       "relacoes": [
         "Martirizado em Valência (Espanha); atuou em Saragoça (Espanha)."
       ]
@@ -1622,7 +1622,7 @@
       "cidadeId": "516",
       "idGrafo": "1166",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/02/6-marco-s-perpetua-e-s-felicidade.html",
       "relacoes": [
         "Martirizada em Cartago (Tunísia).",
         "Companheiros Perpétua."
@@ -2180,7 +2180,7 @@
       "cidadeId": "26",
       "idGrafo": "636",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/08/11-ago-ss-tiburcio-e-susana-martires.html",
       "relacoes": [
         "Martirizado em Roma (Itália)."
       ]
@@ -2231,7 +2231,7 @@
       "cidadeId": "1084",
       "idGrafo": "1176",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/08/13-ago-ss-hipolito-e-cassiano-martires.html",
       "relacoes": [
         "Martirizado em Ímola (Itália)."
       ]
@@ -2370,7 +2370,7 @@
       "cidadeId": "516",
       "idGrafo": "1156",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/09/16-set-s-cornelio-papa-e-s-cipriano.html",
       "relacoes": [
         "Bispo/mártir em Cartago (Tunísia).",
         "Amigo de Cornélio."
@@ -2457,7 +2457,7 @@
       "cidadeId": "138",
       "idGrafo": "665",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/09/santos-cipriano-e-justina-martires.html",
       "relacoes": [
         "Martirizado em Antioquia (Turquia).",
         "Companheiros Justina de Antioquia."
@@ -2475,7 +2475,7 @@
       "cidadeId": "138",
       "idGrafo": "1177",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/09/santos-cipriano-e-justina-martires.html",
       "relacoes": [
         "Martirizada em Antioquia (Turquia).",
         "Companheiros Cipriano de Antioquia."
@@ -2549,7 +2549,7 @@
       "cidadeId": null,
       "idGrafo": "674",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/10/09-out-s-dionisio-bispo-s-rustico-e-s.html",
       "relacoes": [
         "Martirizado em Paris (França).",
         "Companheiros Rústico; companheiros Eleutério de Paris."
@@ -2585,7 +2585,7 @@
       "cidadeId": null,
       "idGrafo": "1159",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/10/09-out-s-dionisio-bispo-s-rustico-e-s.html",
       "relacoes": [
         "Martirizado em Paris (França).",
         "Companheiros Dionísio de Paris."
@@ -2900,7 +2900,7 @@
       "cidadeId": "26",
       "idGrafo": "709",
       "temGrafo": true,
-      "urlPost": "https://f1descatholica.blogspot.com/2024/12/liturgia-diaria-02-dez-s-bibiana-virgem.html",
+      "urlPost": "https://f1descatholica.blogspot.com/2026/12/02-dez-s-bibiana-virgem-e-martir.html",
       "relacoes": [
         "Martirizada em Roma (Itália)."
       ]
@@ -3748,7 +3748,7 @@
       "cidadeId": "317",
       "idGrafo": "425",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/02/liturgia-diaria-12-fev-os-sete.html",
       "relacoes": [
         "Fundaram Ordem Servita.",
         "Fundaram em Florença (Itália)."
@@ -4262,7 +4262,7 @@
       "cidadeId": "525",
       "idGrafo": "654",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/09/05-ago-s-lourenco-justiniani-bispo-e.html",
       "relacoes": [
         "Bispo de Veneza (Itália)."
       ]
@@ -4400,7 +4400,7 @@
       "cidadeId": "1121",
       "idGrafo": "678",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/10/16-out-s-hedviges-virgem.html",
       "relacoes": [
         "Viveu em Morávia (Chéquia)."
       ]
@@ -4451,7 +4451,7 @@
       "cidadeId": "1123",
       "idGrafo": "694",
       "temGrafo": true,
-      "urlPost": "https://f1descatholica.blogspot.com/2025/11/12-nov-s-martinho-i-papa-e-martir.html",
+      "urlPost": "https://f1descatholica.blogspot.com/2026/11/12-nov-s-martinho-i-papa-e-martir.html",
       "relacoes": [
         "Sede em Roma (Itália)."
       ]
@@ -4610,7 +4610,7 @@
       "cidadeId": "820",
       "idGrafo": "14",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/07/31-julho-s-inacio-de-loiola-confessor.html",
       "relacoes": [
         "Fundou Companhia de Jesus; escreveu Exercícios Espirituais.",
         "Morreu em Roma (Itália).",
@@ -4629,7 +4629,7 @@
       "cidadeId": "821",
       "idGrafo": "15",
       "temGrafo": true,
-      "urlPost": "https://f1descatholica.blogspot.com/2024/12/liturgia-diaria-03-dez-s-francisco.html",
+      "urlPost": "https://f1descatholica.blogspot.com/2026/12/03-dez-s-francisco-xavier-confessor.html",
       "relacoes": [
         "Co-fundou Companhia de Jesus.",
         "Missionou em Goa (Índia).",
@@ -4648,7 +4648,7 @@
       "cidadeId": "149",
       "idGrafo": "12",
       "temGrafo": true,
-      "urlPost": "https://f1descatholica.blogspot.com/2025/10/15-out-s-teresa-virgem.html",
+      "urlPost": "https://f1descatholica.blogspot.com/2026/10/15-out-s-teresa-virgem.html",
       "relacoes": [
         "Fundou Carmelo Descalço; mestra de Mística Cristã; escreveu Castelo Interior.",
         "Experimentou Levitação.",
@@ -4818,7 +4818,7 @@
       "cidadeId": "833",
       "idGrafo": "452",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/04/s-fiel-de-sigmaringa.html",
       "relacoes": [
         "Pertenceu a Ordem Franciscana.",
         "Martirizado em Seewis (Suíça)."
@@ -4946,7 +4946,7 @@
       "cidadeId": "317",
       "idGrafo": "619",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/05/26-maio-s-filipe-neri-confessor.html",
       "relacoes": [
         "Fundou Oratorianos.",
         "Atuou em Roma (Itália).",
@@ -5132,7 +5132,7 @@
       "cidadeId": "1130",
       "idGrafo": "673",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/10/09-out-s-joao-leonardi-confessor.html",
       "relacoes": [
         "Fundou em Roma (Itália)."
       ]
@@ -5149,7 +5149,7 @@
       "cidadeId": "1131",
       "idGrafo": "675",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/10/10-out-s-francisco-de-borgia-confessor.html",
       "relacoes": [
         "Liderou a Companhia de Jesus.",
         "Viveu em Roma (Itália).",
@@ -5169,7 +5169,7 @@
       "cidadeId": "1132",
       "idGrafo": "679",
       "temGrafo": true,
-      "urlPost": "https://f1descatholica.blogspot.com/2026/10/17-out-s-margarida-maria-alacoque-virgem.html",
+      "urlPost": "https://f1descatholica.blogspot.com/2025/10/17-out-s-margarida-maria-alacoque-virgem.html",
       "relacoes": [
         "Pertenceu a Visitandinas.",
         "Viveu em Paris (França)."
@@ -5298,7 +5298,7 @@
       "cidadeId": "824",
       "idGrafo": "16",
       "temGrafo": true,
-      "urlPost": "https://f1descatholica.blogspot.com/2025/08/09-ago-s-joao-maria-vianney-confessor.html",
+      "urlPost": null,
       "relacoes": [
         "Pároco de Ars (França).",
         "Sepultado no Santuário de Ars (França); possui Corpo Incorrupto.",
@@ -5548,7 +5548,7 @@
       "cidadeId": null,
       "idGrafo": "1192",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/06/12-junho-ss-basilides-e-companheiros.html",
       "relacoes": [
         "Martirizado em Roma (Itália).",
         "Companheiros Nazário (de Roma); companheiros Cirino."
@@ -5566,7 +5566,7 @@
       "cidadeId": null,
       "idGrafo": "1193",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/06/12-junho-ss-basilides-e-companheiros.html",
       "relacoes": [
         "Martirizado em Roma (Itália).",
         "Companheiros Nabor (de Roma)."
@@ -5656,7 +5656,7 @@
       "cidadeId": null,
       "idGrafo": "1199",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/07/ss-nabor-e-felix-martires-sl-33.html",
       "relacoes": [
         "Martirizado em Lodi (Itália).",
         "Companheiros Félix (de Milão)."
@@ -5674,7 +5674,7 @@
       "cidadeId": null,
       "idGrafo": "1200",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/07/ss-nabor-e-felix-martires-sl-33.html",
       "relacoes": [
         "Martirizado em Lodi (Itália).",
         "Companheiros Nabor (de Milão)."
@@ -5780,7 +5780,7 @@
       "cidadeId": "26",
       "idGrafo": "1207",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/07/29-julho-santos-felix-ii-simplicio.html",
       "relacoes": [
         "Martirizado em Roma (Itália).",
         "Irmão de Beatriz; irmão de Simplício."
@@ -5939,7 +5939,7 @@
       "cidadeId": null,
       "idGrafo": "1217",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/08/22-agosto-ss-timoteo-hipolito-e.html",
       "relacoes": [
         "Martirizado em Roma (Itália)."
       ]
@@ -5956,7 +5956,7 @@
       "cidadeId": "26",
       "idGrafo": "1218",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/08/22-agosto-ss-timoteo-hipolito-e.html",
       "relacoes": [
         "Martirizado em Roma (Itália)."
       ]
@@ -6024,7 +6024,7 @@
       "cidadeId": "26",
       "idGrafo": "1222",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/08/30-agosto-santos-felix-e-adaucto.html",
       "relacoes": [
         "Martirizado em Roma (Itália).",
         "Companheiros Adaucto."
