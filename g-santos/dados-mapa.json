@@ -171,7 +171,7 @@
       "cidadeId": "814",
       "idGrafo": "2",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/06/29junho-sao-pedro-e-sao-paulo-apostolos.html",
       "relacoes": [
         "Sede / martírio em Roma (Itália).",
         "Sepultado na Basílica de Pedro (Roma); libertado das Correntes da Prisão; representado por As Chaves do Reino.",
@@ -190,7 +190,7 @@
       "cidadeId": "813",
       "idGrafo": "3",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/06/29junho-sao-pedro-e-sao-paulo-apostolos.html",
       "relacoes": [
         "Martirizado em Roma (Itália).",
         "Sepultado na Basílica de Paulo Extramuros (Roma); representado por A Espada.",
@@ -3911,7 +3911,7 @@
       "cidadeId": "26",
       "idGrafo": "434",
       "temGrafo": true,
-      "urlPost": null,
+      "urlPost": "https://f1descatholica.blogspot.com/2026/03/8-mar-francisca-romana-viuva.html",
       "relacoes": [
         "Viveu em Roma (Itália)."
       ]
@@ -11096,6 +11096,113 @@
       "temGrafo": false,
       "urlPost": null,
       "resumo": "Monge ítalo-grego que, ao lado de seu pai São Cristóvão e de seu irmão São Sabas, abraçou a vida eremítica e cenobítica na Sicília, Calábria e Lucânia, no sul da Itália. Dirigiu comunidades monásticas na Basilicata até o fim da vida."
+    },
+    {
+      "id": "x_317",
+      "nome": "José Manyanet",
+      "atributoLiturgico": "Presbítero e Confessor",
+      "diaFesta": "17 de dezembro",
+      "cidade": "Tremp",
+      "pais": "Espanha",
+      "iso": "ES",
+      "dataMorte": "17 de dezembro de 1901",
+      "cidadeId": "cid_tremp_ES",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Educador e fundador de duas congregações religiosas na Espanha dedicadas à educação cristã da juventude e à espiritualidade familiar. Promoveu com ardor a devoção à Sagrada Família na Catalunha, inspirando a construção do célebre templo expiatório barcelonês."
+    },
+    {
+      "id": "x_318",
+      "nome": "Modesto de Jerusalém",
+      "atributoLiturgico": "Bispo e Confessor",
+      "diaFesta": "17 de dezembro",
+      "cidade": "Sebaste",
+      "pais": "Turquia",
+      "iso": "TR",
+      "dataMorte": "17 de dezembro de 634",
+      "cidadeId": "139",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Monge e pastor que assumiu o governo eclesiástico da Cidade Santa em meio à devastação persa na Palestina (atual Israel). Organizou o socorro aos cristãos deslocados e conduziu a reconstrução das basílicas dos Lugares Santos, preservando a fé local."
+    },
+    {
+      "id": "x_319",
+      "nome": "Judicael",
+      "atributoLiturgico": "Rei e Confessor",
+      "diaFesta": "17 de dezembro",
+      "cidade": "Saint-Méen-le-Grand",
+      "rotuloCidade": "Cidade da morte",
+      "pais": "França",
+      "iso": "FR",
+      "dataMorte": "cerca de 650",
+      "cidadeId": "cid_saint_meen_le_grand_FR",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Soberano da Dumnônia bretã, na atual França, que deixou o trono pela vida monástica antes de ser reconvocado para defender seu povo. Selou a paz duradoura com os francos e renunciou definitivamente ao poder para viver em humilde oração."
+    },
+    {
+      "id": "x_320",
+      "nome": "Bega de Andenne",
+      "atributoLiturgico": "Viúva e Abadessa",
+      "diaFesta": "17 de dezembro",
+      "cidade": "Landen",
+      "pais": "Bélgica",
+      "iso": "BE",
+      "dataMorte": "17 de dezembro de 693",
+      "cidadeId": "cid_landen_BE",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Nobre da Austrásia, na atual Bélgica, que após o assassinato do marido abraçou a vida religiosa e peregrinou a Roma. De volta à pátria, fundou o mosteiro de Andenne sob a disciplina beneditina e columbaniana, formando numerosas religiosas."
+    },
+    {
+      "id": "x_321",
+      "nome": "Estúrmio",
+      "atributoLiturgico": "Abade e Confessor",
+      "diaFesta": "17 de dezembro",
+      "cidade": "Fulda",
+      "rotuloCidade": "Cidade de atuação",
+      "pais": "Alemanha",
+      "iso": "DE",
+      "dataMorte": "17 de dezembro de 779",
+      "cidadeId": "cid_fulda_DE",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Discípulo predileto de Bonifácio na evangelização da Alemanha, escolheu nas densas florestas da Austrásia o local para um célebre mosteiro beneditino. Formado em Monte Cassino, governou a comunidade com rigor ascético e impulsionou a missão entre os saxões."
+    },
+    {
+      "id": "x_322",
+      "nome": "Cristóvão de Collesano",
+      "atributoLiturgico": "Monge e Confessor",
+      "diaFesta": "17 de dezembro",
+      "cidade": "Collesano",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "século X",
+      "cidadeId": "cid_collesano_IT",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Pai de família siciliano que, diante das invasões árabes na Itália meridional, abraçou a vida eremítica de rito bizantino junto com a esposa e os filhos. Retirou-se para o monte Mercúrio, na Basilicata, tornando-se modelo de ascese e caridade."
+    },
+    {
+      "id": "x_323",
+      "nome": "Vivina de Grand-Bigard",
+      "atributoLiturgico": "Virgem e Abadessa",
+      "diaFesta": "17 de dezembro",
+      "cidade": "Oisy-le-Verger",
+      "pais": "França",
+      "iso": "FR",
+      "dataMorte": "17 de dezembro de 1170",
+      "cidadeId": "cid_oisy_le_verger_FR",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Recusou pretendentes nobres para viver como eremita nas proximidades de Bruxelas, na atual Bélgica. Atraídas por sua fama de santidade e milagres, diversas discípulas reuniram-se ao seu redor, originando o mosteiro beneditino de Santa Maria de Grand-Bigard."
     }
   ],
   "cidades": [
@@ -11296,7 +11403,7 @@
       "iso": "TR",
       "lat": 39.7477,
       "lng": 37.0179,
-      "qtd": 7,
+      "qtd": 8,
       "qtdGrafo": 2
     },
     {
@@ -14526,6 +14633,56 @@
       "iso": "IT",
       "lat": 37.9167,
       "lng": 13.9367,
+      "qtd": 2,
+      "qtdGrafo": 0
+    },
+    {
+      "id": "cid_tremp_ES",
+      "nome": "Tremp",
+      "pais": "Espanha",
+      "iso": "ES",
+      "lat": 42.1667,
+      "lng": 0.895,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "id": "cid_saint_meen_le_grand_FR",
+      "nome": "Saint-Méen-le-Grand",
+      "pais": "França",
+      "iso": "FR",
+      "lat": 48.1892,
+      "lng": -2.1914,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "id": "cid_landen_BE",
+      "nome": "Landen",
+      "pais": "Bélgica",
+      "iso": "BE",
+      "lat": 50.7547,
+      "lng": 5.0806,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "id": "cid_fulda_DE",
+      "nome": "Fulda",
+      "pais": "Alemanha",
+      "iso": "DE",
+      "lat": 50.5558,
+      "lng": 9.6808,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "id": "cid_oisy_le_verger_FR",
+      "nome": "Oisy-le-Verger",
+      "pais": "França",
+      "iso": "FR",
+      "lat": 50.2497,
+      "lng": 3.1242,
       "qtd": 1,
       "qtdGrafo": 0
     }
@@ -14536,7 +14693,7 @@
       "nome": "Itália",
       "lat": 41.8719,
       "lng": 12.5674,
-      "qtd": 227,
+      "qtd": 228,
       "qtdGrafo": 172
     },
     {
@@ -14544,7 +14701,7 @@
       "nome": "Turquia",
       "lat": 38.9637,
       "lng": 35.2433,
-      "qtd": 59,
+      "qtd": 60,
       "qtdGrafo": 30
     },
     {
@@ -14584,7 +14741,7 @@
       "nome": "França",
       "lat": 46.2276,
       "lng": 2.2137,
-      "qtd": 70,
+      "qtd": 72,
       "qtdGrafo": 24
     },
     {
@@ -14624,7 +14781,7 @@
       "nome": "Espanha",
       "lat": 40.4637,
       "lng": -3.7492,
-      "qtd": 44,
+      "qtd": 45,
       "qtdGrafo": 25
     },
     {
@@ -14664,7 +14821,7 @@
       "nome": "Alemanha",
       "lat": 51.1657,
       "lng": 10.4515,
-      "qtd": 13,
+      "qtd": 14,
       "qtdGrafo": 8
     },
     {
@@ -14840,7 +14997,7 @@
       "nome": "Bélgica",
       "lat": 50.5039,
       "lng": 4.4699,
-      "qtd": 2,
+      "qtd": 3,
       "qtdGrafo": 0
     },
     {

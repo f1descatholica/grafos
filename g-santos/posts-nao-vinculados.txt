@@ -1,11 +1,7 @@
 ============================================================
 RELATÓRIO: POSTS DO BLOG SEM VÍNCULO NO GRAFO
 ============================================================
-Gerado em: 2026-12-03 20:32:32
-Posts analisados: 553 | Vinculados: 281 | Sem vínculo: 5
+Gerado em: 2026-12-03 23:58:25
+Posts analisados: 553 | Vinculados: 283 | Sem vínculo: 0
 ------------------------------------------------------------
-- [santo já ligado a outro post (1059 - Apuleio)] Santos Sérgio, Baco, Marcelo e Apuleio, Mártires 7 out | https://f1descatholica.blogspot.com/2026/10/7-out-ss-sergio-e-companheiros-martires.html
-- [nome não casou em 8 de março (post: [FRANCISCA, ROMANA] | grafo/avulsos: 433 - João de Deus)] † 8 MARS. FRANCISCA ROMANA, VIÚVA | https://f1descatholica.blogspot.com/2026/03/8-mar-francisca-romana-viuva.html
-- [sem data no título] 🗓️Dec 10St. Melchiades, Pope and Martyr | https://f1descatholica.blogspot.com/2025/12/dec-10-st-melchiades-pope-and-martyr.html
-- [sem data no título] 🗓️03 DecSt. Francis Xavier, confessor | https://f1descatholica.blogspot.com/2025/12/03-dec-st-francis-xavier-confessor.html
-- [sem data no título] S. PEDRO E S. PAULO, APÓSTOLOS ✧ as colunas inabaláveis da verdade e o fundamento da santa igreja | https://f1descatholica.blogspot.com/2025/06/29junho-sao-pedro-e-sao-paulo-apostolos.html
+Todos os posts analisados foram vinculados com sucesso.
