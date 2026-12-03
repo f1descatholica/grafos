@@ -1,5 +1,3 @@
-
-
 {
   "santos": [
     {
@@ -3964,7 +3962,100 @@
   "lng": 13.9367,
   "data_morte": "16 de dezembro de 1005",
   "resumo": "Monge ítalo-grego que, ao lado de seu pai São Cristóvão e de seu irmão São Sabas, abraçou a vida eremítica e cenobítica na Sicília, Calábria e Lucânia, no sul da Itália. Dirigiu comunidades monásticas na Basilicata até o fim da vida."
+},
+{
+  "id": "x_317",
+  "nome": "José Manyanet",
+  "atributo_liturgico": "Presbítero e Confessor",
+  "canonizado_pos_vaticano_ii": "Papa João Paulo II",
+  "dia_festa_liturgica": "17 de dezembro",
+  "cidade_nascimento": "Tremp",
+  "pais_nascimento": "Espanha",
+  "iso": "ES",
+  "lat": 42.1667,
+  "lng": 0.895,
+  "data_morte": "17 de dezembro de 1901",
+  "resumo": "Educador e fundador de duas congregações religiosas na Espanha dedicadas à educação cristã da juventude e à espiritualidade familiar. Promoveu com ardor a devoção à Sagrada Família na Catalunha, inspirando a construção do célebre templo expiatório barcelonês."
+},
+{
+  "id": "x_318",
+  "nome": "Modesto de Jerusalém",
+  "atributo_liturgico": "Bispo e Confessor",
+  "dia_festa_liturgica": "17 de dezembro",
+  "cidade_nascimento": "Sebaste",
+  "pais_nascimento": "Turquia",
+  "iso": "TR",
+  "lat": 39.7477,
+  "lng": 37.0179,
+  "data_morte": "17 de dezembro de 634",
+  "resumo": "Monge e pastor que assumiu o governo eclesiástico da Cidade Santa em meio à devastação persa na Palestina (atual Israel). Organizou o socorro aos cristãos deslocados e conduziu a reconstrução das basílicas dos Lugares Santos, preservando a fé local."
+},
+{
+  "id": "x_319",
+  "nome": "Judicael",
+  "atributo_liturgico": "Rei e Confessor",
+  "dia_festa_liturgica": "17 de dezembro",
+  "cidade_morte": "Saint-Méen-le-Grand",
+  "pais_nascimento": "França",
+  "iso": "FR",
+  "lat": 48.1892,
+  "lng": -2.1914,
+  "data_morte": "cerca de 650",
+  "resumo": "Soberano da Dumnônia bretã, na atual França, que deixou o trono pela vida monástica antes de ser reconvocado para defender seu povo. Selou a paz duradoura com os francos e renunciou definitivamente ao poder para viver em humilde oração."
+},
+{
+  "id": "x_320",
+  "nome": "Bega de Andenne",
+  "atributo_liturgico": "Viúva e Abadessa",
+  "dia_festa_liturgica": "17 de dezembro",
+  "cidade_nascimento": "Landen",
+  "pais_nascimento": "Bélgica",
+  "iso": "BE",
+  "lat": 50.7547,
+  "lng": 5.0806,
+  "data_morte": "17 de dezembro de 693",
+  "resumo": "Nobre da Austrásia, na atual Bélgica, que após o assassinato do marido abraçou a vida religiosa e peregrinou a Roma. De volta à pátria, fundou o mosteiro de Andenne sob a disciplina beneditina e columbaniana, formando numerosas religiosas."
+},
+{
+  "id": "x_321",
+  "nome": "Estúrmio",
+  "atributo_liturgico": "Abade e Confessor",
+  "dia_festa_liturgica": "17 de dezembro",
+  "cidade_atuacao": "Fulda",
+  "pais_nascimento": "Alemanha",
+  "iso": "DE",
+  "lat": 50.5558,
+  "lng": 9.6808,
+  "data_morte": "17 de dezembro de 779",
+  "resumo": "Discípulo predileto de Bonifácio na evangelização da Alemanha, escolheu nas densas florestas da Austrásia o local para um célebre mosteiro beneditino. Formado em Monte Cassino, governou a comunidade com rigor ascético e impulsionou a missão entre os saxões."
+},
+{
+  "id": "x_322",
+  "nome": "Cristóvão de Collesano",
+  "atributo_liturgico": "Monge e Confessor",
+  "dia_festa_liturgica": "17 de dezembro",
+  "cidade_nascimento": "Collesano",
+  "pais_nascimento": "Itália",
+  "iso": "IT",
+  "lat": 37.9183,
+  "lng": 13.9372,
+  "data_morte": "século X",
+  "resumo": "Pai de família siciliano que, diante das invasões árabes na Itália meridional, abraçou a vida eremítica de rito bizantino junto com a esposa e os filhos. Retirou-se para o monte Mercúrio, na Basilicata, tornando-se modelo de ascese e caridade."
+},
+{
+  "id": "x_323",
+  "nome": "Vivina de Grand-Bigard",
+  "atributo_liturgico": "Virgem e Abadessa",
+  "dia_festa_liturgica": "17 de dezembro",
+  "cidade_nascimento": "Oisy-le-Verger",
+  "pais_nascimento": "França",
+  "iso": "FR",
+  "lat": 50.2497,
+  "lng": 3.1242,
+  "data_morte": "17 de dezembro de 1170",
+  "resumo": "Recusou pretendentes nobres para viver como eremita nas proximidades de Bruxelas, na atual Bélgica. Atraídas por sua fama de santidade e milagres, diversas discípulas reuniram-se ao seu redor, originando o mosteiro beneditino de Santa Maria de Grand-Bigard."
 }
+
 
   ]
 }
