@@ -673,6 +673,42 @@ function extrairTokensIdentidadeSanto(texto) {
   });
 }
 
+function normalizarTokenFoneticoSanto(tok) {
+  var t = String(tok || '');
+  if (t === 'PRIMEIRO') return 'I';
+  t = t.replace(/^H(?=[AEIOU])/, '')
+    .replace(/PH/g, 'F')
+    .replace(/TH/g, 'T')
+    .replace(/W/g, 'V')
+    .replace(/Y/g, 'I')
+    .replace(/([A-Z])\1+/g, '$1');
+  if (t.length >= 5) t = t.replace(/(AO|ON)$/, 'O');
+  return t;
+}
+
+function santosNomesCompativeis(toksA, toksB) {
+  if (!toksA || !toksB || toksA.length === 0 || toksB.length === 0) return false;
+  var normA = toksA.map(normalizarTokenFoneticoSanto);
+  var normB = toksB.map(normalizarTokenFoneticoSanto);
+  var romA = extrairRomanos(normA), romB = extrairRomanos(normB);
+  if (romA.length > 0 && romB.length > 0 && romA.join(',') !== romB.join(',')) return false;
+  return normA.some(function(t) { return normB.indexOf(t) !== -1; });
+}
+
+var RE_POST_NAO_SANTO = /\b(VIGILIA|OITAVA|DOMINGO|DOMINICA|MISSA|QUARESMA|ADVENTO|TEMPORAS|CINZAS|PENTECOSTES|EPIFANIA|PASCOA|ASCENSAO|CORPUS\s+CHRISTI|SANTISSIMA\s+TRINDADE|ROGACOES|IN\s+ALBIS|SEXAGESIMA|QUINQUAGESIMA|SEPTUAGESIMA|SEMANA\s+SANTA|SEMANA\s+DA\s+PAIXAO|SEGUNDA-FEIRA|TERCA-FEIRA|QUARTA-FEIRA|QUINTA-FEIRA|SEXTA-FEIRA|\d+[AªOº]?-?FEIRA|SABADO\s+(?:DE\s+NOSSA|SANTO|IN\s+ALBIS|DA\s+\d)|TODOS\s+OS\s+SANTOS|FIEIS\s+DEFUNTOS|DIA\s+DE\s+FINADOS|CRISTO\s+REI|SAGRADO\s+CORACAO|PRECIOSISSIMO\s+SANGUE|SANTISSIMO\s+NOME\s+DE\s+JESUS|SAGRADA\s+FAMILIA|CIRCUNCISAO|FUGA\s+DE\s+NOSSO\s+SENHOR|NATIVIDADE\s+DE\s+NOSSO\s+SENHOR|EXALTACAO\s+DA\s+SANTA\s+CRUZ|INVENCAO\s+DA\s+SANTA\s+CRUZ|INVENCAO\s+DAS\s+RELIQUIAS|SANTAS\s+RELIQUIAS|IMPRESSAO\s+DOS\s+ESTIGMAS|DECAPITACAO\s+DE|DEDICACAO\s+DA(?:S)?\s+(?:ARQUI)?BASILICA|FERIA)\b/;
+var RE_POST_MARIANO = /\b(NOSSA\s+SENHORA|VIRGEM\s+MARIA|IMACULADA\s+CONCEICAO|RAINHA\s+DA\s+PAZ|SANTISSIMO\s+NOME\s+DE\s+MARIA|MEDALHA\s+MILAGROSA|N\s+SENHORA)\b/;
+var RE_INICIO_SANTO_PESSOAL = /\b(S|SAO|SANTO|SANTA|SS)\s+(?!MARIA\b|CRUZ\b|FAMILIA\b|IGREJA\b)[A-Z]{2,}/;
+
+function ehPostLiturgicoIgnorado(tituloBruto, cfgMapa) {
+  var norm = normalizarSemAcentoMaiuscula(tituloBruto).replace(/[.,]/g, ' ').replace(/\s+/g, ' ').trim();
+  if (!norm) return true;
+  if (RE_POST_NAO_SANTO.test(norm)) return true;
+  var festasIgn = (cfgMapa && cfgMapa.festasIgnoradas) || ['CATEDRA', 'CONVERSAO'];
+  if (festasIgn.some(function(f) { return norm.indexOf(normalizarSemAcentoMaiuscula(f)) !== -1; })) return true;
+  if (RE_POST_MARIANO.test(norm) && !RE_INICIO_SANTO_PESSOAL.test(norm)) return true;
+  return false;
+}
+
 function mapearDatasLiturgicasDoGrafo(todosNos, todosSetas, regrasCarregadas, opcoes) {
   opcoes = opcoes || {};
   var incluirIgnoradas = !!opcoes.incluirIgnoradas;
@@ -1580,8 +1616,12 @@ function vincularPostsAosSantos(todosNos, regrasCarregadas, todosSetas, posts, p
     }).filter(Boolean);
   }
 
+  var cfgMapaPosts = (regrasCarregadas && regrasCarregadas.mapa) || {};
+
   posts.forEach(function(p) {
     var tituloBruto = String(p.label || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/gi, ' ').replace(/\s+/g, ' ').trim();
+    if (ehPostLiturgicoIgnorado(tituloBruto, cfgMapaPosts)) return;
+
     var dataPost = extrairDiaMesDeTexto(tituloBruto);
     if (!dataPost) {
       naoVinculados.push('- [sem data no título] ' + tituloBruto + ' | ' + p.url);
@@ -1605,7 +1645,6 @@ function vincularPostsAosSantos(todosNos, regrasCarregadas, todosSetas, posts, p
 
     var chaveMD = dataPost.mesNum + '-' + dataPost.dia;
     var idsNaData = santosValidosPorMD[chaveMD] || [];
-    var romPost = extrairRomanos(toksPost);
     var vinculou = false;
     var santoJaTinhaPost = null;
 
@@ -1616,12 +1655,7 @@ function vincularPostsAosSantos(todosNos, regrasCarregadas, todosSetas, posts, p
       var toksSanto = extrairTokensIdentidadeSanto(santo.label);
       if (toksSanto.length === 0) return;
 
-      var romSanto = extrairRomanos(toksSanto);
-      if (romPost.length > 0 && romSanto.length > 0 && romPost.join(',') !== romSanto.join(',')) return;
-
-      var santoNoPost = toksSanto.every(function(t) { return toksPost.indexOf(t) !== -1; });
-      var postNoSanto = toksPost.every(function(t) { return toksSanto.indexOf(t) !== -1; });
-      if (santoNoPost || postNoSanto) {
+      if (santosNomesCompativeis(toksSanto, toksPost)) {
         if (!santo.urlPost) {
           santo.urlPost = p.url;
           vinculou = true;
@@ -1716,7 +1750,7 @@ async function auditarSantosFaltantesNoGrafo(todosNos, todosSetas, regrasCarrega
         var noSanto = nosPorId[idSanto];
         if (!noSanto) return false;
         var toksSanto = extrairTokensIdentidadeSanto(noSanto.label);
-        return toksSanto.some(function(t) { return toksIndice.indexOf(t) !== -1; });
+        return santosNomesCompativeis(toksSanto, toksIndice);
       });
 
       if (!encontrado) {
