@@ -1,7 +1,7 @@
 ============================================================
 RELATÓRIO: POSTS DO BLOG SEM VÍNCULO NO GRAFO
 ============================================================
-Gerado em: 2026-12-03 14:10:25
+Gerado em: 2026-12-03 14:10:40
 Posts analisados: 553 | Vinculados: 276 | Sem vínculo: 9
 ------------------------------------------------------------
 - [nenhum santo no grafo em 28 de novembro] Santa Catarina Labouré, virgem: Confidente da Imaculada - 28 de Novembro | https://f1descatholica.blogspot.com/2026/11/28-nov-s-catarina-laboure-virgem.html
