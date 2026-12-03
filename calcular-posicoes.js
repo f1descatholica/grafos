@@ -1598,8 +1598,39 @@ async function carregarPostsDoBlog() {
   }
 }
 
-function vincularPostsAosSantos(todosNos, regrasCarregadas, todosSetas, posts, pastaAtual) {
-  if (!posts || posts.length === 0) return;
+function casarPostsEmIndice(itensPosts, santosPorMD, obterRegistroAlvo) {
+  var anoMesPorAlvo = {};
+  var qtdNovosVinculos = 0;
+
+  itensPosts.forEach(function(item) {
+    if (item.ignorado || item.vinculou || !item.chaveMD || item.toksPost.length === 0) return;
+    var idsNaData = santosPorMD[item.chaveMD] || [];
+
+    idsNaData.forEach(function(idAlvo) {
+      var reg = obterRegistroAlvo(idAlvo);
+      if (!reg || !reg.nome) return;
+      if (!santosNomesCompativeis(extrairTokensIdentidadeSanto(reg.nome), item.toksPost)) return;
+
+      if (!reg.obterUrl()) {
+        reg.definirUrl(item.url);
+        anoMesPorAlvo[idAlvo] = item.anoMesPost;
+        item.vinculou = true;
+        item.perdeuParaMaisNovo = false;
+      } else if (item.anoMesPost < (anoMesPorAlvo[idAlvo] || 0)) {
+        item.perdeuParaMaisNovo = true;
+      } else {
+        item.santoJaTinhaPost = idAlvo + ' - ' + reg.nome;
+      }
+    });
+
+    if (item.vinculou) qtdNovosVinculos++;
+  });
+
+  return qtdNovosVinculos;
+}
+
+function vincularPostsAosSantos(todosNos, regrasCarregadas, todosSetas, posts) {
+  if (!posts || posts.length === 0) return null;
 
   var niveisSet = new Set((regrasCarregadas && regrasCarregadas.mapa && regrasCarregadas.mapa.niveisSantos) || [2, 3, 4, 5, 6]);
   var nosPorId = {};
@@ -1611,121 +1642,163 @@ function vincularPostsAosSantos(todosNos, regrasCarregadas, todosSetas, posts, p
     mapearDatasLiturgicasDoGrafo(todosNos, todosSetas, regrasCarregadas, { incluirIgnoradas: true })
   );
 
-  var naoVinculados = [];
-  var qtdVinculados = 0;
-
-  function listarNomesPorChave(mapaPorMD, chaveMD) {
-    return (mapaPorMD[chaveMD] || []).map(function(idSanto) {
-      var no = nosPorId[idSanto];
-      return (no && niveisSet.has(no.level)) ? (idSanto + ' - ' + no.label) : null;
-    }).filter(Boolean);
-  }
-
   var cfgMapaPosts = (regrasCarregadas && regrasCarregadas.mapa) || {};
-  var anoMesPorSanto = {};
-  var postsOrdenados = posts.slice().sort(function(a, b) {
+  var itens = posts.slice().sort(function(a, b) {
     return extrairAnoMesDaUrlPost(b.url) - extrairAnoMesDaUrlPost(a.url);
-  });
-
-  postsOrdenados.forEach(function(p) {
+  }).map(function(p) {
     var tituloBruto = String(p.label || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/gi, ' ').replace(/\s+/g, ' ').trim();
     var dataPost = extrairDiaMesDeTexto(tituloBruto);
     var semData = dataPost
       ? tituloBruto.replace(dataPost.matchTexto, '').replace(/^[\s:–—✧✦•|,-]+|[\s:–—✧✦•|,-]+$/g, '')
       : tituloBruto;
-    if (ehPostLiturgicoIgnorado(semData, cfgMapaPosts)) return;
-
-    if (!dataPost) {
-      naoVinculados.push('- [sem data no título] ' + tituloBruto + ' | ' + p.url);
-      return;
+    if (ehPostLiturgicoIgnorado(semData, cfgMapaPosts)) {
+      return { ignorado: true };
     }
-
-    var partesNome = semData.split(/[:–—✧✦•|]|\s+-\s+/);
     var toksPost = [];
-    for (var ip = 0; ip < partesNome.length; ip++) {
-      var candToks = extrairTokensIdentidadeSanto(partesNome[ip]);
-      if (candToks.length > 0) {
-        toksPost = candToks;
-        break;
-      }
-    }
-    if (toksPost.length === 0) {
-      naoVinculados.push('- [sem nome identificável | ' + dataPost.diaMesStr + '] ' + tituloBruto + ' | ' + p.url);
-      return;
-    }
-
-    var chaveMD = dataPost.mesNum + '-' + dataPost.dia;
-    var idsNaData = santosValidosPorMD[chaveMD] || [];
-    var anoMesPost = extrairAnoMesDaUrlPost(p.url);
-    var vinculou = false;
-    var perdeuParaMaisNovo = false;
-    var santoJaTinhaPost = null;
-
-    idsNaData.forEach(function(idSanto) {
-      var santo = nosPorId[idSanto];
-      if (!santo || !niveisSet.has(santo.level)) return;
-
-      var toksSanto = extrairTokensIdentidadeSanto(santo.label);
-      if (toksSanto.length === 0) return;
-
-      if (santosNomesCompativeis(toksSanto, toksPost)) {
-        if (!santo.urlPost) {
-          santo.urlPost = p.url;
-          anoMesPorSanto[idSanto] = anoMesPost;
-          vinculou = true;
-        } else if (anoMesPost < (anoMesPorSanto[idSanto] || 0)) {
-          perdeuParaMaisNovo = true;
-        } else {
-          santoJaTinhaPost = idSanto + ' - ' + santo.label;
+    if (dataPost) {
+      var partesNome = semData.split(/[:–—✧✦•|]|\s+-\s+/);
+      for (var ip = 0; ip < partesNome.length; ip++) {
+        var candToks = extrairTokensIdentidadeSanto(partesNome[ip]);
+        if (candToks.length > 0) {
+          toksPost = candToks;
+          break;
         }
       }
-    });
-
-    if (vinculou) {
-      qtdVinculados++;
-      return;
     }
-    if (perdeuParaMaisNovo) return;
-
-    var ehFestaIgnoradaDoSanto = (santosTodasPorMD[chaveMD] || []).some(function(idSanto) {
-      if (idsNaData.indexOf(idSanto) !== -1) return false;
-      var santo = nosPorId[idSanto];
-      if (!santo || !niveisSet.has(santo.level)) return false;
-      return santosNomesCompativeis(extrairTokensIdentidadeSanto(santo.label), toksPost);
-    });
-    if (ehFestaIgnoradaDoSanto) return;
-
-    var candidatosValidos = listarNomesPorChave(santosValidosPorMD, chaveMD);
-    var candidatosTodos = listarNomesPorChave(santosTodasPorMD, chaveMD);
-    var motivo;
-    if (santoJaTinhaPost) {
-      motivo = 'santo já ligado a outro post (' + santoJaTinhaPost + ')';
-    } else if (candidatosValidos.length === 0 && candidatosTodos.length === 0) {
-      motivo = 'nenhum santo no grafo em ' + dataPost.diaMesStr;
-    } else if (candidatosValidos.length === 0) {
-      motivo = 'data só em festa ignorada em ' + dataPost.diaMesStr + ': ' + candidatosTodos.join(', ');
-    } else {
-      motivo = 'nome não casou em ' + dataPost.diaMesStr + ' (post: [' + toksPost.join(', ') + '] | grafo: ' + candidatosValidos.join(', ') + ')';
-    }
-    naoVinculados.push('- [' + motivo + '] ' + tituloBruto + ' | ' + p.url);
+    return {
+      ignorado: false,
+      url: p.url,
+      tituloBruto: tituloBruto,
+      dataPost: dataPost,
+      chaveMD: dataPost ? (dataPost.mesNum + '-' + dataPost.dia) : null,
+      toksPost: toksPost,
+      anoMesPost: extrairAnoMesDaUrlPost(p.url),
+      vinculou: false,
+      perdeuParaMaisNovo: false,
+      santoJaTinhaPost: null
+    };
   });
 
-  if (pastaAtual) {
-    var caminhoRel = path.join(pastaAtual, 'posts-nao-vinculados.txt');
-    var cabecalho = [
-      '============================================================',
-      'RELATÓRIO: POSTS DO BLOG SEM VÍNCULO NO GRAFO',
-      '============================================================',
-      'Gerado em: ' + formatarDataHoraAtual(),
-      'Posts analisados: ' + posts.length + ' | Vinculados: ' + qtdVinculados + ' | Sem vínculo: ' + naoVinculados.length,
-      '------------------------------------------------------------'
-    ];
-    var corpo = naoVinculados.length > 0
-      ? naoVinculados
-      : ['Todos os posts analisados foram vinculados com sucesso.'];
-    fs.writeFileSync(caminhoRel, cabecalho.concat(corpo).join('\n') + '\n', 'utf8');
-    console.log('  [POSTS RELATÓRIO] Analisados: ' + posts.length + ' | Vinculados: ' + qtdVinculados + ' | Sem vínculo: ' + naoVinculados.length + ' (salvo em posts-nao-vinculados.txt)');
+  var qtdVinculados = casarPostsEmIndice(itens, santosValidosPorMD, function(idSanto) {
+    var santo = nosPorId[idSanto];
+    if (!santo || !niveisSet.has(santo.level)) return null;
+    return {
+      nome: santo.label,
+      obterUrl: function() { return santo.urlPost; },
+      definirUrl: function(u) { santo.urlPost = u; }
+    };
+  });
+
+  itens.forEach(function(item) {
+    if (item.ignorado || item.vinculou || item.perdeuParaMaisNovo || !item.chaveMD || item.toksPost.length === 0) return;
+    var idsValidos = santosValidosPorMD[item.chaveMD] || [];
+    var ehFestaIgnoradaDoSanto = (santosTodasPorMD[item.chaveMD] || []).some(function(idSanto) {
+      if (idsValidos.indexOf(idSanto) !== -1) return false;
+      var santo = nosPorId[idSanto];
+      if (!santo || !niveisSet.has(santo.level)) return false;
+      return santosNomesCompativeis(extrairTokensIdentidadeSanto(santo.label), item.toksPost);
+    });
+    if (ehFestaIgnoradaDoSanto) item.ignorado = true;
+  });
+
+  return {
+    totalPosts: posts.length,
+    itens: itens,
+    qtdVinculados: qtdVinculados,
+    niveisSet: niveisSet,
+    nosPorId: nosPorId,
+    santosValidosPorMD: santosValidosPorMD,
+    santosTodasPorMD: santosTodasPorMD,
+    avulsosPorMD: {},
+    avulsosPorId: {}
+  };
+}
+
+function vincularPostsAosAvulsosDoMapa(santosMapa, estadoPosts) {
+  if (!estadoPosts || !Array.isArray(santosMapa) || santosMapa.length === 0) return;
+
+  var avulsosPorMD = {};
+  var avulsosPorId = {};
+  santosMapa.forEach(function(s) {
+    if (s.temGrafo || !s.diaFesta) return;
+    var dm = extrairDiaMesDeTexto(s.diaFesta);
+    if (!dm) return;
+    var chaveMD = dm.mesNum + '-' + dm.dia;
+    var idAv = String(s.id);
+    avulsosPorId[idAv] = s;
+    if (!avulsosPorMD[chaveMD]) avulsosPorMD[chaveMD] = [];
+    if (avulsosPorMD[chaveMD].indexOf(idAv) === -1) avulsosPorMD[chaveMD].push(idAv);
+  });
+
+  estadoPosts.avulsosPorMD = avulsosPorMD;
+  estadoPosts.avulsosPorId = avulsosPorId;
+  estadoPosts.qtdVinculados += casarPostsEmIndice(estadoPosts.itens, avulsosPorMD, function(idAv) {
+    var s = avulsosPorId[idAv];
+    if (!s) return null;
+    return {
+      nome: s.nome,
+      obterUrl: function() { return s.urlPost; },
+      definirUrl: function(u) { s.urlPost = u; }
+    };
+  });
+}
+
+function gravarRelatorioPostsNaoVinculados(estadoPosts, pastaAtual) {
+  if (!estadoPosts || !pastaAtual) return;
+
+  function listarNomesPorChave(mapaPorMD, chaveMD) {
+    return (mapaPorMD[chaveMD] || []).map(function(idSanto) {
+      var no = estadoPosts.nosPorId[idSanto];
+      return (no && estadoPosts.niveisSet.has(no.level)) ? (idSanto + ' - ' + no.label) : null;
+    }).filter(Boolean);
   }
+
+  var naoVinculados = [];
+  estadoPosts.itens.forEach(function(item) {
+    if (item.ignorado || item.vinculou || item.perdeuParaMaisNovo) return;
+    if (!item.dataPost) {
+      naoVinculados.push('- [sem data no título] ' + item.tituloBruto + ' | ' + item.url);
+      return;
+    }
+    if (item.toksPost.length === 0) {
+      naoVinculados.push('- [sem nome identificável | ' + item.dataPost.diaMesStr + '] ' + item.tituloBruto + ' | ' + item.url);
+      return;
+    }
+
+    var candidatosValidos = listarNomesPorChave(estadoPosts.santosValidosPorMD, item.chaveMD);
+    var candidatosAvulsos = (estadoPosts.avulsosPorMD[item.chaveMD] || []).map(function(idAv) {
+      var av = estadoPosts.avulsosPorId[idAv];
+      return av ? (idAv + ' - ' + av.nome) : null;
+    }).filter(Boolean);
+    var candidatosTodos = listarNomesPorChave(estadoPosts.santosTodasPorMD, item.chaveMD);
+
+    var motivo;
+    if (item.santoJaTinhaPost) {
+      motivo = 'santo já ligado a outro post (' + item.santoJaTinhaPost + ')';
+    } else if (candidatosValidos.length === 0 && candidatosAvulsos.length === 0 && candidatosTodos.length === 0) {
+      motivo = 'nenhum santo no grafo em ' + item.dataPost.diaMesStr;
+    } else if (candidatosValidos.length === 0 && candidatosAvulsos.length === 0) {
+      motivo = 'data só em festa ignorada em ' + item.dataPost.diaMesStr + ': ' + candidatosTodos.join(', ');
+    } else {
+      motivo = 'nome não casou em ' + item.dataPost.diaMesStr + ' (post: [' + item.toksPost.join(', ') + '] | grafo/avulsos: ' + candidatosValidos.concat(candidatosAvulsos).join(', ') + ')';
+    }
+    naoVinculados.push('- [' + motivo + '] ' + item.tituloBruto + ' | ' + item.url);
+  });
+
+  var caminhoRel = path.join(pastaAtual, 'posts-nao-vinculados.txt');
+  var cabecalho = [
+    '============================================================',
+    'RELATÓRIO: POSTS DO BLOG SEM VÍNCULO NO GRAFO',
+    '============================================================',
+    'Gerado em: ' + formatarDataHoraAtual(),
+    'Posts analisados: ' + estadoPosts.totalPosts + ' | Vinculados: ' + estadoPosts.qtdVinculados + ' | Sem vínculo: ' + naoVinculados.length,
+    '------------------------------------------------------------'
+  ];
+  var corpo = naoVinculados.length > 0
+    ? naoVinculados
+    : ['Todos os posts analisados foram vinculados com sucesso.'];
+  fs.writeFileSync(caminhoRel, cabecalho.concat(corpo).join('\n') + '\n', 'utf8');
+  console.log('  [POSTS RELATÓRIO] Analisados: ' + estadoPosts.totalPosts + ' | Vinculados: ' + estadoPosts.qtdVinculados + ' | Sem vínculo: ' + naoVinculados.length + ' (salvo em posts-nao-vinculados.txt)');
 }
 
 async function auditarSantosFaltantesNoGrafo(todosNos, todosSetas, regrasCarregadas, pastaAtual) {
@@ -1836,9 +1909,10 @@ async function main() {
         console.warn('AVISO: pasta "' + nomeGrafo + '" não tem "regras" em dados-grafo.js. Usando padrão.');
       }
 
+      var estadoPosts = null;
       if (regrasCarregadas && regrasCarregadas.mapa) {
         if (postsDoBlog === null) postsDoBlog = await carregarPostsDoBlog();
-        vincularPostsAosSantos(dados.todosNos, regrasCarregadas, dados.todosSetas, postsDoBlog, pastaAtual);
+        estadoPosts = vincularPostsAosSantos(dados.todosNos, regrasCarregadas, dados.todosSetas, postsDoBlog);
       }
 
       var resultadoCalculo = calcularPosicoesDeUmGrafo(dados.todosNos, dados.todosSetas, regrasCarregadas);
@@ -1858,6 +1932,10 @@ async function main() {
       if (regrasCarregadas && regrasCarregadas.mapa) {
         var arquivoSaidaMapa = path.join(pastaAtual, 'dados-mapa.json');
         var dadosMapa = gerarDadosDoMapa(dados.todosNos, dados.todosSetas, regrasCarregadas, nomeGrafo, pastaAtual);
+        if (estadoPosts) {
+          vincularPostsAosAvulsosDoMapa(dadosMapa.santos, estadoPosts);
+          gravarRelatorioPostsNaoVinculados(estadoPosts, pastaAtual);
+        }
         fs.writeFileSync(arquivoSaidaMapa, JSON.stringify(dadosMapa, null, 2), 'utf8');
         await auditarSantosFaltantesNoGrafo(dados.todosNos, dados.todosSetas, regrasCarregadas, pastaAtual);
       }
