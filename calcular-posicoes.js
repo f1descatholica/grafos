@@ -695,7 +695,7 @@ function santosNomesCompativeis(toksA, toksB) {
   return normA.some(function(t) { return normB.indexOf(t) !== -1; });
 }
 
-var RE_POST_NAO_SANTO = /\b(VIGILIA|OITAVA|DOMINGO|DOMINICA|MISSA|QUARESMA|ADVENTO|TEMPORAS|CINZAS|PENTECOSTES|EPIFANIA|PASCOA|ASCENSAO|CORPUS\s+CHRISTI|SANTISSIMA\s+TRINDADE|ROGACOES|IN\s+ALBIS|SEXAGESIMA|QUINQUAGESIMA|SEPTUAGESIMA|SEMANA\s+SANTA|SEMANA\s+DA\s+PAIXAO|SEGUNDA-FEIRA|TERCA-FEIRA|QUARTA-FEIRA|QUINTA-FEIRA|SEXTA-FEIRA|\d+[AªOº]?-?FEIRA|SABADO\s+(?:DE\s+NOSSA|SANTO|IN\s+ALBIS|DA\s+\d)|TODOS\s+OS\s+SANTOS|FIEIS\s+DEFUNTOS|DIA\s+DE\s+FINADOS|CRISTO\s+REI|SAGRADO\s+CORACAO|PRECIOSISSIMO\s+SANGUE|SANTISSIMO\s+NOME\s+DE\s+JESUS|SAGRADA\s+FAMILIA|CIRCUNCISAO|FUGA\s+DE\s+NOSSO\s+SENHOR|NATIVIDADE\s+DE\s+NOSSO\s+SENHOR|EXALTACAO\s+DA\s+SANTA\s+CRUZ|INVENCAO\s+DA\s+SANTA\s+CRUZ|INVENCAO\s+DAS\s+RELIQUIAS|SANTAS\s+RELIQUIAS|IMPRESSAO\s+DOS\s+ESTIGMAS|DECAPITACAO\s+DE|DEDICACAO\s+DA(?:S)?\s+(?:ARQUI)?BASILICA|FERIA)\b/;
+var RE_POST_NAO_SANTO = /\b(VIGILIA|OITAVA|DOMINGO|DOMINICA|MISSA|QUARESMA|ADVENTO|TEMPORAS|CINZAS|PENTECOSTES|EPIFANIA|PASCOA|ASCENSAO|CORPUS\s+CHRISTI|SANTISSIMA\s+TRINDADE|ROGACOES|(?:IN\s+ALBIS|SEMANA\s+DA\s+PAIXAO)O?|SEXAGESIMA|QUINQUAGESIMA|SEPTUAGESIMA|SEMANA\s+SANTA|SEGUNDA-FEIRA|TERCA-FEIRA|QUARTA-FEIRA|QUINTA-FEIRA|SEXTA-FEIRA|\d+[AªOº]?-?FEIRA|SABADO\s+(?:DE\s+NOSSA|SANTO|IN\s+ALBIS|DA\s+\d)|TODOS\s+OS\s+SANTOS|FIEIS\s+DEFUNTOS|DIA\s+DE\s+FINADOS|CRISTO\s+REI|SAGRADO\s+CORACAO|PRECIOSISSIMO\s+SANGUE|SANTISSIMO\s+NOME\s+DE\s+JESUS|SAGRADA\s+FAMILIA|CIRCUNCISAO|FUGA\s+DE\s+NOSSO\s+SENHOR|NATIVIDADE\s+DE\s+NOSSO\s+SENHOR|EXALTACAO\s+DA\s+SANTA\s+CRUZ|INVENCAO\s+DA\s+SANTA\s+CRUZ|INVENCAO\s+DAS\s+RELIQUIAS|SANTAS\s+RELIQUIAS|IMPRESSAO\s+DOS\s+ESTIGMAS|DECAPITACAO\s+DE|DEDICACAO\s+DA(?:S)?\s+(?:ARQUI)?BASILICA|FERIA|SEGUNDA\s+VEZ|PATROCINIO\s+DE)\b/;
 var RE_POST_MARIANO = /\b(NOSSA\s+SENHORA|VIRGEM\s+MARIA|IMACULADA\s+CONCEICAO|RAINHA\s+DA\s+PAZ|SANTISSIMO\s+NOME\s+DE\s+MARIA|MEDALHA\s+MILAGROSA|N\s+SENHORA)\b/;
 var RE_INICIO_SANTO_PESSOAL = /\b(S|SAO|SANTO|SANTA|SS)\s+(?!MARIA\b|CRUZ\b|FAMILIA\b|IGREJA\b)[A-Z]{2,}/;
 
@@ -707,6 +707,11 @@ function ehPostLiturgicoIgnorado(tituloBruto, cfgMapa) {
   if (festasIgn.some(function(f) { return norm.indexOf(normalizarSemAcentoMaiuscula(f)) !== -1; })) return true;
   if (RE_POST_MARIANO.test(norm) && !RE_INICIO_SANTO_PESSOAL.test(norm)) return true;
   return false;
+}
+
+function extrairAnoMesDaUrlPost(url) {
+  var m = String(url || '').match(/\/(\d{4})\/(\d{2})\//);
+  return m ? (parseInt(m[1], 10) * 100 + parseInt(m[2], 10)) : 0;
 }
 
 function mapearDatasLiturgicasDoGrafo(todosNos, todosSetas, regrasCarregadas, opcoes) {
@@ -1617,18 +1622,24 @@ function vincularPostsAosSantos(todosNos, regrasCarregadas, todosSetas, posts, p
   }
 
   var cfgMapaPosts = (regrasCarregadas && regrasCarregadas.mapa) || {};
+  var anoMesPorSanto = {};
+  var postsOrdenados = posts.slice().sort(function(a, b) {
+    return extrairAnoMesDaUrlPost(b.url) - extrairAnoMesDaUrlPost(a.url);
+  });
 
-  posts.forEach(function(p) {
+  postsOrdenados.forEach(function(p) {
     var tituloBruto = String(p.label || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/gi, ' ').replace(/\s+/g, ' ').trim();
-    if (ehPostLiturgicoIgnorado(tituloBruto, cfgMapaPosts)) return;
-
     var dataPost = extrairDiaMesDeTexto(tituloBruto);
+    var semData = dataPost
+      ? tituloBruto.replace(dataPost.matchTexto, '').replace(/^[\s:–—✧✦•|,-]+|[\s:–—✧✦•|,-]+$/g, '')
+      : tituloBruto;
+    if (ehPostLiturgicoIgnorado(semData, cfgMapaPosts)) return;
+
     if (!dataPost) {
       naoVinculados.push('- [sem data no título] ' + tituloBruto + ' | ' + p.url);
       return;
     }
 
-    var semData = tituloBruto.replace(dataPost.matchTexto, '').replace(/^[\s:–—✧✦•|,-]+|[\s:–—✧✦•|,-]+$/g, '');
     var partesNome = semData.split(/[:–—✧✦•|]|\s+-\s+/);
     var toksPost = [];
     for (var ip = 0; ip < partesNome.length; ip++) {
@@ -1645,7 +1656,9 @@ function vincularPostsAosSantos(todosNos, regrasCarregadas, todosSetas, posts, p
 
     var chaveMD = dataPost.mesNum + '-' + dataPost.dia;
     var idsNaData = santosValidosPorMD[chaveMD] || [];
+    var anoMesPost = extrairAnoMesDaUrlPost(p.url);
     var vinculou = false;
+    var perdeuParaMaisNovo = false;
     var santoJaTinhaPost = null;
 
     idsNaData.forEach(function(idSanto) {
@@ -1658,7 +1671,10 @@ function vincularPostsAosSantos(todosNos, regrasCarregadas, todosSetas, posts, p
       if (santosNomesCompativeis(toksSanto, toksPost)) {
         if (!santo.urlPost) {
           santo.urlPost = p.url;
+          anoMesPorSanto[idSanto] = anoMesPost;
           vinculou = true;
+        } else if (anoMesPost < (anoMesPorSanto[idSanto] || 0)) {
+          perdeuParaMaisNovo = true;
         } else {
           santoJaTinhaPost = idSanto + ' - ' + santo.label;
         }
@@ -1669,6 +1685,7 @@ function vincularPostsAosSantos(todosNos, regrasCarregadas, todosSetas, posts, p
       qtdVinculados++;
       return;
     }
+    if (perdeuParaMaisNovo) return;
 
     var candidatosValidos = listarNomesPorChave(santosValidosPorMD, chaveMD);
     var candidatosTodos = listarNomesPorChave(santosTodasPorMD, chaveMD);
