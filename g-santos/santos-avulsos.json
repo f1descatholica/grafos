@@ -3423,9 +3423,31 @@
   "lng": 107.7700,
   "data_morte": "12 de dezembro de 1840",
   "resumo": "Médico caridoso, pai de doze filhos e líder leigo na região de Hué, no Vietnã, onde acolhia missionários clandestinos durante as perseguições de Minh Mang. Torturado para que pisasse no crucifixo, preferiu morrer decapitado em testemunho da fé."
+},
+{
+  "id": "x_274",
+  "nome": "Catarina Labouré",
+  "atributo_liturgico": "Virgem",
+  "dia_festa_liturgica": "28 de novembro",
+  "cidade_nascimento": "Fain-lès-Moutiers",
+  "pais_nascimento": "França",
+  "iso": "FR",
+  "lat": 47.5819,
+  "lng": 4.2108,
+  "data_morte": "31 de dezembro de 1876",
+  "resumo": "Filha da Caridade de São Vicente de Paulo que recebeu as aparições da Virgem Maria na capela da Rue du Bac, em Paris, França. Por meio dela difundiu-se mundialmente a Medalha Milagrosa, enquanto serviu discretamente os idosos no hospício de Enghien por décadas."
+},
+{
+  "id": "x_275",
+  "nome": "Florêncio de Estrasburgo",
+  "atributo_liturgico": "Bispo e Confessor",
+  "dia_festa_liturgica": "7 de novembro",
+  "pais_nascimento": "Irlanda",
+  "iso": "IE",
+  "data_morte": "cerca de 693",
+  "resumo": "Monge peregrino irlandês que se estabeleceu como eremita na Alsácia, leste da França, antes de suceder a Santo Arbogasto no episcopado de Estrasburgo. Fundou o mosteiro de Haslach e foi celebrado pela caridade aos necessitados e pelos prodígios operados na região."
 }
 
 
   ]
 }
-
