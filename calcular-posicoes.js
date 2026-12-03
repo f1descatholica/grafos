@@ -583,31 +583,44 @@ function gravarRelatorioAcumulativo(caminhoRelatorio, ocorrencias) {
   return linhas.length;
 }
 
+var CHAVES_MES_ORDENADAS = Object.keys(MAPA_MES_POR_NOME).sort(function(a, b) {
+  return b.length - a.length;
+});
+
 function extrairDiaMesDeTexto(texto) {
   var limpo = String(texto || '').trim();
   if (!limpo) return null;
-  var m = limpo.match(/\b(\d{1,2})\s+(?:de\s+)?([a-zA-ZÀ-ÿ]+)\.?/i);
-  if (!m) return null;
-  var dia = parseInt(m[1], 10);
-  if (isNaN(dia) || dia < 1 || dia > 31) return null;
-  var mesNorm = normalizarSemAcentoMaiuscula(m[2]).toLowerCase();
-  var mesNum = MAPA_MES_POR_NOME[mesNorm];
-  var matchTexto = m[0];
-  if (!mesNum && m[2].length > 3 && /^[A-ZÀ-Ý]$/.test(m[2].slice(3, 4))) {
-    var pref = normalizarSemAcentoMaiuscula(m[2].slice(0, 3)).toLowerCase();
-    if (MAPA_MES_POR_NOME[pref]) {
-      mesNum = MAPA_MES_POR_NOME[pref];
-      var tirar = m[2].length - 3 + (m[0].endsWith('.') ? 1 : 0);
-      matchTexto = m[0].slice(0, m[0].length - tirar);
+  var re = /\b(\d{1,2})[º°]?\s+(?:de\s+)?([a-zA-ZÀ-ÿ]+)\.?/gi;
+  var m;
+  while ((m = re.exec(limpo)) !== null) {
+    var dia = parseInt(m[1], 10);
+    if (isNaN(dia) || dia < 1 || dia > 31) continue;
+    var mesNorm = normalizarSemAcentoMaiuscula(m[2]).toLowerCase();
+    var mesNum = MAPA_MES_POR_NOME[mesNorm];
+    var matchTexto = m[0];
+    if (!mesNum) {
+      for (var i = 0; i < CHAVES_MES_ORDENADAS.length; i++) {
+        var chaveMes = CHAVES_MES_ORDENADAS[i];
+        if (mesNorm.length > chaveMes.length &&
+            mesNorm.indexOf(chaveMes) === 0 &&
+            /^[A-ZÀ-Ý]$/.test(m[2].slice(chaveMes.length, chaveMes.length + 1))) {
+          mesNum = MAPA_MES_POR_NOME[chaveMes];
+          var tirar = m[2].length - chaveMes.length + (m[0].endsWith('.') ? 1 : 0);
+          matchTexto = m[0].slice(0, m[0].length - tirar);
+          break;
+        }
+      }
+    }
+    if (mesNum) {
+      return {
+        dia: dia,
+        mesNum: mesNum,
+        diaMesStr: dia + ' de ' + NOMES_MESES_MAPA[mesNum - 1],
+        matchTexto: matchTexto
+      };
     }
   }
-  if (!mesNum) return null;
-  return {
-    dia: dia,
-    mesNum: mesNum,
-    diaMesStr: dia + ' de ' + NOMES_MESES_MAPA[mesNum - 1],
-    matchTexto: matchTexto
-  };
+  return null;
 }
 
 function ehNumeroCoordValido(v) {
@@ -640,14 +653,17 @@ function normalizarChaveNomeSanto(nome) {
 }
 
 var TITULOS_LITURGICOS_DESCARTE = {
-  VIRGEM: true, MARTIR: true, CONFESSOR: true, BISPO: true, PAPA: true,
-  ABADE: true, VIUVA: true, DOUTOR: true, APOSTOLO: true, PROFETA: true,
-  EVANGELISTA: true, PADROEIRA: true, PADROEIRO: true, IGREJA: true,
-  COMEMORACAO: true, FESTA: true, SAO: true, SANTO: true, SANTA: true,
-  RAINHA: true, REI: true, BEATO: true, BEATA: true, PRESBITERO: true,
-  DIACONO: true, MONGE: true, PADRE: true, FREI: true, IRMA: true,
-  MADRE: true, EREMITA: true, RELIGIOSO: true, RELIGIOSA: true,
-  NOSSA: true, SENHORA: true, ARCANJO: true
+  VIRGEM: true, VIRGENS: true, MARTIR: true, MARTIRES: true, CONFESSOR: true, CONFESSORES: true,
+  BISPO: true, BISPOS: true, PAPA: true, PAPAS: true, ABADE: true, ABADES: true,
+  VIUVA: true, VIUVAS: true, DOUTOR: true, DOUTORES: true, DOUTORA: true,
+  APOSTOLO: true, APOSTOLOS: true, PROFETA: true, PROFETAS: true,
+  EVANGELISTA: true, EVANGELISTAS: true, PADROEIRA: true, PADROEIRO: true, IGREJA: true,
+  COMEMORACAO: true, FESTA: true, SAO: true, SANTO: true, SANTA: true, SANTOS: true, SANTAS: true, SS: true,
+  RAINHA: true, REI: true, BEATO: true, BEATA: true, BEATOS: true, BEATAS: true,
+  PRESBITERO: true, DIACONO: true, DIACONOS: true, MONGE: true, MONGES: true,
+  PADRE: true, FREI: true, IRMA: true, MADRE: true, EREMITA: true,
+  RELIGIOSO: true, RELIGIOSA: true, NOSSA: true, SENHORA: true, ARCANJO: true, ARCANJOS: true,
+  COMP: true, COMPANHEIRO: true, COMPANHEIROS: true, COMPANHEIRA: true, COMPANHEIRAS: true
 };
 
 function extrairTokensIdentidadeSanto(texto) {
@@ -1573,8 +1589,15 @@ function vincularPostsAosSantos(todosNos, regrasCarregadas, todosSetas, posts, p
     }
 
     var semData = tituloBruto.replace(dataPost.matchTexto, '').replace(/^[\s:–—✧✦•|,-]+|[\s:–—✧✦•|,-]+$/g, '');
-    var trechoNome = semData.split(/[:–—✧✦•|]|\s+-\s+/)[0];
-    var toksPost = extrairTokensIdentidadeSanto(trechoNome);
+    var partesNome = semData.split(/[:–—✧✦•|]|\s+-\s+/);
+    var toksPost = [];
+    for (var ip = 0; ip < partesNome.length; ip++) {
+      var candToks = extrairTokensIdentidadeSanto(partesNome[ip]);
+      if (candToks.length > 0) {
+        toksPost = candToks;
+        break;
+      }
+    }
     if (toksPost.length === 0) {
       naoVinculados.push('- [sem nome identificável | ' + dataPost.diaMesStr + '] ' + tituloBruto + ' | ' + p.url);
       return;
