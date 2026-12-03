@@ -1,7 +1,7 @@
 ============================================================
 RELATÓRIO: POSTS DO BLOG SEM VÍNCULO NO GRAFO
 ============================================================
-Gerado em: 2026-12-03 14:27:34
+Gerado em: 2026-12-03 20:32:32
 Posts analisados: 553 | Vinculados: 281 | Sem vínculo: 5
 ------------------------------------------------------------
 - [santo já ligado a outro post (1059 - Apuleio)] Santos Sérgio, Baco, Marcelo e Apuleio, Mártires 7 out | https://f1descatholica.blogspot.com/2026/10/7-out-ss-sergio-e-companheiros-martires.html
