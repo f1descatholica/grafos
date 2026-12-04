@@ -1284,6 +1284,8 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
     var avPais = a && a.pais_nascimento ? String(a.pais_nascimento).trim() : '';
     var avIso = a && a.iso ? String(a.iso).trim().toUpperCase() : '';
     var avMorte = a && a.data_morte ? String(a.data_morte).trim() : '';
+    var avCanonizacao = a && a.canonizacao ? String(a.canonizacao).trim() : '';
+    var canonizacaoFinal = avCanonizacao || (g && g.canonizacao) || '';
     var avResumo = a && a.resumo ? String(a.resumo).trim() : '';
     var resumoFinal = avResumo || (g && g.resumo) || '';
     var avTemCoord = a && ehNumeroCoordValido(a.lat) && ehNumeroCoordValido(a.lng);
@@ -1372,6 +1374,7 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
       pais: paisFinal,
       iso: isoFinal,
       dataMorte: morteFinal,
+      canonizacao: canonizacaoFinal,
       resumo: resumoFinal,
       relacoes: (g && g.relacoes) ? g.relacoes : [],
       idGrafo: g ? g.idGrafo : null,
@@ -1531,6 +1534,7 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
       pais: s.pais,
       iso: s.iso,
       dataMorte: s.dataMorte,
+      canonizacao: s.canonizacao || undefined,
       cidadeId: s.cidadeId || null,
       idGrafo: s.idGrafo,
       temGrafo: s.temGrafo,
