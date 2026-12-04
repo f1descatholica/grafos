@@ -120,6 +120,7 @@ var regrasDoGrafo = {
 	  CU: { nome: 'Cuba', lat: 21.5218, lng: -77.7812 },
 	  MA: { nome: 'Marrocos', lat: 31.7917, lng: -7.0926 },
 	  CH: { nome: 'Suíça', lat: 46.8182, lng: 8.2275 },
+	  AT: { nome: 'Áustria', lat: 47.5162, lng: 14.5501 },
 	  CN: { nome: 'China', lat: 35.8617, lng: 104.1954 }
     }
   }
@@ -133,7 +134,7 @@ var todosNos = [
 	
 { id: '1257', level: 3, label: 'Vital de Bolonha', grupo: 'pessoa', ano: 304, localNasc: '144', dataMorte: 'cerca de 304' },
 { id: '1258', level: 3, label: 'Agrícola de Bolonha', grupo: 'pessoa', ano: 304, localNasc: '144', dataMorte: 'cerca de 304' },
-{ id: '1259', level: 2, label: 'Anjos da Guarda', grupo: 'pessoa', ano: 1 },
+{ id: '1259', level: 2, label: 'Anjos da Guarda', grupo: 'pessoa', ano: 1, ignorarMapa: true },
 { id: '1260', level: 2, label: 'Tecla de Icônio', grupo: 'pessoa', ano: 90, localNasc: '1261', dataMorte: 'século I' },
 { id: '1262', level: 3, label: 'Eufêmia de Calcedônia', grupo: 'pessoa', ano: 303, localNasc: '1263', dataMorte: '16 de setembro de 303' },
 { id: '1264', level: 3, label: 'Lúcia de Roma', grupo: 'pessoa', ano: 303, localNasc: '26', dataMorte: 'cerca de 303' },
@@ -497,7 +498,6 @@ var todosNos = [
     { id: '688', level: 5, label: 'Carlos Borromeu', grupo: 'pessoa', ano: 1584, localNasc: '1134', dataMorte: '3 de novembro de 1584' },
     { id: '692', level: 5, label: 'André Avelino', grupo: 'pessoa', ano: 1608, localNasc: '1135', dataMorte: '10 de novembro de 1608' },
     { id: '696', level: 5, label: 'Josafá', grupo: 'pessoa', ano: 1623, localNasc: '1136', dataMorte: '12 de novembro de 1623' },
-    { id: '722', level: 5, label: 'Martinho de Porres', grupo: 'pessoa', ano: 1639, localNasc: '806', dataMorte: '3 de novembro de 1639' },
     { id: '723', level: 5, label: 'João Macias', grupo: 'pessoa', ano: 1645, localNasc: '1137', dataMorte: '16 de setembro de 1645' },
 
     // ==========================================
@@ -579,7 +579,7 @@ var todosNos = [
     { id: '141',  level: 8, categoria: 'atuacao', label: 'Monte Cassino (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT' },
     { id: '142',  level: 8, categoria: 'atuacao', label: 'Claraval (França)', grupo: 'localizacao', pais: 'França', iso: 'FR' },
     { id: '143',  level: 8, categoria: 'atuacao', label: 'Assis (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT', lat: 43.0707, lng: 12.6196 },
-    { id: '144',  level: 8, categoria: 'morte',   label: 'Bolonha (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT' },
+    { id: '144', level: 8, categoria: 'atuacao', label: 'Bolonha (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT', lat: 44.4949, lng: 11.3426 },
     { id: '145',  level: 8, categoria: 'morte',   label: 'Nápoles (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT', lat: 40.8518, lng: 14.2681 },
     { id: '146',  level: 8, categoria: 'morte',   label: 'Pádua (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT' },
     { id: '147',  level: 8, categoria: 'atuacao', label: 'Cássia (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT', lat: 42.7186, lng: 13.0131 },
@@ -1341,7 +1341,6 @@ var todosSetas = [
     { from: '53', to: '715', texto: 'é' },
     { from: '53', to: '720', texto: 'é' },
     { from: '53', to: '721', texto: 'é' },
-    { from: '53', to: '722', texto: 'é' },
     { from: '53', to: '723', texto: 'é' },
 
     { from: '1053', to: '215', texto: 'é' },
@@ -1676,7 +1675,6 @@ var todosSetas = [
     { from: '97', to: '117', texto: 'Dia 28' },
     { from: '97', to: '118', texto: 'Dia 28' },
 
-    { from: '98', to: '722', texto: 'Dia 3' },
     { from: '98', to: '688', texto: 'Dia 4' },
     { from: '98', to: '689', texto: 'Dia 6' },
     { from: '98', to: '690', texto: 'Dia 8' },
@@ -1752,7 +1750,6 @@ var todosSetas = [
     { from: '697', to: '24', texto: 'pertenceu a' },
     { from: '605', to: '24', texto: 'pertenceu a' },
     { from: '410', to: '24', texto: 'liderou a' },
-    { from: '722', to: '24', texto: 'pertenceu a' },
     { from: '723', to: '24', texto: 'pertenceu a' },
     { from: '724', to: '24', texto: 'pertenceu a' },
 
@@ -2127,7 +2124,6 @@ var todosSetas = [
     { from: '720', to: '26', texto: 'sede em' },
     { from: '721', to: '802', texto: 'bispo de' },
     { from: '721', to: '805', texto: 'relíquias transladadas para' },
-    { from: '722', to: '806', texto: 'atuou em' },
     { from: '723', to: '806', texto: 'atuou em' },
 
     // CIDADES NATAIS (Conexões visuais)
@@ -2175,7 +2171,6 @@ var todosSetas = [
     { from: '643', to: '843', texto: 'nasceu em' },
     { from: '648', to: '844', texto: 'nasceu em' },
     { from: '659', to: '845', texto: 'nasceu em' },
-    { from: '722', to: '806', texto: 'nasceu em' },
 
     // NOVAS CIDADES NATAIS (Pesquisa Hagiográfica e Separações)
     { from: '71',   to: '1061', texto: 'nasceu em' },
@@ -2374,7 +2369,6 @@ var todosSetas = [
     { from: '9', to: '1049', texto: 'representado por' },
     { from: '9', to: '1050', texto: 'recebeu' },
     { from: '601', to: '1050', texto: 'instituiu' },
-    { from: '722', to: '1050', texto: 'carregava' },
     { from: '458', to: '1051', texto: 'representado por' },
     { from: '10', to: '1052', texto: 'representado por' },
 
@@ -2419,8 +2413,6 @@ var todosSetas = [
     { from: '212', to: '75', texto: 'discípulo de' },
     { from: '75', to: '61', texto: 'inspirou o método pastoral', dashes: true },
     { from: '61', to: '16', texto: 'amigo de' },
-    { from: '649', to: '722', texto: 'amigo de' },
-    { from: '722', to: '723', texto: 'amigo de' },
 
     // COMPANHEIROS (SANTOS SEPARADOS)
     { from: '202',  to: '1142', texto: 'companheiros', dashes: true },
