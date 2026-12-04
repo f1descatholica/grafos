@@ -121,6 +121,9 @@ var regrasDoGrafo = {
 	  MA: { nome: 'Marrocos', lat: 31.7917, lng: -7.0926 },
 	  CH: { nome: 'Suíça', lat: 46.8182, lng: 8.2275 },
 	  AT: { nome: 'Áustria', lat: 47.5162, lng: 14.5501 },
+	  CA: { nome: 'Canadá', lat: 56.1304, lng: -106.3468 },
+      IS: { nome: 'Islândia', lat: 64.9631, lng: -19.0208 },
+      BG: { nome: 'Bulgária', lat: 42.7339, lng: 25.4858 },
 	  CN: { nome: 'China', lat: 35.8617, lng: 104.1954 }
     }
   }
@@ -131,7 +134,8 @@ var todosNos = [
     // ==========================================
     // diversos
 	
-	
+
+{ id: '1267', level: 3, label: 'Anastácia de Sírmio', grupo: 'pessoa', ano: 304, localNasc: '26', dataMorte: 'cerca de 304' },
 { id: '1257', level: 3, label: 'Vital de Bolonha', grupo: 'pessoa', ano: 304, localNasc: '144', dataMorte: 'cerca de 304' },
 { id: '1258', level: 3, label: 'Agrícola de Bolonha', grupo: 'pessoa', ano: 304, localNasc: '144', dataMorte: 'cerca de 304' },
 { id: '1259', level: 2, label: 'Anjos da Guarda', grupo: 'pessoa', ano: 1, ignorarMapa: true },
@@ -2811,7 +2815,11 @@ var todosSetas = [
 
 { from: '50', to: '1266', texto: 'é' },
 { from: '96', to: '1266', texto: 'Dia 15' },
-{ from: '1266', to: '26', texto: 'nasceu em' }
+{ from: '1266', to: '26', texto: 'nasceu em' },
+
+{ from: '50', to: '1267', texto: 'é' },
+{ from: '99', to: '1267', texto: 'Dia 25' },
+{ from: '1267', to: '26', texto: 'nasceu em' }
 
 ];
 
