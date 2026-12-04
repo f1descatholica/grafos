@@ -5190,8 +5190,7 @@
       "relacoes": [
         "Pertenceu a Ordem Dominicana.",
         "Atuou em Lima (Peru).",
-        "Representada por Chuva de Rosas.",
-        "Amigo de Martinho de Porres."
+        "Representada por Chuva de Rosas."
       ]
     },
     {
@@ -5358,26 +5357,6 @@
       ]
     },
     {
-      "id": "722",
-      "nome": "Martinho de Porres",
-      "atributoLiturgico": "Confessor",
-      "diaFesta": "3 de novembro",
-      "cidade": "Lima",
-      "pais": "Peru",
-      "iso": "PE",
-      "dataMorte": "3 de novembro de 1639",
-      "cidadeId": "806",
-      "idGrafo": "722",
-      "temGrafo": true,
-      "urlPost": null,
-      "relacoes": [
-        "Pertenceu a Ordem Dominicana.",
-        "Atuou em Lima (Peru).",
-        "Carregava O Santo Rosário.",
-        "Amigo de João Macias; amigo de Rosa de Lima."
-      ]
-    },
-    {
       "id": "723",
       "nome": "João Macias",
       "atributoLiturgico": "Confessor",
@@ -5392,8 +5371,7 @@
       "urlPost": null,
       "relacoes": [
         "Pertenceu a Ordem Dominicana.",
-        "Atuou em Lima (Peru).",
-        "Amigo de Martinho de Porres."
+        "Atuou em Lima (Peru)."
       ]
     },
     {
@@ -12777,8 +12755,8 @@
       "iso": "PE",
       "lat": -12.0464,
       "lng": -77.0428,
-      "qtd": 2,
-      "qtdGrafo": 2
+      "qtd": 1,
+      "qtdGrafo": 1
     },
     {
       "id": "845",
@@ -15161,8 +15139,8 @@
       "nome": "Peru",
       "lat": -9.19,
       "lng": -75.0152,
-      "qtd": 2,
-      "qtdGrafo": 2
+      "qtd": 1,
+      "qtdGrafo": 1
     },
     {
       "iso": "UA",
@@ -15330,6 +15308,14 @@
       "lat": 46.8182,
       "lng": 8.2275,
       "qtd": 2,
+      "qtdGrafo": 0
+    },
+    {
+      "iso": "AT",
+      "nome": "Áustria",
+      "lat": 47.5162,
+      "lng": 14.5501,
+      "qtd": 1,
       "qtdGrafo": 0
     }
   ]
