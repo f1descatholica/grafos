@@ -844,6 +844,59 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
     rotulosCidadeNorm[normalizarSemAcentoMaiuscula(k)] = rotulosCidadeCfg[k];
   });
 
+  var regrasCidadeSetaCfg = (cfg.regrasCidadeSeta || []).map(function(regra) {
+    return {
+      termos: (regra.termos || []).map(normalizarSemAcentoMaiuscula).filter(Boolean),
+      rotulo: String(regra.rotulo || '').trim()
+    };
+  });
+  var categoriasLocalIgnoradasSeta = new Set(
+    (cfg.categoriasLocalIgnoradasSeta || []).map(normalizarSemAcentoMaiuscula).filter(Boolean)
+  );
+  var rotuloCidadeSetaPadrao = cfg.rotuloCidadeSetaPadrao ? String(cfg.rotuloCidadeSetaPadrao).trim() : '';
+
+  function resolverCidadePorSetaGrafo(idSanto, isoAlvo) {
+    if (!isoAlvo || (regrasCidadeSetaCfg.length === 0 && !rotuloCidadeSetaPadrao)) return null;
+    var melhor = null;
+    var setasSaida = setasPorFrom[idSanto] || [];
+    for (var i = 0; i < setasSaida.length; i++) {
+      var s = setasSaida[i];
+      if (s[campoIgnorarMapa] === true) continue;
+      var dest = nosPorId[String(s.to)];
+      if (!dest) continue;
+      var destIso = String(dest[campoIso] || '').trim().toUpperCase();
+      if (destIso !== isoAlvo) continue;
+      if (!ehNumeroCoordValido(dest[campoLat]) || !ehNumeroCoordValido(dest[campoLng])) continue;
+      var catDest = normalizarSemAcentoMaiuscula(dest.categoria);
+      if (catDest && categoriasLocalIgnoradasSeta.has(catDest)) continue;
+
+      var txtNorm = normalizarSemAcentoMaiuscula(s.texto);
+      if (!txtNorm || txtNorm.indexOf('NASCEU') === 0 || txtNorm.indexOf('NASCERAM') === 0) continue;
+
+      var prioridade = -1;
+      var rotulo = '';
+      for (var r = 0; r < regrasCidadeSetaCfg.length; r++) {
+        var bateu = regrasCidadeSetaCfg[r].termos.some(function(t) { return txtNorm.indexOf(t) !== -1; });
+        if (bateu) {
+          prioridade = r;
+          rotulo = regrasCidadeSetaCfg[r].rotulo;
+          break;
+        }
+      }
+      if (prioridade === -1) {
+        if (!rotuloCidadeSetaPadrao) continue;
+        prioridade = regrasCidadeSetaCfg.length;
+        rotulo = rotuloCidadeSetaPadrao;
+      }
+
+      if (!melhor || prioridade < melhor.prioridade) {
+        melhor = { prioridade: prioridade, localNo: dest, rotulo: rotulo };
+        if (prioridade === 0) break;
+      }
+    }
+    return melhor;
+  }
+
   function resolverCidadeAlternativaAvulso(a) {
     if (!a || typeof a !== 'object') return null;
     var chaves = Object.keys(a);
@@ -1060,10 +1113,12 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
     var localId = n[campoLocalNasc];
     var paisIsoDireto = n[campoPaisNasc];
     var cidadeGrafo = '';
+    var rotuloCidadeGrafo = '';
     var paisGrafo = '';
     var isoGrafo = '';
     var latGrafo = null;
     var lngGrafo = null;
+    var localIdEfetivo = localId ? String(localId) : null;
 
     if (localId && paisIsoDireto) {
       comConflito.push(idStr + ' (' + nomeSanto + ')');
@@ -1089,6 +1144,16 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
       isoGrafo = String(paisIsoDireto).trim().toUpperCase();
       if (isoGrafo && !mapaPaisesCfg[isoGrafo]) isosSemTabela.add(isoGrafo);
       paisGrafo = (mapaPaisesCfg[isoGrafo] && mapaPaisesCfg[isoGrafo].nome) || '';
+      var cidSeta = resolverCidadePorSetaGrafo(idStr, isoGrafo);
+      if (cidSeta) {
+        var localSeta = cidSeta.localNo;
+        paisGrafo = String(localSeta[campoPais] || '').trim() || paisGrafo;
+        cidadeGrafo = limparNomeCidadeMapa(localSeta.label, paisGrafo);
+        latGrafo = Number(localSeta[campoLat]);
+        lngGrafo = Number(localSeta[campoLng]);
+        localIdEfetivo = String(localSeta.id);
+        rotuloCidadeGrafo = cidSeta.rotulo;
+      }
     }
 
     var itemGrafo = {
@@ -1103,11 +1168,12 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
       relacoes: extrairRelacoesDoNo(n),
       urlPost: n.urlPost || null,
       cidade: cidadeGrafo,
+      rotuloCidadeGrafo: rotuloCidadeGrafo,
       pais: paisGrafo,
       iso: isoGrafo,
       lat: latGrafo,
       lng: lngGrafo,
-      localIdGrafo: localId ? String(localId) : null
+      localIdGrafo: localIdEfetivo
     };
     santosGrafo.push(itemGrafo);
     grafoPorId[idStr] = itemGrafo;
@@ -1295,13 +1361,20 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
     var festaGrafo = g ? resolverFestaDoGrafo(g, avMorte || g.dataMorteGrafo, !avFesta) : '';
     var festaFinal = avFesta || festaGrafo;
 
-    var cidadeFinal = avCidade || (g ? g.cidade : '');
+    var cidadeFinal = '';
     var rotuloCidadeFinal = '';
-    if (!cidadeFinal && a) {
-      var cidAlt = resolverCidadeAlternativaAvulso(a);
+    if (avCidade) {
+      cidadeFinal = avCidade;
+    } else if (g && g.cidade && !g.rotuloCidadeGrafo) {
+      cidadeFinal = g.cidade;
+    } else {
+      var cidAlt = a ? resolverCidadeAlternativaAvulso(a) : null;
       if (cidAlt) {
         cidadeFinal = cidAlt.cidade;
         rotuloCidadeFinal = cidAlt.rotulo;
+      } else if (g && g.cidade) {
+        cidadeFinal = g.cidade;
+        rotuloCidadeFinal = g.rotuloCidadeGrafo;
       }
     }
     var isoFinal = avIso || (g ? g.iso : '');
