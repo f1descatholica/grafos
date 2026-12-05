@@ -1543,7 +1543,7 @@ var todosSetas = [
     { from: '91', to: '7',   texto: 'Dia 23' },
     { from: '91', to: '452', texto: 'Dia 24' },
     { from: '91', to: '453', texto: 'Dia 25' },
-    { from: '91', to: '207', texto: 'Dia 26' },
+    { from: '91', to: '207', texto: 'Dia 26', ignorarMapa: true },
     { from: '91', to: '454', texto: 'Dia 26' },
     { from: '91', to: '455', texto: 'Dia 27' },
     { from: '91', to: '456', texto: 'Dia 28' },
