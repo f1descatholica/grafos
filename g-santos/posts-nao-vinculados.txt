@@ -1,7 +1,7 @@
 ============================================================
 RELATÓRIO: POSTS DO BLOG SEM VÍNCULO NO GRAFO
 ============================================================
-Gerado em: 2026-12-05 15:47:15
-Posts analisados: 557 | Vinculados: 284 | Sem vínculo: 1
+Gerado em: 2026-12-05 18:48:30
+Posts analisados: 557 | Vinculados: 285 | Sem vínculo: 1
 ------------------------------------------------------------
 - [nome não casou em 25 de dezembro (post: [ANASTASIA] | grafo/avulsos: 1267 - Anastácia de Sírmio, x_384 - Eugênia de Roma, x_385 - Jovino de Roma, x_386 - Basileu de Roma)] Santa Anastásia, Mártir - 25 de dezembro | https://f1descatholica.blogspot.com/2025/12/santa-anastasia-martir-25-de-dezembro.html

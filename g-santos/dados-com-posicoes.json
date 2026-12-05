@@ -995,7 +995,7 @@
       "ano": 92,
       "paisNasc": "IT",
       "dataMorte": "cerca de 92",
-      "urlPost": "https://f1descatholica.blogspot.com/2026/04/26-abril-ss-cleto-e-marcelino-papas-e.html",
+      "urlPost": "https://f1descatholica.blogspot.com/2025/07/s-anacleto-papa-e-martir-jo-21-si.html",
       "x": 117,
       "y": 787.5
     },
@@ -11005,7 +11005,8 @@
     {
       "from": "91",
       "to": "207",
-      "texto": "Dia 26"
+      "texto": "Dia 26",
+      "ignorarMapa": true
     },
     {
       "from": "91",
