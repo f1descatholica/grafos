@@ -815,7 +815,7 @@ function nomesSaoProvavelDuplicata(nomeA, nomeB, festasA, festasB) {
   return contemATodoB || contemBTodoA;
 }
 
-function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pastaAtual) {
+function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pastaAtual, idsMissalSet) {
   var cfg = regrasCarregadas.mapa;
   var campos = cfg.campos || {};
   var campoLocalNasc = campos.localNasc || 'localNasc';
@@ -1597,7 +1597,12 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
     });
   });
 
+  var qtdMissalMapa = 0;
+  var foraDoMissal = [];
   var santosSaida = santosComNascimento.map(function(s) {
+    var ehMissal = !!(s.temGrafo && (!idsMissalSet || idsMissalSet.has(String(s.idGrafo))));
+    if (ehMissal) qtdMissalMapa++;
+    else if (s.temGrafo) foraDoMissal.push(s.idGrafo + ' - ' + s.nome);
     return {
       id: s.id,
       nome: s.nome,
@@ -1612,6 +1617,7 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
       cidadeId: s.cidadeId || null,
       idGrafo: s.idGrafo,
       temGrafo: s.temGrafo,
+      missal: ehMissal || undefined,
       urlPost: s.urlPost || null,
       resumo: s.resumo || undefined,
       relacoes: (s.relacoes && s.relacoes.length > 0) ? s.relacoes : undefined
@@ -1627,6 +1633,7 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
 
   console.log(
     '  [MAPA "' + nomeGrafo + '"] Santos contados (com nascimento): ' + santosSaida.length +
+    ' | Missal: ' + qtdMissalMapa + ' (grafo fora: ' + foraDoMissal.length + ')' +
     ' | Sem nascimento: ' + semNascimentoFinal.length +
     ' | Soma dos países: ' + somaPaises +
     ' | Excluídos: ' + qtdExcluidosAplicados +
@@ -1634,6 +1641,9 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
     ' (substituídos: ' + qtdAvulsosSubstituidos + ', novos: ' + avulsosPuros.length + ')' +
     ' | Relatório: ' + ocorrenciasRelatorio.length + ' ocorrências (' + qtdNovasRelatorio + ' novas)'
   );
+  if (foraDoMissal.length > 0) {
+    console.log('  [MAPA MISSAL] Santos do grafo fora do índice: ' + foraDoMissal.join(', '));
+  }
   if (semNascimentoFinal.length > 0) console.warn('  [MAPA AVISO] Santos sem nascimento (' + semNascimentoFinal.length + '): ' + semNascimentoFinal.join(', '));
   if (comConflito.length > 0) console.warn('  [MAPA AVISO] Santos com localNasc e paisNasc simultâneos (usado localNasc): ' + comConflito.join(', '));
   if (locaisInexistentes.size > 0) console.warn('  [MAPA AVISO] localNasc inexistente: ' + Array.from(locaisInexistentes).join(', '));
@@ -1879,82 +1889,102 @@ function gravarRelatorioPostsNaoVinculados(estadoPosts, pastaAtual) {
   console.log('  [POSTS RELATÓRIO] Analisados: ' + estadoPosts.totalPosts + ' | Vinculados: ' + estadoPosts.qtdVinculados + ' | Sem vínculo: ' + naoVinculados.length + ' (salvo em posts-nao-vinculados.txt)');
 }
 
-async function auditarSantosFaltantesNoGrafo(todosNos, todosSetas, regrasCarregadas, pastaAtual) {
+async function carregarIndiceCalendario() {
   var urlIndice = 'https://raw.githubusercontent.com/f1descatholica/calendario-liturgico/main/indice_calendario.json';
   try {
     var resp = await fetch(urlIndice, { cache: 'no-store' });
     if (!resp.ok) {
       resp = await fetch('https://raw.githubusercontent.com/f1descatholica/calendario-liturgico/master/indice_calendario.json', { cache: 'no-store' });
     }
-    if (!resp.ok) return;
+    if (!resp.ok) return null;
     var indice = await resp.json();
-    if (!Array.isArray(indice) || indice.length === 0) return;
+    return (Array.isArray(indice) && indice.length > 0) ? indice : null;
+  } catch (e) {
+    console.warn('  [AVISO AUDITORIA] Não foi possível verificar o índice do calendário: ' + e.message);
+    return null;
+  }
+}
 
-    function normalizarChaveMD(textoData) {
-      if (!textoData) return null;
-      var partes = String(textoData).trim().split('-');
-      if (partes.length !== 2) return null;
-      var m = parseInt(partes[0], 10), d = parseInt(partes[1], 10);
-      if (isNaN(m) || isNaN(d)) return null;
-      return m + '-' + d;
-    }
+function cruzarGrafoComIndiceCalendario(todosNos, todosSetas, regrasCarregadas, indice) {
+  if (!Array.isArray(indice) || indice.length === 0) return null;
 
-    var cfgMapa = (regrasCarregadas && regrasCarregadas.mapa) || {};
-    var termosIgnoradosAuditoria = (cfgMapa.auditoriaIgnorarTitulos || [])
-      .map(normalizarSemAcentoMaiuscula)
-      .filter(Boolean);
+  function normalizarChaveMD(textoData) {
+    if (!textoData) return null;
+    var partes = String(textoData).trim().split('-');
+    if (partes.length !== 2) return null;
+    var m = parseInt(partes[0], 10), d = parseInt(partes[1], 10);
+    if (isNaN(m) || isNaN(d)) return null;
+    return m + '-' + d;
+  }
 
-    var datasGrafo = mapearDatasLiturgicasDoGrafo(todosNos, todosSetas, regrasCarregadas, { incluirIgnoradas: true });
-    var santosPorChaveMD = agruparSantosPorChaveMD(datasGrafo);
+  var cfgMapa = (regrasCarregadas && regrasCarregadas.mapa) || {};
+  var termosIgnoradosAuditoria = (cfgMapa.auditoriaIgnorarTitulos || [])
+    .map(normalizarSemAcentoMaiuscula)
+    .filter(Boolean);
 
-    var nosPorId = {};
-    (todosNos || []).forEach(function(n) { nosPorId[String(n.id)] = n; });
+  var datasGrafo = mapearDatasLiturgicasDoGrafo(todosNos, todosSetas, regrasCarregadas, { incluirIgnoradas: true });
+  var santosPorChaveMD = agruparSantosPorChaveMD(datasGrafo);
 
-    var faltantes = [];
-    indice.forEach(function(item) {
-      var chaveIndice = normalizarChaveMD(item.data);
-      var tituloIndice = String(item.t || '').trim();
-      if (!chaveIndice || !tituloIndice) return;
-      var tituloNorm = normalizarSemAcentoMaiuscula(tituloIndice);
-      if (termosIgnoradosAuditoria.some(function(termo) { return tituloNorm.indexOf(termo) !== -1; })) return;
+  var nosPorId = {};
+  (todosNos || []).forEach(function(n) { nosPorId[String(n.id)] = n; });
 
-      var idsNaData = santosPorChaveMD[chaveIndice] || [];
-      var toksIndice = extrairTokensIdentidadeSanto(tituloIndice);
-      if (toksIndice.length === 0) return;
+  var faltantes = [];
+  var idsPresentesNoIndice = new Set();
 
-      var encontrado = idsNaData.some(function(idSanto) {
-        var noSanto = nosPorId[idSanto];
-        if (!noSanto) return false;
-        var toksSanto = extrairTokensIdentidadeSanto(noSanto.label);
-        return santosNomesCompativeis(toksSanto, toksIndice);
-      });
+  indice.forEach(function(item) {
+    var chaveIndice = normalizarChaveMD(item.data);
+    var tituloIndice = String(item.t || '').trim();
+    if (!chaveIndice || !tituloIndice) return;
+    var tituloNorm = normalizarSemAcentoMaiuscula(tituloIndice);
+    if (termosIgnoradosAuditoria.some(function(termo) { return tituloNorm.indexOf(termo) !== -1; })) return;
 
-      if (!encontrado) {
-        faltantes.push('- ' + item.data + ': ' + tituloIndice);
+    var idsNaData = santosPorChaveMD[chaveIndice] || [];
+    var toksIndice = extrairTokensIdentidadeSanto(tituloIndice);
+    if (toksIndice.length === 0) return;
+
+    var casados = [];
+    idsNaData.forEach(function(idSanto) {
+      var noSanto = nosPorId[idSanto];
+      if (!noSanto) return;
+      var toksSanto = extrairTokensIdentidadeSanto(noSanto.label);
+      if (santosNomesCompativeis(toksSanto, toksIndice)) {
+        casados.push(idSanto);
+        idsPresentesNoIndice.add(String(idSanto));
       }
     });
 
-    var caminhoRel = path.join(pastaAtual, 'santos-faltantes.txt');
-    var conteudo = '';
-    if (faltantes.length === 0) {
-      conteudo = 'Parabéns! 100% dos santos do calendário litúrgico (' + indice.length + ') estão presentes no grafo.\n';
-    } else {
-      conteudo = [
-        '============================================================',
-        'AUDITORIA: SANTOS DO CALENDÁRIO AUSENTES NO GRAFO',
-        '============================================================',
-        'Total no Calendário: ' + indice.length + ' | Faltantes no Grafo: ' + faltantes.length,
-        '------------------------------------------------------------',
-        faltantes.join('\n'),
-        '============================================================'
-      ].join('\n') + '\n';
+    if (casados.length === 0) {
+      faltantes.push('- ' + item.data + ': ' + tituloIndice);
     }
+  });
 
-    fs.writeFileSync(caminhoRel, conteudo, 'utf8');
-    console.log('  [CHECKLIST GRAFO] Calendário: ' + indice.length + ' | Faltantes no Grafo: ' + faltantes.length + ' (salvo em santos-faltantes.txt)');
-  } catch (e) {
-    console.warn('  [AVISO AUDITORIA] Não foi possível verificar o índice do calendário: ' + e.message);
+  return {
+    totalIndice: indice.length,
+    faltantes: faltantes,
+    idsPresentesNoIndice: idsPresentesNoIndice
+  };
+}
+
+function gravarAuditoriaCalendario(resultado, pastaAtual) {
+  if (!resultado || !pastaAtual) return;
+  var caminhoRel = path.join(pastaAtual, 'santos-faltantes.txt');
+  var conteudo = '';
+  if (resultado.faltantes.length === 0) {
+    conteudo = 'Parabéns! 100% dos santos do calendário litúrgico (' + resultado.totalIndice + ') estão presentes no grafo.\n';
+  } else {
+    conteudo = [
+      '============================================================',
+      'AUDITORIA: SANTOS DO CALENDÁRIO AUSENTES NO GRAFO',
+      '============================================================',
+      'Total no Calendário: ' + resultado.totalIndice + ' | Faltantes no Grafo: ' + resultado.faltantes.length,
+      '------------------------------------------------------------',
+      resultado.faltantes.join('\n'),
+      '============================================================'
+    ].join('\n') + '\n';
   }
+
+  fs.writeFileSync(caminhoRel, conteudo, 'utf8');
+  console.log('  [CHECKLIST GRAFO] Calendário: ' + resultado.totalIndice + ' | Faltantes no Grafo: ' + resultado.faltantes.length + ' (salvo em santos-faltantes.txt)');
 }
 
 async function main() {
@@ -1965,7 +1995,7 @@ async function main() {
     return;
   }
 
-  var sucesso = 0, falhas = 0, postsDoBlog = null;
+  var sucesso = 0, falhas = 0, postsDoBlog = null, indiceCalendario = undefined;
 
   for (var i = 0; i < nomesDosGrafos.length; i++) {
     var nomeGrafo = nomesDosGrafos[i];
@@ -1990,6 +2020,7 @@ async function main() {
       var estadoPosts = null;
       if (regrasCarregadas && regrasCarregadas.mapa) {
         if (postsDoBlog === null) postsDoBlog = await carregarPostsDoBlog();
+        if (indiceCalendario === undefined) indiceCalendario = await carregarIndiceCalendario();
         estadoPosts = vincularPostsAosSantos(dados.todosNos, regrasCarregadas, dados.todosSetas, postsDoBlog);
       }
 
@@ -2009,13 +2040,21 @@ async function main() {
 
       if (regrasCarregadas && regrasCarregadas.mapa) {
         var arquivoSaidaMapa = path.join(pastaAtual, 'dados-mapa.json');
-        var dadosMapa = gerarDadosDoMapa(dados.todosNos, dados.todosSetas, regrasCarregadas, nomeGrafo, pastaAtual);
+        var resultadoCalendario = cruzarGrafoComIndiceCalendario(dados.todosNos, dados.todosSetas, regrasCarregadas, indiceCalendario);
+        var dadosMapa = gerarDadosDoMapa(
+          dados.todosNos,
+          dados.todosSetas,
+          regrasCarregadas,
+          nomeGrafo,
+          pastaAtual,
+          resultadoCalendario ? resultadoCalendario.idsPresentesNoIndice : null
+        );
         if (estadoPosts) {
           vincularPostsAosAvulsosDoMapa(dadosMapa.santos, estadoPosts);
           gravarRelatorioPostsNaoVinculados(estadoPosts, pastaAtual);
         }
         fs.writeFileSync(arquivoSaidaMapa, JSON.stringify(dadosMapa, null, 2), 'utf8');
-        await auditarSantosFaltantesNoGrafo(dados.todosNos, dados.todosSetas, regrasCarregadas, pastaAtual);
+        gravarAuditoriaCalendario(resultadoCalendario, pastaAtual);
       }
 
       sucesso++;
