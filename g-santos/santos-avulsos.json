@@ -6888,6 +6888,20 @@
   "lng": 1.2611,
   "data_morte": "cerca de 620",
   "resumo": "Eremita da região do Limousin na França merovíngia que se retirou para as colinas solitárias próximas ao monte Blond. Consagrado à oração contínua, ao jejum e ao acolhimento caridoso dos viajantes, deu nome à localidade de Saint-Vaulry onde foi venerado."
+},
+{
+  "id": "x_534",
+  "nome": "Pio de Pietrelcina",
+  "atributo_liturgico": "Presbítero e Confessor",
+  "canonizacao": "Papa João Paulo II",
+  "dia_festa_liturgica": "23 de setembro",
+  "cidade_nascimento": "Pietrelcina",
+  "pais_nascimento": "Itália",
+  "iso": "IT",
+  "lat": 41.1994,
+  "lng": 14.8453,
+  "data_morte": "23 de setembro de 1968",
+  "resumo": "Frade capuchinho que marcou a espiritualidade contemporânea na Itália pelos estigmas da Paixão carregados durante cinquenta anos. Em San Giovanni Rotondo, dedicou horas incontáveis ao confessionário, fundou os Grupos de Oração e construiu um grande hospital de referência para os enfermos."
 }
   ]
 }
