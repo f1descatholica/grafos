@@ -191,6 +191,7 @@ var regrasDoGrafo = {
 	  CA: { nome: 'Canadá', lat: 56.1304, lng: -106.3468 },
       IS: { nome: 'Islândia', lat: 64.9631, lng: -19.0208 },
       BG: { nome: 'Bulgária', lat: 42.7339, lng: 25.4858 },
+	  US: { nome: 'Estados Unidos', lat: 39.8283, lng: -98.5795 },
 	  CN: { nome: 'China', lat: 35.8617, lng: 104.1954 }
     }
   }
