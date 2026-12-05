@@ -1,17 +1,15 @@
 data/hora | tipo | santo | campo | valor_grafo | valor_ficou
-2026-12-05 18:48:30 | provável duplicata nos avulsos | x_343 - Pedro Truong Van Duong [18 de dezembro] | nome | x_358 - Pedro Truong Van Thi [21 de dezembro] | x_343 - Pedro Truong Van Duong [18 de dezembro]
-2026-12-05 18:48:30 | provável duplicata | x_347 - Francisco Xavier Hà Trong Mâu [19 de dezembro] | nome | 15 - Francisco Xavier | x_347 - Francisco Xavier Hà Trong Mâu
-2026-12-05 18:48:30 | coordenada divergente | x_193 - Cromácio de Aquileia | lat/lng | 45.7686,13.3703 | 45.7697,13.3708 (mantida primeira do avulso)
-2026-12-05 18:48:30 | coordenada divergente | x_201 - Apro de Vienne | lat/lng | 45.525,4.8744 | 45.5256,4.8743 (mantida primeira do avulso)
-2026-12-05 18:48:30 | coordenada divergente | x_322 - Cristóvão de Collesano | lat/lng | 37.9167,13.9367 | 37.9183,13.9372 (mantida primeira do avulso)
-2026-12-05 18:48:30 | coordenada divergente | x_354 - Filogónio de Antioquia | lat/lng | 36.2021,36.1606 | 36.2021,36.1604 (mantida primeira do avulso)
-2026-12-05 18:48:30 | coordenada divergente | x_371 - Irmina de Oeren | lat/lng | 49.7596,6.6439 | 49.7499,6.6371 (mantida primeira do avulso)
-2026-12-05 18:48:30 | coordenada divergente do grafo | Sebaste (TR) | lat/lng | 39.7505,37.015 | 39.7477,37.0179
-2026-12-05 18:48:30 | coordenada divergente do grafo | Aquileia (IT) | lat/lng | 45.7697,13.3708 | 45.7686,13.3703
-2026-12-05 18:48:30 | coordenada divergente do grafo | Cartago (TN) | lat/lng | 36.8531,10.3231 | 36.8528,10.3233
-2026-12-05 18:48:30 | coordenada divergente do grafo | Arianzo (TR) | lat/lng | 38.2833,34.3333 | 38.2764,34.3742
-2026-12-05 18:48:30 | coordenada divergente do grafo | Barcelona (ES) | lat/lng | 41.3879,2.1699 | 41.3851,2.1734
-2026-12-05 18:48:30 | coordenada divergente do grafo | Aosta (IT) | lat/lng | 45.7372,7.3172 | 45.7349,7.3131
-2026-12-05 18:48:30 | coordenada divergente do grafo | Todi (IT) | lat/lng | 42.7822,12.4069 | 42.7825,12.4069
-2026-12-05 18:48:30 | coordenada divergente do grafo | Autun (FR) | lat/lng | 46.9511,4.2994 | 46.9511,4.2986
-2026-12-05 18:48:30 | coordenada divergente do grafo | Sahagún (ES) | lat/lng | 42.3711,-5.0294 | 42.3714,-5.0294
+2026-12-05 18:49:29 | coordenada divergente | x_193 - Cromácio de Aquileia | lat/lng | 45.7686,13.3703 | 45.7697,13.3708 (mantida primeira do avulso)
+2026-12-05 18:49:29 | coordenada divergente | x_201 - Apro de Vienne | lat/lng | 45.525,4.8744 | 45.5256,4.8743 (mantida primeira do avulso)
+2026-12-05 18:49:29 | coordenada divergente | x_322 - Cristóvão de Collesano | lat/lng | 37.9167,13.9367 | 37.9183,13.9372 (mantida primeira do avulso)
+2026-12-05 18:49:29 | coordenada divergente | x_354 - Filogónio de Antioquia | lat/lng | 36.2021,36.1606 | 36.2021,36.1604 (mantida primeira do avulso)
+2026-12-05 18:49:29 | coordenada divergente | x_371 - Irmina de Oeren | lat/lng | 49.7596,6.6439 | 49.7499,6.6371 (mantida primeira do avulso)
+2026-12-05 18:49:29 | coordenada divergente do grafo | Sebaste (TR) | lat/lng | 39.7505,37.015 | 39.7477,37.0179
+2026-12-05 18:49:29 | coordenada divergente do grafo | Aquileia (IT) | lat/lng | 45.7697,13.3708 | 45.7686,13.3703
+2026-12-05 18:49:29 | coordenada divergente do grafo | Cartago (TN) | lat/lng | 36.8531,10.3231 | 36.8528,10.3233
+2026-12-05 18:49:29 | coordenada divergente do grafo | Arianzo (TR) | lat/lng | 38.2833,34.3333 | 38.2764,34.3742
+2026-12-05 18:49:29 | coordenada divergente do grafo | Barcelona (ES) | lat/lng | 41.3879,2.1699 | 41.3851,2.1734
+2026-12-05 18:49:29 | coordenada divergente do grafo | Aosta (IT) | lat/lng | 45.7372,7.3172 | 45.7349,7.3131
+2026-12-05 18:49:29 | coordenada divergente do grafo | Todi (IT) | lat/lng | 42.7822,12.4069 | 42.7825,12.4069
+2026-12-05 18:49:29 | coordenada divergente do grafo | Autun (FR) | lat/lng | 46.9511,4.2994 | 46.9511,4.2986
+2026-12-05 18:49:29 | coordenada divergente do grafo | Sahagún (ES) | lat/lng | 42.3711,-5.0294 | 42.3714,-5.0294
