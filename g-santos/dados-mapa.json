@@ -14948,6 +14948,22 @@
       "temGrafo": false,
       "urlPost": null,
       "resumo": "Eremita da região do Limousin na França merovíngia que se retirou para as colinas solitárias próximas ao monte Blond. Consagrado à oração contínua, ao jejum e ao acolhimento caridoso dos viajantes, deu nome à localidade de Saint-Vaulry onde foi venerado."
+    },
+    {
+      "id": "x_534",
+      "nome": "Pio de Pietrelcina",
+      "atributoLiturgico": "Presbítero e Confessor",
+      "diaFesta": "23 de setembro",
+      "cidade": "Pietrelcina",
+      "pais": "Itália",
+      "iso": "IT",
+      "dataMorte": "23 de setembro de 1968",
+      "canonizacao": "Papa João Paulo II",
+      "cidadeId": "cid_pietrelcina_IT",
+      "idGrafo": null,
+      "temGrafo": false,
+      "urlPost": null,
+      "resumo": "Frade capuchinho que marcou a espiritualidade contemporânea na Itália pelos estigmas da Paixão carregados durante cinquenta anos. Em San Giovanni Rotondo, dedicou horas incontáveis ao confessionário, fundou os Grupos de Oração e construiu um grande hospital de referência para os enfermos."
     }
   ],
   "cidades": [
@@ -19500,6 +19516,16 @@
       "lng": 1.2611,
       "qtd": 1,
       "qtdGrafo": 0
+    },
+    {
+      "id": "cid_pietrelcina_IT",
+      "nome": "Pietrelcina",
+      "pais": "Itália",
+      "iso": "IT",
+      "lat": 41.1994,
+      "lng": 14.8453,
+      "qtd": 1,
+      "qtdGrafo": 0
     }
   ],
   "paises": [
@@ -19508,7 +19534,7 @@
       "nome": "Itália",
       "lat": 41.8719,
       "lng": 12.5674,
-      "qtd": 289,
+      "qtd": 290,
       "qtdGrafo": 173
     },
     {
