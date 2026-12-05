@@ -3568,7 +3568,7 @@
       "ano": 532,
       "localNasc": "1127",
       "dataMorte": "5 de dezembro de 532",
-      "urlPost": "https://f1descatholica.blogspot.com/2025/12/05-dez-s-sabas-abade.html",
+      "urlPost": "https://f1descatholica.blogspot.com/2026/12/05-dez-s-sabas-abade.html",
       "x": -2116,
       "y": 2812.5
     },
@@ -16938,6 +16938,44 @@
         "cidade_morte": "Cidade da morte",
         "cidade_referencia": "Cidade de referência"
       },
+      "regrasCidadeSeta": [
+        {
+          "termos": [
+            "MARTIRIZAD"
+          ],
+          "rotulo": "Cidade do martírio"
+        },
+        {
+          "termos": [
+            "MORREU",
+            "MORRERAM"
+          ],
+          "rotulo": "Cidade da morte"
+        },
+        {
+          "termos": [
+            "BISPO",
+            "ARCEBISPO",
+            "PATRIARCA",
+            "PAPA",
+            "ATUOU",
+            "ATUO",
+            "ABADE",
+            "ABADESSA",
+            "EREMITA",
+            "VIVEU",
+            "VIVERAM",
+            "FUNDOU",
+            "MISSIONARI",
+            "PREGOU"
+          ],
+          "rotulo": "Cidade de atuação"
+        }
+      ],
+      "categoriasLocalIgnoradasSeta": [
+        "santuario"
+      ],
+      "rotuloCidadeSetaPadrao": "Cidade de referência",
       "paises": {
         "IT": {
           "nome": "Itália",
