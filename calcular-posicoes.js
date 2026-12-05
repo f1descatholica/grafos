@@ -681,6 +681,8 @@ function normalizarTokenFoneticoSanto(tok) {
     .replace(/TH/g, 'T')
     .replace(/W/g, 'V')
     .replace(/Y/g, 'I')
+    .replace(/C(?=[EI])/g, 'S')
+    .replace(/Z/g, 'S')
     .replace(/([A-Z])\1+/g, '$1');
   if (t.length >= 5) t = t.replace(/(AO|ON)$/, 'O');
   return t;
@@ -793,6 +795,12 @@ function nomesSaoProvavelDuplicata(nomeA, nomeB, festasA, festasB) {
   var sigB = tokB.filter(function(t) { return t !== 'SANTO' && !TITULOS_LITURGICOS_DESCARTE[t]; });
   if (sigA.length === 0 || sigB.length === 0) return false;
 
+  if (sigA.join(' ') === sigB.join(' ')) return true;
+
+  if (festasA && festasB && festasA.length > 0 && festasB.length > 0 && !mesmaDataFesta(festasA, festasB)) {
+    return false;
+  }
+
   if (Math.min(sigA.length, sigB.length) < 2) {
     if (!mesmaDataFesta(festasA, festasB)) return false;
     var menor = sigA.length === 1 ? sigA[0] : sigB[0];
@@ -800,18 +808,11 @@ function nomesSaoProvavelDuplicata(nomeA, nomeB, festasA, festasB) {
     return maior.indexOf(menor) !== -1;
   }
 
-  if (sigA.join(' ') === sigB.join(' ')) return true;
-
   var setA = new Set(sigA);
   var setB = new Set(sigB);
   var contemATodoB = sigB.every(function(t) { return setA.has(t); });
   var contemBTodoA = sigA.every(function(t) { return setB.has(t); });
-  if (contemATodoB || contemBTodoA) return true;
-
-  var comuns = 0;
-  setA.forEach(function(t) { if (setB.has(t)) comuns++; });
-  var maxLen = Math.max(sigA.length, sigB.length);
-  return (comuns / maxLen) >= 0.75;
+  return contemATodoB || contemBTodoA;
 }
 
 function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pastaAtual) {
