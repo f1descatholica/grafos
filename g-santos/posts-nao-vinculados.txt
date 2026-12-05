@@ -1,7 +1,7 @@
 ============================================================
 RELATÓRIO: POSTS DO BLOG SEM VÍNCULO NO GRAFO
 ============================================================
-Gerado em: 2026-12-05 19:12:44
+Gerado em: 2026-12-05 19:13:48
 Posts analisados: 557 | Vinculados: 286 | Sem vínculo: 0
 ------------------------------------------------------------
 Todos os posts analisados foram vinculados com sucesso.
