@@ -74,6 +74,73 @@ var regrasDoGrafo = {
       cidade_morte: 'Cidade da morte',
       cidade_referencia: 'Cidade de referência'
     },
+    regrasCidadeSeta: [
+      { termos: ['MARTIRIZAD'], rotulo: 'Cidade do martírio' },
+      { termos: ['MORREU', 'MORRERAM'], rotulo: 'Cidade da morte' },
+      { termos: ['BISPO', 'ARCEBISPO', 'PATRIARCA', 'PAPA', 'ATUOU', 'ATUO', 'ABADE', 'ABADESSA', 'EREMITA', 'VIVEU', 'VIVERAM', 'FUNDOU', 'MISSIONARI', 'PREGOU'], rotulo: 'Cidade de atuação' }
+    ],
+    categoriasLocalIgnoradasSeta: ['santuario'],
+    rotuloCidadeSetaPadrao: 'Cidade de referência',rotulosCidade: {
+      cidade_martirio: 'Cidade do martírio',
+      cidade_atuacao: 'Cidade de atuação',
+      cidade_morte: 'Cidade da morte',
+      cidade_referencia: 'Cidade de referência'
+    },
+    regrasCidadeSeta: [
+      { termos: ['MARTIRIZAD'], rotulo: 'Cidade do martírio' },
+      { termos: ['MORREU', 'MORRERAM'], rotulo: 'Cidade da morte' },
+      { termos: ['BISPO', 'ARCEBISPO', 'PATRIARCA', 'PAPA', 'ATUOU', 'ATUO', 'ABADE', 'ABADESSA', 'EREMITA', 'VIVEU', 'VIVERAM', 'FUNDOU', 'MISSIONARI', 'PREGOU'], rotulo: 'Cidade de atuação' }
+    ],
+    categoriasLocalIgnoradasSeta: ['santuario'],
+    rotuloCidadeSetaPadrao: 'Cidade de referência',rotulosCidade: {
+      cidade_martirio: 'Cidade do martírio',
+      cidade_atuacao: 'Cidade de atuação',
+      cidade_morte: 'Cidade da morte',
+      cidade_referencia: 'Cidade de referência'
+    },
+    regrasCidadeSeta: [
+      { termos: ['MARTIRIZAD'], rotulo: 'Cidade do martírio' },
+      { termos: ['MORREU', 'MORRERAM'], rotulo: 'Cidade da morte' },
+      { termos: ['BISPO', 'ARCEBISPO', 'PATRIARCA', 'PAPA', 'ATUOU', 'ATUO', 'ABADE', 'ABADESSA', 'EREMITA', 'VIVEU', 'VIVERAM', 'FUNDOU', 'MISSIONARI', 'PREGOU'], rotulo: 'Cidade de atuação' }
+    ],
+    categoriasLocalIgnoradasSeta: ['santuario'],
+    rotuloCidadeSetaPadrao: 'Cidade de referência',rotulosCidade: {
+      cidade_martirio: 'Cidade do martírio',
+      cidade_atuacao: 'Cidade de atuação',
+      cidade_morte: 'Cidade da morte',
+      cidade_referencia: 'Cidade de referência'
+    },
+    regrasCidadeSeta: [
+      { termos: ['MARTIRIZAD'], rotulo: 'Cidade do martírio' },
+      { termos: ['MORREU', 'MORRERAM'], rotulo: 'Cidade da morte' },
+      { termos: ['BISPO', 'ARCEBISPO', 'PATRIARCA', 'PAPA', 'ATUOU', 'ATUO', 'ABADE', 'ABADESSA', 'EREMITA', 'VIVEU', 'VIVERAM', 'FUNDOU', 'MISSIONARI', 'PREGOU'], rotulo: 'Cidade de atuação' }
+    ],
+    categoriasLocalIgnoradasSeta: ['santuario'],
+    rotuloCidadeSetaPadrao: 'Cidade de referência',rotulosCidade: {
+      cidade_martirio: 'Cidade do martírio',
+      cidade_atuacao: 'Cidade de atuação',
+      cidade_morte: 'Cidade da morte',
+      cidade_referencia: 'Cidade de referência'
+    },
+    regrasCidadeSeta: [
+      { termos: ['MARTIRIZAD'], rotulo: 'Cidade do martírio' },
+      { termos: ['MORREU', 'MORRERAM'], rotulo: 'Cidade da morte' },
+      { termos: ['BISPO', 'ARCEBISPO', 'PATRIARCA', 'PAPA', 'ATUOU', 'ATUO', 'ABADE', 'ABADESSA', 'EREMITA', 'VIVEU', 'VIVERAM', 'FUNDOU', 'MISSIONARI', 'PREGOU'], rotulo: 'Cidade de atuação' }
+    ],
+    categoriasLocalIgnoradasSeta: ['santuario'],
+    rotuloCidadeSetaPadrao: 'Cidade de referência',rotulosCidade: {
+      cidade_martirio: 'Cidade do martírio',
+      cidade_atuacao: 'Cidade de atuação',
+      cidade_morte: 'Cidade da morte',
+      cidade_referencia: 'Cidade de referência'
+    },
+    regrasCidadeSeta: [
+      { termos: ['MARTIRIZAD'], rotulo: 'Cidade do martírio' },
+      { termos: ['MORREU', 'MORRERAM'], rotulo: 'Cidade da morte' },
+      { termos: ['BISPO', 'ARCEBISPO', 'PATRIARCA', 'PAPA', 'ATUOU', 'ATUO', 'ABADE', 'ABADESSA', 'EREMITA', 'VIVEU', 'VIVERAM', 'FUNDOU', 'MISSIONARI', 'PREGOU'], rotulo: 'Cidade de atuação' }
+    ],
+    categoriasLocalIgnoradasSeta: ['santuario'],
+    rotuloCidadeSetaPadrao: 'Cidade de referência',
     paises: {
       IT: { nome: 'Itália', lat: 41.8719, lng: 12.5674 },
       ES: { nome: 'Espanha', lat: 40.4637, lng: -3.7492 },
