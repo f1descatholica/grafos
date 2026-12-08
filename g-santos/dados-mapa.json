@@ -23558,6 +23558,30 @@
       "lng": 20.1683,
       "qtd": 1,
       "qtdGrafo": 0
+    },
+    {
+      "iso": "RO",
+      "nome": "Romênia",
+      "lat": 45.9432,
+      "lng": 24.9668,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "iso": "NO",
+      "nome": "Noruega",
+      "lat": 60.472,
+      "lng": 8.4689,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "iso": "IQ",
+      "nome": "Iraque",
+      "lat": 33.2232,
+      "lng": 43.6793,
+      "qtd": 1,
+      "qtdGrafo": 0
     }
   ]
 }
