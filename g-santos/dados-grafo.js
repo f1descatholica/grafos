@@ -194,7 +194,10 @@ var regrasDoGrafo = {
 	  US: { nome: 'Estados Unidos', lat: 39.8283, lng: -98.5795 },
 	  AL: { nome: 'Albânia', lat: 41.1533, lng: 20.1683 },
 	  RS: { nome: 'Sérvia', lat: 44.0165, lng: 21.0059 },
-	  CN: { nome: 'China', lat: 35.8617, lng: 104.1954 }
+	  CN: { nome: 'China', lat: 35.8617, lng: 104.1954 },
+	  RO: { nome: 'Romênia', lat: 45.9432, lng: 24.9668 },
+      NO: { nome: 'Noruega', lat: 60.472, lng: 8.4689 },
+      IQ: { nome: 'Iraque', lat: 33.2232, lng: 43.6793 }
     }
   }
 };
