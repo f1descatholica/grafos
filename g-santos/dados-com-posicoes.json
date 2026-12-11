@@ -2508,7 +2508,7 @@
       "ano": 384,
       "paisNasc": "ES",
       "dataMorte": "11 de dezembro de 384",
-      "urlPost": "https://f1descatholica.blogspot.com/2024/12/liturgia-diaria-11-dez-s-damaso-i-papa.html",
+      "urlPost": "https://f1descatholica.blogspot.com/2026/12/11-dez-s-damaso-i-papa-e-confessor.html",
       "x": -152,
       "y": 2512.5
     },
@@ -17254,6 +17254,11 @@
           "nome": "Noruega",
           "lat": 60.472,
           "lng": 8.4689
+        },
+        "KP": {
+          "nome": "Coreia do Norte",
+          "lat": 40.3399,
+          "lng": 127.5101
         },
         "IQ": {
           "nome": "Iraque",
