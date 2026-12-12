@@ -198,6 +198,7 @@ var regrasDoGrafo = {
 	  RO: { nome: 'Romênia', lat: 45.9432, lng: 24.9668 },
       NO: { nome: 'Noruega', lat: 60.472, lng: 8.4689 },
 	  KP: { nome: 'Coreia do Norte', lat: 40.3399, lng: 127.5101 },
+      LU: { nome: 'Luxemburgo', lat: 49.8153, lng: 6.1296 },
       IQ: { nome: 'Iraque', lat: 33.2232, lng: 43.6793 }
     }
   }
