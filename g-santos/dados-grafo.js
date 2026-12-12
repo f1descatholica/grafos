@@ -209,6 +209,8 @@ var todosNos = [
     // ==========================================
     // diversos
 	
+	{ id: '1268', level: 3, label: 'Inocêncio I', grupo: 'pessoa', ano: 417, localNasc: '1269', dataMorte: '12 de março de 417' },
+	{ id: '1269', level: 8, categoria: 'atuacao', label: 'Albano Laziale (Itália)', grupo: 'localizacao', pais: 'Itália', iso: 'IT', lat: 41.7286, lng: 12.6589 },
 
 { id: '1267', level: 3, label: 'Anastácia de Sírmio', grupo: 'pessoa', ano: 304, localNasc: '26', dataMorte: 'cerca de 304' },
 { id: '1257', level: 3, label: 'Vital de Bolonha', grupo: 'pessoa', ano: 304, localNasc: '144', dataMorte: 'cerca de 304' },
@@ -2894,7 +2896,11 @@ var todosSetas = [
 
 { from: '50', to: '1267', texto: 'é' },
 { from: '99', to: '1267', texto: 'Dia 25' },
-{ from: '1267', to: '26', texto: 'nasceu em' }
+{ from: '1267', to: '26', texto: 'nasceu em' },
+
+{ from: '56', to: '1268', texto: 'é' },
+{ from: '94', to: '1268', texto: 'Dia 28' },
+{ from: '1268', to: '1269', texto: 'nasceu em' }
 
 ];
 
