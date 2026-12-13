@@ -33235,6 +33235,14 @@
       "qtdGrafo": 0
     },
     {
+      "iso": "JP",
+      "nome": "Japão",
+      "lat": 36.2048,
+      "lng": 138.2529,
+      "qtd": 20,
+      "qtdGrafo": 0
+    },
+    {
       "iso": "KP",
       "nome": "Coreia do Norte",
       "lat": 40.3399,
