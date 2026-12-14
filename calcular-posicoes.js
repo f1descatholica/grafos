@@ -1,4 +1,5 @@
 
+
 // ============================================================
 // calcular-posicoes.js github
 // ============================================================
@@ -627,6 +628,19 @@ function ehNumeroCoordValido(v) {
   if (v === undefined || v === null || v === '') return false;
   var n = Number(v);
   return typeof n === 'number' && !isNaN(n) && isFinite(n);
+}
+
+var TOLERANCIA_DIVERGENCIA_COORD_KM = 10;
+
+function distanciaKmCoords(lat1, lng1, lat2, lng2) {
+  if (lat1 === lat2 && lng1 === lng2) return 0;
+  var rad = Math.PI / 180;
+  var dLat = (lat2 - lat1) * rad;
+  var dLng = (lng2 - lng1) * rad;
+  var a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+    Math.cos(lat1 * rad) * Math.cos(lat2 * rad) *
+    Math.sin(dLng / 2) * Math.sin(dLng / 2);
+  return 6371 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
 }
 
 function normalizarTokensNomeSanto(nome) {
@@ -1502,14 +1516,17 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
       if (cid.latAvulso === null) {
         cid.latAvulso = s._lat;
         cid.lngAvulso = s._lng;
-      } else if (cid.latAvulso !== s._lat || cid.lngAvulso !== s._lng) {
-        registrarOcorrencia(
-          'coordenada divergente',
-          s._rotuloRel,
-          'lat/lng',
-          cid.latAvulso + ',' + cid.lngAvulso,
-          s._lat + ',' + s._lng + ' (mantida primeira do avulso)'
-        );
+      } else {
+        var distAvKm = distanciaKmCoords(cid.latAvulso, cid.lngAvulso, s._lat, s._lng);
+        if (distAvKm > TOLERANCIA_DIVERGENCIA_COORD_KM) {
+          registrarOcorrencia(
+            'coordenada divergente',
+            s._rotuloRel,
+            'lat/lng',
+            cid.latAvulso + ',' + cid.lngAvulso,
+            s._lat + ',' + s._lng + ' (~' + Math.round(distAvKm) + ' km; mantida primeira do avulso)'
+          );
+        }
       }
     } else if (ehNumeroCoordValido(s._lat) && ehNumeroCoordValido(s._lng)) {
       if (cid.latGrafo === null) {
@@ -1530,15 +1547,17 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
       cid.lngGrafo = coordGrafoPorCidadeIso[chaveCid].lng;
     }
 
-    if (cid.latAvulso !== null && cid.latGrafo !== null &&
-        (cid.latAvulso !== cid.latGrafo || cid.lngAvulso !== cid.lngGrafo)) {
-      registrarOcorrencia(
-        'coordenada divergente do grafo',
-        cid.nome + ' (' + cid.iso + ')',
-        'lat/lng',
-        cid.latGrafo + ',' + cid.lngGrafo,
-        cid.latAvulso + ',' + cid.lngAvulso
-      );
+    if (cid.latAvulso !== null && cid.latGrafo !== null) {
+      var distGrafoKm = distanciaKmCoords(cid.latAvulso, cid.lngAvulso, cid.latGrafo, cid.lngGrafo);
+      if (distGrafoKm > TOLERANCIA_DIVERGENCIA_COORD_KM) {
+        registrarOcorrencia(
+          'coordenada divergente do grafo',
+          cid.nome + ' (' + cid.iso + ')',
+          'lat/lng',
+          cid.latGrafo + ',' + cid.lngGrafo,
+          cid.latAvulso + ',' + cid.lngAvulso + ' (~' + Math.round(distGrafoKm) + ' km)'
+        );
+      }
     }
 
     var latFinalCid = (cid.latAvulso !== null) ? cid.latAvulso : cid.latGrafo;
