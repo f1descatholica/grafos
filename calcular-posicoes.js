@@ -631,7 +631,7 @@ function ehNumeroCoordValido(v) {
 
 function normalizarTokensNomeSanto(nome) {
   var limpo = normalizarSemAcentoMaiuscula(nome)
-    .replace(/[.,\/\-()]/g, ' ')
+    .replace(/[.,\/\-()'’]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
   if (!limpo) return [];
@@ -693,7 +693,7 @@ function santosNomesCompativeis(toksA, toksB) {
   var normA = toksA.map(normalizarTokenFoneticoSanto);
   var normB = toksB.map(normalizarTokenFoneticoSanto);
   var romA = extrairRomanos(normA), romB = extrairRomanos(normB);
-  if (romA.length > 0 && romB.length > 0 && romA.join(',') !== romB.join(',')) return false;
+  if (romA.length > 0 && romB.length > 0 && !romA.some(function(r) { return romB.indexOf(r) !== -1; })) return false;
   return normA.some(function(t) { return normB.indexOf(t) !== -1; });
 }
 
@@ -1935,8 +1935,19 @@ function cruzarGrafoComIndiceCalendario(todosNos, todosSetas, regrasCarregadas, 
     var chaveIndice = normalizarChaveMD(item.data);
     var tituloIndice = String(item.t || '').trim();
     if (!chaveIndice || !tituloIndice) return;
-    var tituloNorm = normalizarSemAcentoMaiuscula(tituloIndice);
-    if (termosIgnoradosAuditoria.some(function(termo) { return tituloNorm.indexOf(termo) !== -1; })) return;
+    var tituloSemOitavaPar = normalizarSemAcentoMaiuscula(tituloIndice)
+      .replace(/\(\s*COM\s+OITAVA[^)]*\)/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    var tituloLimpo = tituloSemOitavaPar.replace(/[.,]/g, ' ').replace(/\s+/g, ' ').trim();
+    var temSantoPessoal = RE_INICIO_SANTO_PESSOAL.test(tituloLimpo);
+    var ignorarItem = termosIgnoradosAuditoria.some(function(termo) {
+      if (tituloSemOitavaPar.indexOf(termo) === -1) return false;
+      var ehTermoMariano = termo.indexOf('MARIA') !== -1 || termo.indexOf('SENHORA') !== -1;
+      if (ehTermoMariano && temSantoPessoal) return false;
+      return true;
+    });
+    if (ignorarItem) return;
 
     var idsNaData = santosPorChaveMD[chaveIndice] || [];
     var toksIndice = extrairTokensIdentidadeSanto(tituloIndice);
