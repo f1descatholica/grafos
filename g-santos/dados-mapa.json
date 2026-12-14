@@ -12,7 +12,8 @@
       "cidadeId": "1269",
       "idGrafo": "1268",
       "temGrafo": true,
-      "urlPost": null
+      "missal": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/07/28-julho-ss-nazario-e-celso-martires-s.html"
     },
     {
       "id": "1267",
@@ -26,6 +27,7 @@
       "cidadeId": "26",
       "idGrafo": "1267",
       "temGrafo": true,
+      "missal": true,
       "urlPost": "https://f1descatholica.blogspot.com/2025/12/santa-anastasia-martir-25-de-dezembro.html"
     },
     {
@@ -40,6 +42,7 @@
       "cidadeId": "144",
       "idGrafo": "1257",
       "temGrafo": true,
+      "missal": true,
       "urlPost": "https://f1descatholica.blogspot.com/2026/10/4-nov-santos-vital-e-agricola-martires.html",
       "relacoes": [
         "Companheiros Agrícola de Bolonha."
@@ -57,6 +60,7 @@
       "cidadeId": "144",
       "idGrafo": "1258",
       "temGrafo": true,
+      "missal": true,
       "urlPost": "https://f1descatholica.blogspot.com/2026/10/4-nov-santos-vital-e-agricola-martires.html",
       "relacoes": [
         "Companheiros Vital de Bolonha."
@@ -74,6 +78,7 @@
       "cidadeId": "1261",
       "idGrafo": "1260",
       "temGrafo": true,
+      "missal": true,
       "urlPost": "https://f1descatholica.blogspot.com/2025/09/23-set-s-tecla-virgem-e-martir.html"
     },
     {
@@ -88,6 +93,7 @@
       "cidadeId": "1263",
       "idGrafo": "1262",
       "temGrafo": true,
+      "missal": true,
       "urlPost": "https://f1descatholica.blogspot.com/2026/09/16-set-sta-eufemia-lucia-e-geminiano.html"
     },
     {
@@ -102,6 +108,7 @@
       "cidadeId": "26",
       "idGrafo": "1264",
       "temGrafo": true,
+      "missal": true,
       "urlPost": "https://f1descatholica.blogspot.com/2026/09/16-set-sta-eufemia-lucia-e-geminiano.html",
       "relacoes": [
         "Companheiros Geminiano de Roma."
@@ -119,6 +126,7 @@
       "cidadeId": "26",
       "idGrafo": "1265",
       "temGrafo": true,
+      "missal": true,
       "urlPost": "https://f1descatholica.blogspot.com/2026/09/16-set-sta-eufemia-lucia-e-geminiano.html",
       "relacoes": [
         "Companheiros Lúcia de Roma."
@@ -136,6 +144,7 @@
       "cidadeId": "26",
       "idGrafo": "1266",
       "temGrafo": true,
+      "missal": true,
       "urlPost": "https://f1descatholica.blogspot.com/2026/09/15-set-sao-nicomedes-martir.html"
     },
     {
@@ -486,6 +495,7 @@
       "cidadeId": "815",
       "idGrafo": "218",
       "temGrafo": true,
+      "missal": true,
       "urlPost": "https://f1descatholica.blogspot.com/2025/07/26-julho-s-ana-mae-de-nossa-senhora.html",
       "relacoes": [
         "Venerada em Nazaré (Israel).",
@@ -599,6 +609,7 @@
       "cidadeId": "130",
       "idGrafo": "639",
       "temGrafo": true,
+      "missal": true,
       "urlPost": "https://f1descatholica.blogspot.com/2025/08/16-ago-s-joaquim-confessor-pai-de-nossa.html",
       "relacoes": [
         "Viveu em Nazaré (Israel).",
@@ -2431,6 +2442,7 @@
       "cidadeId": "1078",
       "idGrafo": "635",
       "temGrafo": true,
+      "missal": true,
       "urlPost": "https://f1descatholica.blogspot.com/2025/08/10-ago-s-lourenco-martir.html",
       "relacoes": [
         "Martirizado em Roma (Itália).",
@@ -3325,7 +3337,7 @@
       "idGrafo": "716",
       "temGrafo": true,
       "missal": true,
-      "urlPost": "https://f1descatholica.blogspot.com/2024/12/liturgia-diaria-13-dezembro-santa-luzia.html",
+      "urlPost": "https://f1descatholica.blogspot.com/2026/12/13-dez-santa-luzia-virgem-e-martir.html",
       "relacoes": [
         "Martirizada em Catânia (Itália).",
         "Representada por Olhos numa bandeja."
@@ -3501,7 +3513,8 @@
       "cidadeId": "516",
       "idGrafo": "1060",
       "temGrafo": true,
-      "urlPost": null,
+      "missal": true,
+      "urlPost": "https://f1descatholica.blogspot.com/2025/07/28-julho-ss-nazario-e-celso-martires-s.html",
       "relacoes": [
         "Companheiros Nazário."
       ]
