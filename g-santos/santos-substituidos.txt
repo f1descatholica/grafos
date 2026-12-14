@@ -1,2 +1,2 @@
 data/hora | tipo | santo | campo | valor_grafo | valor_ficou
-2026-12-14 21:50:42 | coordenada divergente | x_1034 - Cesário de Nazianzo | lat/lng | 38.2764,34.3742 | 38.3964,34.3311 (~14 km; mantida primeira do avulso)
+Nenhuma ocorrência.
