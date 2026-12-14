@@ -1,5 +1,2 @@
 data/hora | tipo | santo | campo | valor_grafo | valor_ficou
-2026-12-14 21:04:15 | provável duplicata nos avulsos | x_011 - Dionísio de Alexandria [17 de novembro] | nome | x_942 - Dionísio de Alexandria (Mártir) [14 de fevereiro] | x_011 - Dionísio de Alexandria [17 de novembro]
-2026-12-14 21:04:15 | provável duplicata nos avulsos | x_228 - Macário, Mártir de Alexandria [8 de dezembro] | nome | x_613 - Macário de Alexandria [19 de janeiro] | x_228 - Macário, Mártir de Alexandria [8 de dezembro]
-2026-12-14 21:04:15 | provável duplicata nos avulsos | x_874 - Saturnino de Abitina [12 de fevereiro] | nome | x_875 - Saturnino Júnior de Abitina [12 de fevereiro] | x_874 - Saturnino de Abitina [12 de fevereiro]
-2026-12-14 21:04:15 | coordenada divergente | x_1034 - Cesário de Nazianzo | lat/lng | 38.2764,34.3742 | 38.3964,34.3311 (~14 km; mantida primeira do avulso)
+2026-12-14 21:50:42 | coordenada divergente | x_1034 - Cesário de Nazianzo | lat/lng | 38.2764,34.3742 | 38.3964,34.3311 (~14 km; mantida primeira do avulso)
