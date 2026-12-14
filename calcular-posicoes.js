@@ -1,5 +1,4 @@
 
-
 // ============================================================
 // calcular-posicoes.js github
 // ============================================================
@@ -794,7 +793,12 @@ function mesmaDataFesta(festasA, festasB) {
   });
 }
 
-function nomesSaoProvavelDuplicata(nomeA, nomeB, festasA, festasB) {
+var DISTINTIVOS_SANTO = {
+  JUNIOR: true, SENIOR: true, MAIOR: true, MENOR: true,
+  VELHO: true, NOVO: true, JOVEM: true, MOCO: true
+};
+
+function nomesSaoProvavelDuplicata(nomeA, nomeB, festasA, festasB, exigirMesmaDataSempre) {
   var tokA = normalizarTokensNomeSanto(nomeA);
   var tokB = normalizarTokensNomeSanto(nomeB);
   if (tokA.length === 0 || tokB.length === 0) return false;
@@ -805,9 +809,19 @@ function nomesSaoProvavelDuplicata(nomeA, nomeB, festasA, festasB) {
     return false;
   }
 
+  var distA = tokA.filter(function(t) { return !!DISTINTIVOS_SANTO[t]; });
+  var distB = tokB.filter(function(t) { return !!DISTINTIVOS_SANTO[t]; });
+  if ((distA.length > 0 || distB.length > 0) && distA.join(',') !== distB.join(',')) {
+    return false;
+  }
+
   var sigA = tokA.filter(function(t) { return t !== 'SANTO' && !TITULOS_LITURGICOS_DESCARTE[t]; });
   var sigB = tokB.filter(function(t) { return t !== 'SANTO' && !TITULOS_LITURGICOS_DESCARTE[t]; });
   if (sigA.length === 0 || sigB.length === 0) return false;
+
+  if (exigirMesmaDataSempre && festasA && festasB && festasA.length > 0 && festasB.length > 0 && !mesmaDataFesta(festasA, festasB)) {
+    return false;
+  }
 
   if (sigA.join(' ') === sigB.join(' ')) return true;
 
@@ -1281,7 +1295,7 @@ function gerarDadosDoMapa(todosNos, todosSetas, regrasCarregadas, nomeGrafo, pas
     for (var ib = ia + 1; ib < avulsosValidos.length; ib++) {
       var a2 = avulsosValidos[ib];
       if (a1.idGrafo && a2.idGrafo && String(a1.idGrafo).trim() === String(a2.idGrafo).trim()) continue;
-      if (nomesSaoProvavelDuplicata(a1.nome, a2.nome, f1, obterFestasAvulso(a2))) {
+      if (nomesSaoProvavelDuplicata(a1.nome, a2.nome, f1, obterFestasAvulso(a2), true)) {
         var descA1 = String(a1.id) + ' - ' + String(a1.nome || '') + (a1.dia_festa_liturgica ? ' [' + a1.dia_festa_liturgica + ']' : '');
         var descA2 = String(a2.id) + ' - ' + String(a2.nome || '') + (a2.dia_festa_liturgica ? ' [' + a2.dia_festa_liturgica + ']' : '');
         registrarOcorrencia('provável duplicata nos avulsos', descA1, 'nome', descA2, descA1);
