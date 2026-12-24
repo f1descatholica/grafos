@@ -200,6 +200,7 @@ var regrasDoGrafo = {
 	  KP: { nome: 'Coreia do Norte', lat: 40.3399, lng: 127.5101 },
       LU: { nome: 'Luxemburgo', lat: 49.8153, lng: 6.1296 },
       IQ: { nome: 'Iraque', lat: 33.2232, lng: 43.6793 },
+	  PH: { nome: 'Filipinas', lat: 12.8797, lng: 121.7740 },
 	  JP: { nome: 'Japão', lat: 36.2048, lng: 138.2529 }
     }
   }
