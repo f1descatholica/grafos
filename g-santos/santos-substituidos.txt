@@ -1,2 +1,2 @@
 data/hora | tipo | santo | campo | valor_grafo | valor_ficou
-Nenhuma ocorrência.
+2026-12-24 20:07:12 | provável duplicata | x_1588 - Jorge de Suelli [23 de abril] | nome | 7 - Jorge | x_1588 - Jorge de Suelli
