@@ -2557,7 +2557,7 @@
       "ano": 371,
       "localNasc": "1088",
       "dataMorte": "1 de agosto de 371",
-      "urlPost": "https://f1descatholica.blogspot.com/2024/12/liturgia-diaria-16122024-comemoracao-de.html",
+      "urlPost": "https://f1descatholica.blogspot.com/2026/12/16-dez-s-eusebio-bispo-e-martir.html",
       "x": -1651,
       "y": 2437.5
     },
@@ -17310,6 +17310,11 @@
           "nome": "Iraque",
           "lat": 33.2232,
           "lng": 43.6793
+        },
+        "PH": {
+          "nome": "Filipinas",
+          "lat": 12.8797,
+          "lng": 121.774
         },
         "JP": {
           "nome": "Japão",
