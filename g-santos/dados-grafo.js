@@ -202,7 +202,9 @@ var regrasDoGrafo = {
       IQ: { nome: 'Iraque', lat: 33.2232, lng: 43.6793 },
 	  PH: { nome: 'Filipinas', lat: 12.8797, lng: 121.7740 },
 	  RU: { nome: 'Rússia', lat: 61.5240, lng: 105.3188 },
-	  JP: { nome: 'Japão', lat: 36.2048, lng: 138.2529 }
+	  JP: { nome: 'Japão', lat: 36.2048, lng: 138.2529 },
+	  ET: { nome: 'Etiópia', lat: 9.1450, lng: 40.4897 },
+      AM: { nome: 'Armênia', lat: 40.0691, lng: 45.0382 }
     }
   }
 };
