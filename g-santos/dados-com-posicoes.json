@@ -33,7 +33,7 @@
       "ano": 304,
       "localNasc": "26",
       "dataMorte": "cerca de 304",
-      "urlPost": "https://f1descatholica.blogspot.com/2025/12/santa-anastasia-martir-25-de-dezembro.html",
+      "urlPost": "https://f1descatholica.blogspot.com/2026/12/santa-anastasia-martir-25-de-dezembro.html",
       "x": -1431,
       "y": 2212.5
     },
@@ -17325,6 +17325,16 @@
           "nome": "Japão",
           "lat": 36.2048,
           "lng": 138.2529
+        },
+        "ET": {
+          "nome": "Etiópia",
+          "lat": 9.145,
+          "lng": 40.4897
+        },
+        "AM": {
+          "nome": "Armênia",
+          "lat": 40.0691,
+          "lng": 45.0382
         }
       }
     }

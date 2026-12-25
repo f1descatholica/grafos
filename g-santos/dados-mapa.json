@@ -28,7 +28,7 @@
       "idGrafo": "1267",
       "temGrafo": true,
       "missal": true,
-      "urlPost": "https://f1descatholica.blogspot.com/2025/12/santa-anastasia-martir-25-de-dezembro.html"
+      "urlPost": "https://f1descatholica.blogspot.com/2026/12/santa-anastasia-martir-25-de-dezembro.html"
     },
     {
       "id": "1257",
@@ -5016,6 +5016,7 @@
       "cidadeId": "837",
       "idGrafo": "724",
       "temGrafo": true,
+      "missal": true,
       "urlPost": null,
       "relacoes": [
         "Pertenceu a Ordem Dominicana.",
@@ -5717,6 +5718,7 @@
       "cidadeId": "1137",
       "idGrafo": "723",
       "temGrafo": true,
+      "missal": true,
       "urlPost": null,
       "relacoes": [
         "Pertenceu a Ordem Dominicana.",
@@ -48612,6 +48614,14 @@
       "nome": "Rússia",
       "lat": 61.524,
       "lng": 105.3188,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "iso": "ET",
+      "nome": "Etiópia",
+      "lat": 9.145,
+      "lng": 40.4897,
       "qtd": 1,
       "qtdGrafo": 0
     }
