@@ -1,3 +1,14 @@
 data/hora | tipo | santo | campo | valor_grafo | valor_ficou
-2026-12-25 23:05:52 | provável duplicata | x_1588 - Jorge de Suelli [23 de abril] | nome | 7 - Jorge | x_1588 - Jorge de Suelli
-2026-12-25 23:05:52 | coordenada divergente | x_1839 - Carantoco de Cardigan | lat/lng | 52.2167,-4.0833 | 52.0833,-4.65 (~41 km; mantida primeira do avulso)
+2026-12-26 00:34:09 | provável duplicata nos avulsos | x_2143 - Artêmio de Roma [6 de junho] | nome | x_2144 - Paulina de Roma (Filha de Artêmio) [6 de junho] | x_2143 - Artêmio de Roma [6 de junho]
+2026-12-26 00:34:09 | provável duplicata | x_1588 - Jorge de Suelli [23 de abril] | nome | 7 - Jorge | x_1588 - Jorge de Suelli
+2026-12-26 00:34:09 | provável duplicata | x_2255 - Pedro Da [17 de junho] | nome | 2 - Pedro | x_2255 - Pedro Da
+2026-12-26 00:34:09 | coordenada divergente | x_1839 - Carantoco de Cardigan | lat/lng | 52.2167,-4.0833 | 52.0833,-4.65 (~41 km; mantida primeira do avulso)
+2026-12-26 00:34:09 | coordenada divergente | x_2114 - Nicolau da Sardenha | lat/lng | 40.1209,9.0129 | 40.9167,9.2167 (~90 km; mantida primeira do avulso)
+2026-12-26 00:34:09 | coordenada divergente | x_2115 - Trano da Sardenha | lat/lng | 40.1209,9.0129 | 40.9167,9.2167 (~90 km; mantida primeira do avulso)
+2026-12-26 00:34:09 | coordenada divergente | x_2158 - Antônio Maria Gianelli | lat/lng | 45.0526,9.693 | 44.7694,9.3867 (~40 km; mantida primeira do avulso)
+2026-12-26 00:34:09 | coordenada divergente | x_2179 - Bardo de Mogúncia | lat/lng | 49.9929,8.2473 | 50.8686,9.7086 (~142 km; mantida primeira do avulso)
+2026-12-26 00:34:09 | coordenada divergente | x_2218 - Bernardo de Menton | lat/lng | 45.4469,8.6222 | 45.7349,7.3131 (~107 km; mantida primeira do avulso)
+2026-12-26 00:34:09 | coordenada divergente | x_2224 - Aureliano de Arles | lat/lng | 45.764,4.8357 | 43.6766,4.6278 (~233 km; mantida primeira do avulso)
+2026-12-26 00:34:09 | coordenada divergente | x_2259 - Ciríaco da África | lat/lng | 36.8528,10.3233 | 36.8065,10.1815 (~14 km; mantida primeira do avulso)
+2026-12-26 00:34:09 | coordenada divergente | x_2260 - Paula da África | lat/lng | 36.8528,10.3233 | 36.8065,10.1815 (~14 km; mantida primeira do avulso)
+2026-12-26 00:34:09 | coordenada divergente | x_2268 - Gobano da Irlanda | lat/lng | 53.4129,-8.2439 | 49.64,3.4383 (~909 km; mantida primeira do avulso)
