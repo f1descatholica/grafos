@@ -204,7 +204,16 @@ var regrasDoGrafo = {
 	  RU: { nome: 'Rússia', lat: 61.5240, lng: 105.3188 },
 	  JP: { nome: 'Japão', lat: 36.2048, lng: 138.2529 },
 	  ET: { nome: 'Etiópia', lat: 9.1450, lng: 40.4897 },
-      AM: { nome: 'Armênia', lat: 40.0691, lng: 45.0382 }
+      AM: { nome: 'Armênia', lat: 40.0691, lng: 45.0382 },
+		
+      PG: { nome: 'Papua-Nova Guin\u00e9', lat: -6.3150, lng: 143.9555 },
+        JE: { nome: 'Jersey', lat: 49.2144, lng: -2.1312 },
+        ME: { nome: 'Montenegro', lat: 42.7087, lng: 19.3744 },
+        MK: { nome: 'Macedônia do Norte', lat: 41.6086, lng: 21.7453 },
+        MT: { nome: 'Malta', lat: 35.9375, lng: 14.3754 },
+        SK: { nome: 'Eslováquia', lat: 48.6690, lng: 19.6990 },
+        AU: { nome: 'Austr\u00e1lia', lat: -25.2744, lng: 133.7751 }
+
     }
   }
 };
