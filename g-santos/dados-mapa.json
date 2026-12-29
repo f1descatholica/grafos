@@ -66382,6 +66382,62 @@
       "lng": 45.0382,
       "qtd": 2,
       "qtdGrafo": 0
+    },
+    {
+      "iso": "PG",
+      "nome": "Papua-Nova Guiné",
+      "lat": -6.315,
+      "lng": 143.9555,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "iso": "JE",
+      "nome": "Jersey",
+      "lat": 49.2144,
+      "lng": -2.1312,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "iso": "MT",
+      "nome": "Malta",
+      "lat": 35.9375,
+      "lng": 14.3754,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "iso": "MK",
+      "nome": "Macedônia do Norte",
+      "lat": 41.6086,
+      "lng": 21.7453,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "iso": "SK",
+      "nome": "Eslováquia",
+      "lat": 48.669,
+      "lng": 19.699,
+      "qtd": 2,
+      "qtdGrafo": 0
+    },
+    {
+      "iso": "ME",
+      "nome": "Montenegro",
+      "lat": 42.7087,
+      "lng": 19.3744,
+      "qtd": 1,
+      "qtdGrafo": 0
+    },
+    {
+      "iso": "AU",
+      "nome": "Austrália",
+      "lat": -25.2744,
+      "lng": 133.7751,
+      "qtd": 1,
+      "qtdGrafo": 0
     }
   ]
 }

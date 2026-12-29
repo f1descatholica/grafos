@@ -1,34 +1,34 @@
 data/hora | tipo | santo | campo | valor_grafo | valor_ficou
-2026-12-29 00:15:01 | provável duplicata nos avulsos | x_2143 - Artêmio de Roma [6 de junho] | nome | x_2144 - Paulina de Roma (Filha de Artêmio) [6 de junho] | x_2143 - Artêmio de Roma [6 de junho]
-2026-12-29 00:15:01 | provável duplicata nos avulsos | x_2497 - Maria Zhao Guozhi [9 de julho] | nome | x_2498 - Maria Zhao [9 de julho] | x_2497 - Maria Zhao Guozhi [9 de julho]
-2026-12-29 00:15:01 | provável duplicata nos avulsos | x_2672 - Adolfo de Córdova [19 de julho] | nome | x_2673 - João de Córdova (Irmão de Adolfo) [19 de julho] | x_2672 - Adolfo de Córdova [19 de julho]
-2026-12-29 00:15:01 | provável duplicata nos avulsos | x_2868 - Aniceto de Nicomédia [12 de agosto] | nome | x_2869 - Fócio de Nicomédia (sobrinho de Aniceto) [12 de agosto] | x_2868 - Aniceto de Nicomédia [12 de agosto]
-2026-12-29 00:15:01 | provável duplicata | x_1588 - Jorge de Suelli [23 de abril] | nome | 7 - Jorge | x_1588 - Jorge de Suelli
-2026-12-29 00:15:01 | provável duplicata | x_2255 - Pedro Da [17 de junho] | nome | 2 - Pedro | x_2255 - Pedro Da
-2026-12-29 00:15:01 | provável duplicata | x_2347 - Paulo Wu Juan [29 de junho] | nome | 3 - Paulo | x_2347 - Paulo Wu Juan
-2026-12-29 00:15:01 | provável duplicata | x_2349 - Paulo Wu Wanshu [29 de junho] | nome | 3 - Paulo | x_2349 - Paulo Wu Wanshu
-2026-12-29 00:15:01 | provável duplicata | x_2614 - Bartolomeu dos Mártires [16 de julho] | nome | 113 - Bartolomeu | x_2614 - Bartolomeu dos Mártires
-2026-12-29 00:15:01 | provável duplicata | x_2715 - Cristina, a Incrível [24 de julho] | nome | 217 - Cristina | x_2715 - Cristina, a Incrível
-2026-12-29 00:15:01 | provável duplicata | x_2802 - Eleazar (II Macabeus) [1 de agosto] | nome | 1209 - Santos Macabeus | x_2802 - Eleazar (II Macabeus)
-2026-12-29 00:15:01 | provável duplicata | x_2930 - Bernardo Tolomei [20 de agosto] | nome | 66 - Bernardo | x_2930 - Bernardo Tolomei
-2026-12-29 00:15:01 | coordenada divergente | x_1839 - Carantoco de Cardigan | lat/lng | 52.2167,-4.0833 | 52.0833,-4.65 (~41 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2114 - Nicolau da Sardenha | lat/lng | 40.1209,9.0129 | 40.9167,9.2167 (~90 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2115 - Trano da Sardenha | lat/lng | 40.1209,9.0129 | 40.9167,9.2167 (~90 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2158 - Antônio Maria Gianelli | lat/lng | 45.0526,9.693 | 44.7694,9.3867 (~40 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2179 - Bardo de Mogúncia | lat/lng | 49.9929,8.2473 | 50.8686,9.7086 (~142 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2218 - Bernardo de Menton | lat/lng | 45.4469,8.6222 | 45.7349,7.3131 (~107 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2224 - Aureliano de Arles | lat/lng | 45.764,4.8357 | 43.6766,4.6278 (~233 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2259 - Ciríaco da África | lat/lng | 36.8528,10.3233 | 36.8065,10.1815 (~14 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2260 - Paula da África | lat/lng | 36.8528,10.3233 | 36.8065,10.1815 (~14 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2268 - Gobano da Irlanda | lat/lng | 53.4129,-8.2439 | 49.64,3.4383 (~909 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2365 - Golveno de Léon | lat/lng | 48.202,-2.9326 | 48.685,-3.985 (~94 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2421 - Sisoes, o Grande | lat/lng | 26.8206,30.8025 | 29,32.3 (~284 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2439 - Kiliano de Würzburg | lat/lng | 53.4129,-8.2439 | 53.9908,-7.3606 (~87 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2462 - José Zhang Wenlan | lat/lng | 26.843,107.2903 | 26.647,106.6302 (~69 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2463 - Paulo Chen Changpin | lat/lng | 26.843,107.2903 | 26.647,106.6302 (~69 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2477 - Pedro Wu Guosheng | lat/lng | 26.843,107.2903 | 26.647,106.6302 (~69 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2485 - João Batista Lou Tingyin | lat/lng | 26.843,107.2903 | 26.647,106.6302 (~69 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2500 - Marta Wang Louzhi | lat/lng | 26.843,107.2903 | 26.647,106.6302 (~69 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2811 - Martinho de Monte Massico | lat/lng | 40.8518,14.2681 | 41.15,13.9 (~45 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2899 - Armel da Bretanha | lat/lng | 51.5,-3.5 | 51.4816,-3.1791 (~22 km; mantida primeira do avulso)
-2026-12-29 00:15:01 | coordenada divergente | x_2901 - Frambaldo de Le Mans | lat/lng | 45.6484,0.156 | 45.7772,3.087 (~228 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | provável duplicata nos avulsos | x_2143 - Artêmio de Roma [6 de junho] | nome | x_2144 - Paulina de Roma (Filha de Artêmio) [6 de junho] | x_2143 - Artêmio de Roma [6 de junho]
+2026-12-29 00:16:46 | provável duplicata nos avulsos | x_2497 - Maria Zhao Guozhi [9 de julho] | nome | x_2498 - Maria Zhao [9 de julho] | x_2497 - Maria Zhao Guozhi [9 de julho]
+2026-12-29 00:16:46 | provável duplicata nos avulsos | x_2672 - Adolfo de Córdova [19 de julho] | nome | x_2673 - João de Córdova (Irmão de Adolfo) [19 de julho] | x_2672 - Adolfo de Córdova [19 de julho]
+2026-12-29 00:16:46 | provável duplicata nos avulsos | x_2868 - Aniceto de Nicomédia [12 de agosto] | nome | x_2869 - Fócio de Nicomédia (sobrinho de Aniceto) [12 de agosto] | x_2868 - Aniceto de Nicomédia [12 de agosto]
+2026-12-29 00:16:46 | provável duplicata | x_1588 - Jorge de Suelli [23 de abril] | nome | 7 - Jorge | x_1588 - Jorge de Suelli
+2026-12-29 00:16:46 | provável duplicata | x_2255 - Pedro Da [17 de junho] | nome | 2 - Pedro | x_2255 - Pedro Da
+2026-12-29 00:16:46 | provável duplicata | x_2347 - Paulo Wu Juan [29 de junho] | nome | 3 - Paulo | x_2347 - Paulo Wu Juan
+2026-12-29 00:16:46 | provável duplicata | x_2349 - Paulo Wu Wanshu [29 de junho] | nome | 3 - Paulo | x_2349 - Paulo Wu Wanshu
+2026-12-29 00:16:46 | provável duplicata | x_2614 - Bartolomeu dos Mártires [16 de julho] | nome | 113 - Bartolomeu | x_2614 - Bartolomeu dos Mártires
+2026-12-29 00:16:46 | provável duplicata | x_2715 - Cristina, a Incrível [24 de julho] | nome | 217 - Cristina | x_2715 - Cristina, a Incrível
+2026-12-29 00:16:46 | provável duplicata | x_2802 - Eleazar (II Macabeus) [1 de agosto] | nome | 1209 - Santos Macabeus | x_2802 - Eleazar (II Macabeus)
+2026-12-29 00:16:46 | provável duplicata | x_2930 - Bernardo Tolomei [20 de agosto] | nome | 66 - Bernardo | x_2930 - Bernardo Tolomei
+2026-12-29 00:16:46 | coordenada divergente | x_1839 - Carantoco de Cardigan | lat/lng | 52.2167,-4.0833 | 52.0833,-4.65 (~41 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2114 - Nicolau da Sardenha | lat/lng | 40.1209,9.0129 | 40.9167,9.2167 (~90 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2115 - Trano da Sardenha | lat/lng | 40.1209,9.0129 | 40.9167,9.2167 (~90 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2158 - Antônio Maria Gianelli | lat/lng | 45.0526,9.693 | 44.7694,9.3867 (~40 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2179 - Bardo de Mogúncia | lat/lng | 49.9929,8.2473 | 50.8686,9.7086 (~142 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2218 - Bernardo de Menton | lat/lng | 45.4469,8.6222 | 45.7349,7.3131 (~107 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2224 - Aureliano de Arles | lat/lng | 45.764,4.8357 | 43.6766,4.6278 (~233 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2259 - Ciríaco da África | lat/lng | 36.8528,10.3233 | 36.8065,10.1815 (~14 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2260 - Paula da África | lat/lng | 36.8528,10.3233 | 36.8065,10.1815 (~14 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2268 - Gobano da Irlanda | lat/lng | 53.4129,-8.2439 | 49.64,3.4383 (~909 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2365 - Golveno de Léon | lat/lng | 48.202,-2.9326 | 48.685,-3.985 (~94 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2421 - Sisoes, o Grande | lat/lng | 26.8206,30.8025 | 29,32.3 (~284 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2439 - Kiliano de Würzburg | lat/lng | 53.4129,-8.2439 | 53.9908,-7.3606 (~87 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2462 - José Zhang Wenlan | lat/lng | 26.843,107.2903 | 26.647,106.6302 (~69 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2463 - Paulo Chen Changpin | lat/lng | 26.843,107.2903 | 26.647,106.6302 (~69 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2477 - Pedro Wu Guosheng | lat/lng | 26.843,107.2903 | 26.647,106.6302 (~69 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2485 - João Batista Lou Tingyin | lat/lng | 26.843,107.2903 | 26.647,106.6302 (~69 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2500 - Marta Wang Louzhi | lat/lng | 26.843,107.2903 | 26.647,106.6302 (~69 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2811 - Martinho de Monte Massico | lat/lng | 40.8518,14.2681 | 41.15,13.9 (~45 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2899 - Armel da Bretanha | lat/lng | 51.5,-3.5 | 51.4816,-3.1791 (~22 km; mantida primeira do avulso)
+2026-12-29 00:16:46 | coordenada divergente | x_2901 - Frambaldo de Le Mans | lat/lng | 45.6484,0.156 | 45.7772,3.087 (~228 km; mantida primeira do avulso)

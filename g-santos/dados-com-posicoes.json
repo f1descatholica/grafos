@@ -17335,6 +17335,41 @@
           "nome": "Armênia",
           "lat": 40.0691,
           "lng": 45.0382
+        },
+        "PG": {
+          "nome": "Papua-Nova Guiné",
+          "lat": -6.315,
+          "lng": 143.9555
+        },
+        "JE": {
+          "nome": "Jersey",
+          "lat": 49.2144,
+          "lng": -2.1312
+        },
+        "ME": {
+          "nome": "Montenegro",
+          "lat": 42.7087,
+          "lng": 19.3744
+        },
+        "MK": {
+          "nome": "Macedônia do Norte",
+          "lat": 41.6086,
+          "lng": 21.7453
+        },
+        "MT": {
+          "nome": "Malta",
+          "lat": 35.9375,
+          "lng": 14.3754
+        },
+        "SK": {
+          "nome": "Eslováquia",
+          "lat": 48.669,
+          "lng": 19.699
+        },
+        "AU": {
+          "nome": "Austrália",
+          "lat": -25.2744,
+          "lng": 133.7751
         }
       }
     }
